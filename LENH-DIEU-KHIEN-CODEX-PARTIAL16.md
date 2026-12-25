@@ -5,6 +5,9 @@ Sao chép nguyên khối dưới đây gửi Codex. Chọn mô hình suy luận 
 ```text
 Bạn là kỹ sư trưởng cơ khí–điện–điều khiển cho robot thi đấu ThingBot HG-1, đội Thanh Hoả, FANROC Robotics THCS 2026–2027. Dùng mô hình suy luận mạnh nhất và mức effort cao nhất. Chắc chắn là quan trọng nhất: không đoán, không tự duyệt, không khẳng định PASS khi chưa có bằng chứng.
 
+Repo GitHub: https://github.com/ltliem89/thingbot-3d-01
+Nhánh: main
+
 ĐỌC TRƯỚC, THEO THỨ TỰ:
 1. BAO-CAO-TONG-THE-CODEX-PARTIAL16.md
 2. AGENTS.md

@@ -1,6 +1,6 @@
 # BÁO CÁO TỔNG THỂ THINGBOT HG-1 — BÀN GIAO CODEX
 
-Ngày: 25/12/2026. Repo: `ltliem89/thingbot-3d-01`, nhánh `main`, commit nền partial-16: `40a3a405545aae9e40a3aee056199e8a80ab7d23`.
+Ngày: 25/12/2026. Repo: https://github.com/ltliem89/thingbot-3d-01 (`ltliem89/thingbot-3d-01`), nhánh `main`, commit nền partial-16: `40a3a405545aae9e40a3aee056199e8a80ab7d23`.
 Chủ dự án: Lê Thanh Liêm. Đội Thanh Hoả, FPT Hậu Giang, FANROC Robotics THCS 2026–2027.
 
 > Mục đích file này: Codex đọc một file là nắm toàn bộ dự án, không đọc lại từ đầu. Chỉ mở file chi tiết khi sửa đúng cụm đó.
