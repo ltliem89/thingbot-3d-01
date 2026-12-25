@@ -1,0 +1,11 @@
+code,plate,x_mm,y_mm,placed_w_mm,placed_d_mm,note
+CP-THIN,1,4.0,4.0,240.0,78.0,Coupon in truoc; dat moi mo in chi tiet giao dien tuong ung
+CP-S3,1,4.0,86.0,110.0,84.0,Coupon in truoc; dat moi mo in chi tiet giao dien tuong ung
+CP-SEAT,1,118.0,86.0,96.0,40.0,Coupon in truoc; dat moi mo in chi tiet giao dien tuong ung
+CP-GUI,1,4.0,174.0,96.0,44.0,Coupon in truoc; dat moi mo in chi tiet giao dien tuong ung
+CP-M3A,1,104.0,174.0,96.0,61.02,Coupon in truoc; dat moi mo in chi tiet giao dien tuong ung
+CP-BOSS,2,4.0,4.0,90.0,40.0,Coupon in truoc; dat moi mo in chi tiet giao dien tuong ung
+CP-PUL,2,98.0,4.0,70.0,44.09,Coupon in truoc; dat moi mo in chi tiet giao dien tuong ung
+CP-CHA,2,172.0,4.0,70.0,48.5,Coupon in truoc; dat moi mo in chi tiet giao dien tuong ung
+CP-TT,2,4.0,56.5,64.0,30.0,Coupon in truoc; dat moi mo in chi tiet giao dien tuong ung
+CP-JAW,2,72.0,56.5,35.86,86.93,Coupon in truoc; dat moi mo in chi tiet giao dien tuong ung

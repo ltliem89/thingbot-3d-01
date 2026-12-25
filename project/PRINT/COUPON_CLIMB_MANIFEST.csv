@@ -1,0 +1,8 @@
+id,stl_file,bbox_mm,purpose,gate
+CP-PIN-01,coupons/CP-PIN-01.stl,35.0x52.0x34.0,boss+doubler+chot D6 mau; do hanh trinh rut/snap/chi thi gia xanh,BLOCKED in coupon + fixture/bench; chua dat chua mo in chi tiet that
+CP-PIN-02,coupons/CP-PIN-02.stl,15.0x60.0x15.0,doan ong 15x15x0.8 + lo chot; tai 150N/cot PROV gate,BLOCKED in coupon + fixture/bench; chua dat chua mo in chi tiet that
+CP-CABLE-01,coupons/CP-CABLE-01.stl,70.0x34.0x40.0,cap tang nang/vuon dong truc mau; do sai dong bo 260+80,BLOCKED in coupon + fixture/bench; chua dat chua mo in chi tiet that
+CP-CABLE-02,coupons/CP-CABLE-02.stl,30.0x14.0x14.0,khoi neo + hoc lo xo; do preload/chinh +-6mm,BLOCKED in coupon + fixture/bench; chua dat chua mo in chi tiet that
+CP-MAST-01,coupons/CP-MAST-01.stl,59.5x70.0x24.0,co dan GUIDE + ong 15 mau; do luc duoi/stick-slip/play,BLOCKED in coupon + fixture/bench; chua dat chua mo in chi tiet that
+CP-LATCH-01,coupons/CP-LATCH-01.stl,70.0x10.0x50.0,ma tran ranh 10/14/18/22 PROVISIONAL thu latch; KHONG phai tiet dien xa that (xa chua do),BLOCKED in coupon + fixture/bench; chua dat chua mo in chi tiet that
+CP-OFFSET-01,coupons/CP-OFFSET-01.stl,60.0x3.0x40.0,tam giam lieu mau F01/SHELL1/A08; can + do cung,BLOCKED in coupon + fixture/bench; chua dat chua mo in chi tiet that

@@ -1,0 +1,65 @@
+insert_name,material,dimensions_mm,qty_installed,qty_spare_provisional,coupon_gate,status
+Cap/Bowden cat sau fixture,Dyneema/thep boc PROV,Envelope 136mm PROV + du cat; KHONG phai dai cat chot,1,1,"CP-CABLE-01/02 + CP-PUL: dong bo 260/80, spooling, preload/chinh ±6",BLOCKED coupon/do truoc mua/gia cong chot
+Cap/Bowden cat sau fixture,Dyneema/thep boc PROV,Envelope 195mm PROV + du cat; KHONG phai dai cat chot,1,1,"CP-CABLE-01/02 + CP-PUL: dong bo 260/80, spooling, preload/chinh ±6",BLOCKED coupon/do truoc mua/gia cong chot
+Cap/Bowden cat sau fixture,Dyneema/thep boc PROV,Envelope 281.7mm PROV + du cat; KHONG phai dai cat chot,1,1,"CP-CABLE-01/02 + CP-PUL: dong bo 260/80, spooling, preload/chinh ±6",BLOCKED coupon/do truoc mua/gia cong chot
+Cap/Bowden cat sau fixture,Dyneema/thep boc PROV,Envelope 319mm PROV + du cat; KHONG phai dai cat chot,1,1,"CP-CABLE-01/02 + CP-PUL: dong bo 260/80, spooling, preload/chinh ±6",BLOCKED coupon/do truoc mua/gia cong chot
+Cap/Bowden cat sau fixture,Dyneema/thep boc PROV,Envelope 92mm PROV + du cat; KHONG phai dai cat chot,1,1,"CP-CABLE-01/02 + CP-PUL: dong bo 260/80, spooling, preload/chinh ±6",BLOCKED coupon/do truoc mua/gia cong chot
+Chot cot thep ngan,Thep 304/cat laser hoac thep carbon PROV,Than D6 x dai20; dau D10 x day4; lo cap D3.2 o dau,2,1,"CP-PIN-01/02: hanh trinh rut 6.0, snap, luc Bowden, chi thi khong gia xanh",BLOCKED coupon/do truoc mua/gia cong chot
+Chot thep cang keo,Thep 304/cat laser hoac thep carbon PROV,D6 x dai18 PROV,2,1,"CP-PIN-01/02: hanh trinh rut 6.0, snap, luc Bowden, chi thi khong gia xanh",BLOCKED coupon/do truoc mua/gia cong chot
+Chot thep con lan,Thep 304/cat laser hoac thep carbon PROV,D4 PROV x dai14,1,1,CP-PIN-01 + fixture profile cam -40..-35: detent/co c/phanh,BLOCKED coupon/do truoc mua/gia cong chot
+Chot thep puly dan,Thep 304/cat laser hoac thep carbon PROV,D5 PROV x dai18,1,1,"CP-CABLE-01/02 + CP-PUL: dong bo 260/80, spooling, preload/chinh ±6",BLOCKED coupon/do truoc mua/gia cong chot
+Chot thep puly dong,Thep 304/cat laser hoac thep carbon PROV,D5 PROV x dai20,1,1,"CP-CABLE-01/02 + CP-PUL: dong bo 260/80, spooling, preload/chinh ±6",BLOCKED coupon/do truoc mua/gia cong chot
+Chot thep seat,Thep 304/cat laser hoac thep carbon PROV,D5 PROV x dai17 PROV,2,1,Fixture cot-toi-moc FX-CLIMB-01 BLOCKED + CP-LATCH-01 (ma tran gia dinh),BLOCKED coupon/do truoc mua/gia cong chot
+Chot thep seat,Thep 304/cat laser hoac thep carbon PROV,D5 PROV x dai18 PROV,3,1,Fixture cot-toi-moc FX-CLIMB-01 BLOCKED + CP-LATCH-01 (ma tran gia dinh),BLOCKED coupon/do truoc mua/gia cong chot
+Chot thep seat,Thep 304/cat laser hoac thep carbon PROV,D8 PROV x dai18 PROV,2,1,Fixture cot-toi-moc FX-CLIMB-01 BLOCKED + CP-LATCH-01 (ma tran gia dinh),BLOCKED coupon/do truoc mua/gia cong chot
+Chot truc latch,Thep 304/cat laser hoac thep carbon PROV,D4 PROV x dai16,2,1,Do tiet dien xa Dat + CP-LATCH-01 + fixture treo/mat dien,BLOCKED coupon/do truoc mua/gia cong chot
+Con lan POM cam follower,POM-C (Delrin) PROV,OD12 x rong6; day ranh D10 rong3; bore D4 PROV,1,1,CP-PIN-01 + fixture profile cam -40..-35: detent/co c/phanh,BLOCKED coupon/do truoc mua/gia cong chot
+Dem EVA ngon gat bong,EVA foam dan keo PROV (do cung BLOCKED bench bong),20 x 72 x day1,2,1,"CP-S3 + bench duong bong: ket/nhay bong, mon EVA",BLOCKED coupon/do truoc mua/gia cong chot
+Dem POM dan huong cot,POM-C (Delrin) PROV,"10.4 x 8.0 x day2 (hoc sau2, kenh vuong 12.4 PROV)",8,2,"CP-MAST-01 + CP-GUI: luc duoi cot, stick-slip <=5mm, play",BLOCKED coupon/do truoc mua/gia cong chot
+Dem POM dan huong cot,POM-C (Delrin) PROV,"13.4 x 14.0 x day2 (hoc sau2, kenh vuong 15.4 PROV)",8,2,"CP-MAST-01 + CP-GUI: luc duoi cot, stick-slip <=5mm, play",BLOCKED coupon/do truoc mua/gia cong chot
+Dinh tan doubler,Nhom/thep,D3 PROV,8,2,"CP-PIN-01/02: hanh trinh rut 6.0, snap, luc Bowden, chi thi khong gia xanh",BLOCKED coupon/do truoc mua/gia cong chot
+Doubler nhom boss chot,Nhom 6061-T6 PROV (vat lieu/khoi luong cho BTC-15),24 x 20 x day3,2,1,"CP-PIN-01/02: hanh trinh rut 6.0, snap, luc Bowden, chi thi khong gia xanh",BLOCKED coupon/do truoc mua/gia cong chot
+Hub nhom loi truc lai,Nhom 6061-T6 PROV (vat lieu/khoi luong cho BTC-15),OD24 x dai14; bore D6 PROV (truc TT chua do); ranh then 3x4 PROV,2,1,"CP-TT + CP-BOSS/CP-SEAT: lap truc TT that, do bore/play/vit chi truoc khi chot",BLOCKED coupon/do truoc mua/gia cong chot
+Hub nhom truc S5,Nhom 6061-T6 PROV (vat lieu/khoi luong cho BTC-15),OD16 x dai10; bore truc S5 PROV (than dia D34x6 bore D8 PROV),1,1,CP-PIN-01 + fixture profile cam -40..-35: detent/co c/phanh,BLOCKED coupon/do truoc mua/gia cong chot
+Hub nhom truc S5,Nhom 6061-T6 PROV (vat lieu/khoi luong cho BTC-15),OD16 x dai10; bore truc S5 PROV (than dia D40x6 bore D8 PROV),1,1,CP-PIN-01 + fixture profile cam -40..-35: detent/co c/phanh,BLOCKED coupon/do truoc mua/gia cong chot
+Lo xo chot nen,Day lo xo thep (music wire) PROV,"OD<=9.5, ID>=6.5 PROV; hoc D10 sau6; luc snap BLOCKED",2,1,"CP-PIN-01/02: hanh trinh rut 6.0, snap, luc Bowden, chi thi khong gia xanh",BLOCKED coupon/do truoc mua/gia cong chot
+Lo xo day chot,Day lo xo thep (music wire) PROV,OD<=9.5 ID>=6.5 PROV; luc day/snap BLOCKED,2,1,"CP-PIN-01/02: hanh trinh rut 6.0, snap, luc Bowden, chi thi khong gia xanh",BLOCKED coupon/do truoc mua/gia cong chot
+Lo xo latch,Day lo xo thep (music wire) PROV,Loai xoan/keo PROV; luc dong/latch BLOCKED,2,1,Do tiet dien xa Dat + CP-LATCH-01 + fixture treo/mat dien,BLOCKED coupon/do truoc mua/gia cong chot
+Lo xo noi tiep neo cap,Day lo xo thep (music wire) PROV,k~2N/mm PROV; hanh trinh >=12 PROV; preload BLOCKED,1,1,"CP-CABLE-02: preload, hanh trinh lo xo, chinh ±6",BLOCKED coupon/do truoc mua/gia cong chot
+Lo xo noi tiep nhe yoke,Day lo xo thep (music wire) PROV,OD<=9 PROV; dai tu do/hanh trinh >=5 PROV; k BLOCKED,2,1,"CP-PIN-01/02: hanh trinh rut 6.0, snap, luc Bowden, chi thi khong gia xanh",BLOCKED coupon/do truoc mua/gia cong chot
+Mat neo thep dau cap,Thep 304/cat laser hoac thep carbon PROV,20 x 12 x day3 PROV; lo cap D4.2,1,1,"CP-CABLE-01/02 + CP-PUL: dong bo 260/80, spooling, preload/chinh ±6",BLOCKED coupon/do truoc mua/gia cong chot
+Ngon latch thep cat,Thep 304/cat laser hoac thep carbon PROV,36 x 14 x day6; khia moc + vat dau cam PROV,2,1,Do tiet dien xa Dat + CP-LATCH-01 + fixture treo/mat dien,BLOCKED coupon/do truoc mua/gia cong chot
+Puly dan POM,POM-C (Delrin) PROV,OD16 x rong8; day ranh D13 rong3; bore D5 PROV,1,1,"CP-CABLE-01/02 + CP-PUL: dong bo 260/80, spooling, preload/chinh ±6",BLOCKED coupon/do truoc mua/gia cong chot
+Puly dong POM tien,POM-C (Delrin) PROV,OD30 x rong8; day ranh D24 rong3.2; bore D5 PROV,1,1,"CP-CABLE-01/02 + CP-PUL: dong bo 260/80, spooling, preload/chinh ±6",BLOCKED coupon/do truoc mua/gia cong chot
+Tam nhom cung hinh chiu luc,Nhom 6061-T6 PROV (vat lieu/khoi luong cho BTC-15),26 x 36 x day2.5,2,1,Fixture cot-toi-moc FX-CLIMB-01 BLOCKED + CP-LATCH-01 (ma tran gia dinh),BLOCKED coupon/do truoc mua/gia cong chot
+Tam nhom cung hinh chiu luc,Nhom 6061-T6 PROV (vat lieu/khoi luong cho BTC-15),30 x 24 x day1.5,2,1,Fixture cot-toi-moc FX-CLIMB-01 BLOCKED + CP-LATCH-01 (ma tran gia dinh),BLOCKED coupon/do truoc mua/gia cong chot
+Tam nhom cung hinh chiu luc,Nhom 6061-T6 PROV (vat lieu/khoi luong cho BTC-15),30 x 24 x day2,1,1,Fixture cot-toi-moc FX-CLIMB-01 BLOCKED + CP-LATCH-01 (ma tran gia dinh),BLOCKED coupon/do truoc mua/gia cong chot
+Tam nhom cung hinh chiu luc,Nhom 6061-T6 PROV (vat lieu/khoi luong cho BTC-15),34 x 24 x day2,2,1,"CP-SEAT/CP-BOSS: seat bi/truc that, play, tai ngang",BLOCKED coupon/do truoc mua/gia cong chot
+Tam nhom cung hinh chiu luc,Nhom 6061-T6 PROV (vat lieu/khoi luong cho BTC-15),34 x 34 x day3,1,1,"CP-SEAT/CP-BOSS: seat bi/truc that, play, tai ngang",BLOCKED coupon/do truoc mua/gia cong chot
+Tam nhom cung hinh chiu luc,Nhom 6061-T6 PROV (vat lieu/khoi luong cho BTC-15),36 x 36 x day2.5,1,1,"CP-SEAT/CP-BOSS: seat bi/truc that, play, tai ngang",BLOCKED coupon/do truoc mua/gia cong chot
+Tam nhom cung hinh chiu luc,Nhom 6061-T6 PROV (vat lieu/khoi luong cho BTC-15),36 x 36 x day3,2,1,"CP-SEAT/CP-BOSS: seat bi/truc that, play, tai ngang",BLOCKED coupon/do truoc mua/gia cong chot
+Tam nhom cung hinh chiu luc,Nhom 6061-T6 PROV (vat lieu/khoi luong cho BTC-15),44 x 36 x day2.5,1,1,"CP-SEAT/CP-BOSS: seat bi/truc that, play, tai ngang",BLOCKED coupon/do truoc mua/gia cong chot
+Tam nhom cung hinh chiu luc,Nhom 6061-T6 PROV (vat lieu/khoi luong cho BTC-15),44 x 44 x day2.5,1,1,"CP-SEAT/CP-BOSS: seat bi/truc that, play, tai ngang",BLOCKED coupon/do truoc mua/gia cong chot
+Tam nhom cung hinh chiu luc,Nhom 6061-T6 PROV (vat lieu/khoi luong cho BTC-15),54 x 48 x day3,2,1,"CP-SEAT/CP-BOSS: seat bi/truc that, play, tai ngang",BLOCKED coupon/do truoc mua/gia cong chot
+Tam nhom de caster,Nhom 6061-T6 PROV (vat lieu/khoi luong cho BTC-15),34 x 32 x day2,2,1,"CP-CAS BLOCKED (chua tao, cho do de caster that) + can 4 diem",BLOCKED coupon/do truoc mua/gia cong chot
+Tam nhom do truc M3,Nhom 6061-T6 PROV (vat lieu/khoi luong cho BTC-15),44 x 16 x day2.5,1,1,"CP-M3A (48:20 tam 60.34 ranh 58.9-61.9): khoa tam truc, slip/tooth-jump bench",BLOCKED coupon/do truoc mua/gia cong chot
+Tam nhom khoa M3,Nhom 6061-T6 PROV (vat lieu/khoi luong cho BTC-15),80 x 20 x day2,1,1,"CP-M3A (48:20 tam 60.34 ranh 58.9-61.9): khoa tam truc, slip/tooth-jump bench",BLOCKED coupon/do truoc mua/gia cong chot
+Tang vuon POM/alu tien,POM-C (Delrin) PROV / Nhom 6061-T6 PROV (vat lieu/khoi luong cho BTC-15),Bich OD24 x rong14; day ranh D13.5 rong9.4 pitch r7.5; bore D8 PROV,1,1,"CP-CABLE-01/02 + CP-PUL: dong bo 260/80, spooling, preload/chinh ±6",BLOCKED coupon/do truoc mua/gia cong chot
+Tang-do thep neo cap,Thep 304/cat laser hoac thep carbon PROV,Ren M4 PROV; chinh ±6; dai tong PROV fixture,1,1,"CP-CABLE-02: preload, hanh trinh lo xo, chinh ±6",BLOCKED coupon/do truoc mua/gia cong chot
+Thanh nhom cau neo cap,Nhom 6061-T6 PROV (vat lieu/khoi luong cho BTC-15),68 x 8 x day3,1,1,"CP-CABLE-01/02 + CP-PUL: dong bo 260/80, spooling, preload/chinh ±6",BLOCKED coupon/do truoc mua/gia cong chot
+Thanh nhom kep dai GT2,Nhom 6061-T6 PROV (vat lieu/khoi luong cho BTC-15),150 x 8 x day1.5,8,2,"Bench kep dai GT2: truot dai, vit x±72, 100 chu ky thu",BLOCKED coupon/do truoc mua/gia cong chot
+Thanh/tam nhom noi cot,Nhom 6061-T6 PROV (vat lieu/khoi luong cho BTC-15),12 x 10 x day3,1,1,Fixture cot-toi-moc FX-CLIMB-01 BLOCKED + CP-LATCH-01 (ma tran gia dinh),BLOCKED coupon/do truoc mua/gia cong chot
+Thanh/tam nhom noi cot,Nhom 6061-T6 PROV (vat lieu/khoi luong cho BTC-15),20 x 16 x day3,2,1,Fixture cot-toi-moc FX-CLIMB-01 BLOCKED + CP-LATCH-01 (ma tran gia dinh),BLOCKED coupon/do truoc mua/gia cong chot
+Thanh/tam nhom noi cot,Nhom 6061-T6 PROV (vat lieu/khoi luong cho BTC-15),28 x 10 x day3,1,1,Fixture cot-toi-moc FX-CLIMB-01 BLOCKED + CP-LATCH-01 (ma tran gia dinh),BLOCKED coupon/do truoc mua/gia cong chot
+Thanh/tam nhom noi cot,Nhom 6061-T6 PROV (vat lieu/khoi luong cho BTC-15),84 x 10 x day3,1,1,Fixture cot-toi-moc FX-CLIMB-01 BLOCKED + CP-LATCH-01 (ma tran gia dinh),BLOCKED coupon/do truoc mua/gia cong chot
+Then/vit chi truc tang,Thep,Then 3x3x12 hoac vit chi M4 PROV,1,1,"CP-CABLE-01/02 + CP-PUL: dong bo 260/80, spooling, preload/chinh ±6",BLOCKED coupon/do truoc mua/gia cong chot
+Truc thep tang nang,Thep 304/cat laser hoac thep carbon PROV,D8 PROV x dai36 (tang rong22 + 7 moi ben PROV),1,1,"CP-CABLE-01/02 + CP-PUL: dong bo 260/80, spooling, preload/chinh ±6",BLOCKED coupon/do truoc mua/gia cong chot
+Vit M3 kep dia,Thep,M3x8 PROV,4,1,CP-PIN-01 + fixture profile cam -40..-35: detent/co c/phanh,BLOCKED coupon/do truoc mua/gia cong chot
+Vit M3 noi cot,Thep,M3x10 PROV,6,2,Fixture cot-toi-moc FX-CLIMB-01 BLOCKED + CP-LATCH-01 (ma tran gia dinh),BLOCKED coupon/do truoc mua/gia cong chot
+Vit chi M3,Thep,M3x6 PROV,2,1,"CP-TT + CP-BOSS/CP-SEAT: lap truc TT that, do bore/play/vit chi truoc khi chot",BLOCKED coupon/do truoc mua/gia cong chot
+Vit khoa M3 + long den rang cua,Thep,M3x10 PROV,2,1,"CP-M3A (48:20 tam 60.34 ranh 58.9-61.9): khoa tam truc, slip/tooth-jump bench",BLOCKED coupon/do truoc mua/gia cong chot
+Vit/oc M4 khoa caster,Thep,M4x12 PROV + long den,8,2,"CP-CAS BLOCKED (chua tao, cho do de caster that) + can 4 diem",BLOCKED coupon/do truoc mua/gia cong chot
+Vong seat bi D16,Thep/POM PROV,OD16 x rong5.5 PROV; ID truc M3 chua do,1,1,"CP-M3A (48:20 tam 60.34 ranh 58.9-61.9): khoa tam truc, slip/tooth-jump bench",BLOCKED coupon/do truoc mua/gia cong chot
+Vong seat/bi OD10,Thep/POM PROV,OD10 x rong6 PROV; ID truc chua do PROV,3,1,"CP-SEAT/CP-BOSS: seat bi/truc that, play, tai ngang",BLOCKED coupon/do truoc mua/gia cong chot
+Vong seat/bi OD16,Thep/POM PROV,OD16 x rong5.5 PROV; ID truc chua do PROV,3,1,"CP-SEAT/CP-BOSS: seat bi/truc that, play, tai ngang",BLOCKED coupon/do truoc mua/gia cong chot
+Vong seat/bi OD16,Thep/POM PROV,OD16 x rong6 PROV; ID truc chua do PROV,2,1,"CP-SEAT/CP-BOSS: seat bi/truc that, play, tai ngang",BLOCKED coupon/do truoc mua/gia cong chot

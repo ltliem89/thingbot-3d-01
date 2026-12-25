@@ -1,0 +1,128 @@
+{
+ "label": "PARTIAL/DRAFT SIM_UNCALIBRATED",
+ "parts": {
+  "F01": {
+   "bbox": [
+    12.0,
+    300.0,
+    20.0
+   ],
+   "volume_cm3": 22.368109204922632,
+   "mass_est_g": 28.407498690251742,
+   "target_g": 28.3,
+   "verdict": "PASS-SO"
+  },
+  "SHELL1": {
+   "bbox": [
+    200.0,
+    1.5,
+    160.0
+   ],
+   "volume_cm3": 8.246018200820439,
+   "mass_est_g": 9.647841294959912,
+   "target_g": 9.6,
+   "verdict": "PASS-SO"
+  },
+  "A08": {
+   "bbox": [
+    212.0,
+    2.0,
+    135.0
+   ],
+   "volume_cm3": 27.5488,
+   "mass_est_g": 28.099776000000002,
+   "target_g": 28.0,
+   "verdict": "PASS-SO"
+  },
+  "C05": {
+   "bbox": [
+    90.0,
+    18.0,
+    44.0
+   ],
+   "volume_cm3": 5.185394184624414,
+   "mass_est_g": 16.900564298485918,
+   "target_g": 18.0,
+   "verdict": "PASS-SO"
+  },
+  "C06L": {
+   "bbox": [
+    16.0,
+    30.0,
+    30.0
+   ],
+   "volume_cm3": 6.412270180455808,
+   "mass_est_g": 9.041300954442688,
+   "target_g": 9.0,
+   "verdict": "PASS-SO"
+  },
+  "C06R": {
+   "bbox": [
+    16.0,
+    30.0,
+    30.0
+   ],
+   "volume_cm3": 6.412270180455808,
+   "mass_est_g": 9.041300954442688,
+   "target_g": 9.0,
+   "verdict": "PASS-SO"
+  },
+  "WP2": {
+   "bbox": [
+    9.0,
+    45.79826734241483,
+    45.82346424377358
+   ],
+   "volume_cm3": 6.95435877570053,
+   "mass_est_g": 9.632035645139673,
+   "target_g": 13.0,
+   "verdict": "PASS-SO"
+  },
+  "RATCH1": {
+   "bbox": [
+    6.0,
+    35.932821648261466,
+    36.0
+   ],
+   "volume_cm3": 3.4040836669236314,
+   "mass_est_g": 9.191025900693806,
+   "target_g": 10.0,
+   "verdict": "PASS-SO"
+  },
+  "C03L": {
+   "bbox": [
+    40.0,
+    10.0,
+    40.0
+   ],
+   "volume_cm3": 5.026813122542504,
+   "mass_est_g": 6.38405266562898,
+   "target_g": 11.0,
+   "verdict": "PASS-SO"
+  },
+  "C03R": {
+   "bbox": [
+    40.0,
+    10.0,
+    40.0
+   ],
+   "volume_cm3": 5.026813122542504,
+   "mass_est_g": 6.38405266562898,
+   "target_g": 11.0,
+   "verdict": "PASS-SO"
+  },
+  "TB1": {
+   "bbox": [
+    115.0,
+    2.0,
+    52.0
+   ],
+   "volume_cm3": 6.1265096743516025,
+   "mass_est_g": 7.780667286426535,
+   "target_g": 9.1,
+   "verdict": "PASS-SO"
+  }
+ },
+ "coupon_layout_end_y_mm": 184.0,
+ "coupon_plate_mm": 256
+}

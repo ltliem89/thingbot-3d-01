@@ -1,0 +1,16 @@
+id,mass_now_g,mass_target_g,saving_g,method,gate
+F01,40.4,30.0,10.4,"windowed flag column, keep S4/pivot/foot bands",stiffness coupon
+SHELL1,12.4,8.0,4.4,shell windows outside perimeter/mast ribs,stiffness coupon
+A08,33.1,28.0,5.1,deck windows outside battery/mast/TT zones,stiffness coupon
+C05,22,18,4,hollow hook saddle,bar section + load coupon
+C06L/R,28,18,10,hollow POM rollers,traverse brake pad interface
+WP2,18,13,5,lightened 72T pulley spokes,weigh + tooth load
+BSHI,20,10.8,9.2,hollow shaft D5x0.8 (area ratio .538),"torsion/bending coupon, end plugs"
+ROL2,20,10.8,9.2,hollow shaft D5x0.8,torsion/bending coupon
+BSLO,16,8.6,7.4,hollow shaft D5x0.8,torsion/bending coupon
+S1SH,17,9.1,7.9,hollow shaft D5x0.8,torsion/bending coupon
+ROL1,42,32,10,foam roller core out D30 (shaft already present),intake grip/stiffness bench
+A01L/R,52.2,44.2,8.0,enlarge side plate windows outside load path,frame stiffness coupon
+F02,24,18,6,flag arm lightening windows,flag insert bench
+C03L/R,28,22,6,foot bracket windows,mast foot load coupon
+RATCH1,14,10,4,ratchet lightening holes,pawl load coupon

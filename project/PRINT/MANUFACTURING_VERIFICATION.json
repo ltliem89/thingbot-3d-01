@@ -1,0 +1,44 @@
+{
+  "label": "PARTIAL/DRAFT - SIM_UNCALIBRATED, not READY_TO_PRINT, not self-approved",
+  "candidate": "partial-11 mechanical candidate (M3 GT2 48:20, caster shift)",
+  "classification_route_counts": {
+    "PRINT": 103,
+    "BUY-KIT": 53,
+    "MAKE": 102,
+    "ENVELOPE": 30
+  },
+  "classification_strict_counts": {
+    "PRINT_3D": 103,
+    "BUY_KIT": 53,
+    "SELF_MAKE_COMPOSITE_UNRESOLVED": 40,
+    "SELF_MAKE": 62,
+    "ENVELOPE_SEGMENT": 30
+  },
+  "candidate_stl_count": 170,
+  "candidate_solid_box_12tri": 122,
+  "solid_box_strict_print": 67,
+  "solid_box_tier_b_composite": 34,
+  "over_256": [
+    "C01L",
+    "C01R",
+    "C02L",
+    "C02R",
+    "F01"
+  ],
+  "coupons": 10,
+  "coupon_boundary_edges": 28,
+  "coupon_nonmanifold_edges": 495,
+  "improved_parts": 67,
+  "improved_bbox_match": 67,
+  "improved_boundary_edges": 0,
+  "improved_nonmanifold_edges": 0,
+  "composite_split_rows": 41,
+  "bed_layout_parts": 143,
+  "bed_layout_plates": 10,
+  "bed_layout_overlap": 0,
+  "bed_layout_out_of_bounds": 0,
+  "bed_layout_unique_ids": 143,
+  "filament_g_est_with_12pct": 856.7,
+  "time_h_est_one_machine": 24.19,
+  "coupon_plates": 2
+}

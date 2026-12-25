@@ -1,0 +1,20 @@
+{
+  "parents_total": 62,
+  "parents_covered": 62,
+  "parents_missing": [],
+  "insert_lines": 101,
+  "qty_installed_total": 136,
+  "stl_ref": 81,
+  "dxf_ref": 33,
+  "audit_files": 114,
+  "bom_types": 64,
+  "qty_by_material": {
+    "alu": 48,
+    "thep/cap/vit": 49,
+    "EVA": 2,
+    "POM": 28,
+    "lo_xo": 9
+  },
+  "label": "PARTIAL/DRAFT SIM_UNCALIBRATED",
+  "ready_to_print": false
+}
