@@ -1,0 +1,21 @@
+ma,ten,so_luong,vat_lieu,huong_in,support,khoi_luong_uoc_g_cai,khoi_luong_uoc_g_tong,bbox_mm,tam_giac,watertight,is_volume,vi_tri_ghi_chu
+P16-CBR-L,Gá caster trái mặt y=35,1,PETG,mặt đế xuống bàn,không,6.27,6.27,46.0x42.0x9.0,1348,True,True,trục xoay x=+124 z=87; mặt dưới y=35; rãnh Ø4.4 chờ đo pitch đế 37x32
+P16-CBR-R,Gá caster phải mặt y=35,1,PETG,mặt đế xuống bàn,không,6.27,6.27,46.0x42.0x9.0,1348,True,True,trục xoay x=-124 z=87; mặt dưới y=35
+P16-SHIM-05,Shim caster 0.5mm,2,PETG,phẳng,không,0.78,1.56,46.0x42.0x0.5,656,True,True,chèn gá-caster cân chênh lún; chỉ lắp số cần
+P16-SHIM-10,Shim caster 1.0mm,2,PETG,phẳng,không,1.56,3.13,46.0x42.0x1.0,656,True,True,chèn gá-caster cân chênh lún
+P16-SHIM-15,Shim caster 1.5mm,2,PETG,phẳng,không,2.35,4.69,46.0x42.0x1.5,656,True,True,chèn gá-caster cân chênh lún
+P16-RAIL-L,Thanh khung dưới trái đáy y=6 vát45,1,PETG,đáy xuống bàn,không,14.62,14.62,16.0x210.0x9.0,1440,True,True,đáy y=6; sau lún2 còn ~4mm
+P16-RAIL-R,Thanh khung dưới phải đáy y=6 vát45,1,PETG,đáy xuống bàn,không,14.62,14.62,16.0x210.0x9.0,1440,True,True,đáy y=6
+P16-PET-HOLDER,Giá kẹp PET comb đáy y=4,1,PETG,đáy xuống bàn,không,17.02,17.02,160.0x20.0x12.0,2356,True,True,đáy y=4; 8 đoạn comb; rãnh PET 2.0
+P16-TB-TRAY,Khay ThingBot 120x100,1,PETG,đáy xuống bàn,không,34.25,34.25,132.0x112.0x12.0,3956,True,True,bao mạch 90x90x45; khe dây 4 thành
+P16-DUCT-120,Máng dây U15x15 thẳng 120,4,PETG,đáy máng xuống bàn,không,10.95,43.8,120.0x18.6x16.8,988,True,True,trống trong 15x15; khe dây rút mỗi 30
+P16-DUCT-CORNER-R30,Máng dây góc bo trong R30,4,PETG,đáy máng xuống bàn,không,5.43,21.73,48.6x48.6x16.8,984,True,True,bán kính uốn trong 30
+P16-TIE-TAB,Tai luồn dây rút,12,PETG,phẳng,không,1.05,12.57,26.0x15.0x4.0,632,True,True,"mỗi 80-100mm, góc cua, cách đầu nối 20-30"
+P16-C-HOOK,Móc C giữ dây,8,PETG,đế xuống bàn,nhẹ dưới tay móc nếu slicer yêu cầu,2.84,22.74,24.0x16.0x14.0,462,True,True,"mở ngang, tháo sửa được"
+P16-BRG-BELT,Đế vòng bi 625 băng bóng,4,PETG,đế xuống bàn,không,9.71,38.84,38.0x38.0x11.0,1440,True,True,lỗ đế Ø16.1 sâu5.2; trục Ø5.4
+P16-BRG-ROLLER,Đế vòng bi 625 con lăn hút,2,PETG,đế xuống bàn,không,7.62,15.25,34.0x34.0x10.0,1456,True,True,hai đầu con lăn
+P16-BRG-DRUM,Đế vòng bi 625 tang tời,2,PETG,đế xuống bàn,không,11.96,23.93,42.0x42.0x12.0,1440,True,True,hai đầu tang tời
+CP16-CASTER,Coupon gá caster/pitch/shim,1,PETG,phẳng,không,7.52,7.52,56.0x48.0x6.0,806,True,True,COUPON-GATED: đo pitch đế thật trước gá thật
+CP16-TRAY,Coupon góc khay ThingBot,1,PETG,đáy xuống bàn,không,10.05,10.05,60.0x50.0x12.0,740,True,True,COUPON-GATED: thử boss/khe dây/thành
+CP16-DUCT,Coupon máng dây U15x15,1,PETG,đáy máng xuống bàn,không,5.48,5.48,60.0x18.6x16.8,516,True,True,COUPON-GATED: thử luồn bó dây thật
+CP16-JOINT,Coupon khớp 625+insert M3,1,PETG,đế xuống bàn,không,12.94,12.94,44.0x44.0x13.0,1836,True,True,"COUPON-GATED: ép 625/insert, đo rơ"

@@ -1,0 +1,237 @@
+{
+  "revision": "R4-partial-16-round2-box-envelope-candidate",
+  "label": "PARTIAL/DRAFT SIM_UNCALIBRATED",
+  "parts": 345,
+  "folded_envelope_mm": {
+    "x_width": 290.0,
+    "y_height": 454.0,
+    "z_depth": 296.0,
+    "min": [
+      -145.0,
+      0.0,
+      -160.0
+    ],
+    "max": [
+      145.0,
+      454.0,
+      136.0
+    ]
+  },
+  "mass_g_estimate": 2394.03,
+  "cg_mm": [
+    0.73,
+    141.78,
+    -25.78
+  ],
+  "caster_load_fraction_estimate": 0.2948,
+  "caster_load_percent": 29.48,
+  "ground_clearance_after_2mm_sink_mm": {
+    "PET1": 2.0,
+    "bottom_rails": 4.0,
+    "lowest_parts": [
+      [
+        0.0,
+        "CAST1"
+      ],
+      [
+        0.0,
+        "CAST2"
+      ],
+      [
+        0.0,
+        "W1"
+      ],
+      [
+        0.0,
+        "W2"
+      ],
+      [
+        4.0,
+        "PET1"
+      ],
+      [
+        6.0,
+        "A01L"
+      ],
+      [
+        6.0,
+        "A01LB"
+      ],
+      [
+        6.0,
+        "A01R"
+      ],
+      [
+        6.0,
+        "A01RB"
+      ],
+      [
+        10.0,
+        "A08F"
+      ],
+      [
+        10.0,
+        "A08M"
+      ],
+      [
+        10.0,
+        "A08R"
+      ],
+      [
+        10.0,
+        "A09L"
+      ],
+      [
+        10.0,
+        "A09LB"
+      ],
+      [
+        10.0,
+        "A09R"
+      ]
+    ]
+  },
+  "caster": {
+    "axis_x": 124,
+    "z": 80,
+    "mount_face_y": 35,
+    "plate": "37x32",
+    "sweep_envelope": "D42 guard-limited AABB 42x35x42",
+    "sweep_radius_assumed_mm": 21,
+    "sweep_extends_to_abs_x": 145,
+    "warning": "trail/fork real sweep BLOCKED measure; if radius>21 axis must move inboard"
+  },
+  "thingbot": {
+    "envelope": "90x90x45",
+    "tray": "120x100 vertical",
+    "center": [
+      122,
+      115,
+      35
+    ],
+    "outside_ball_belt_aabb": true
+  },
+  "envelope_vs_ball_belt_conflicts": [],
+  "caster_sweep_conflicts": [],
+  "mass_cuts_coupon_gated": [
+    {
+      "id": "A08",
+      "from_g": 28.0,
+      "to_g": 18.0,
+      "saved_g": 10.0,
+      "basis": "floor deck larger windows in non-load bays, ribs retained",
+      "gate": "coupon stiffness/strength BLOCKED"
+    },
+    {
+      "id": "H04",
+      "from_g": 25.5,
+      "to_g": 17.0,
+      "saved_g": 8.5,
+      "basis": "hopper PET bottom wider slots, slope retained",
+      "gate": "coupon stiffness/strength BLOCKED"
+    },
+    {
+      "id": "BCK1",
+      "from_g": 14.4,
+      "to_g": 8.4,
+      "saved_g": 6.0,
+      "basis": "belt back plate larger windows outside pad track",
+      "gate": "coupon stiffness/strength BLOCKED"
+    },
+    {
+      "id": "SHELL1",
+      "from_g": 9.6,
+      "to_g": 7.6,
+      "saved_g": 2.0,
+      "basis": "top shell larger window, rim retained",
+      "gate": "coupon stiffness/strength BLOCKED"
+    },
+    {
+      "id": "F02",
+      "from_g": 24,
+      "to_g": 17.0,
+      "saved_g": 7.0,
+      "basis": "flag arm lightening holes outside root/tip joints",
+      "gate": "coupon stiffness/strength BLOCKED"
+    },
+    {
+      "id": "H01L",
+      "from_g": 10.7,
+      "to_g": 8.2,
+      "saved_g": 2.5,
+      "basis": "hopper wall larger windows",
+      "gate": "coupon stiffness/strength BLOCKED"
+    },
+    {
+      "id": "H01R",
+      "from_g": 10.7,
+      "to_g": 8.2,
+      "saved_g": 2.5,
+      "basis": "hopper wall larger windows",
+      "gate": "coupon stiffness/strength BLOCKED"
+    },
+    {
+      "id": "H02",
+      "from_g": 12.0,
+      "to_g": 7.5,
+      "saved_g": 4.5,
+      "basis": "hopper back frame windows",
+      "gate": "coupon stiffness/strength BLOCKED"
+    },
+    {
+      "id": "H03",
+      "from_g": 7.4,
+      "to_g": 5.9,
+      "saved_g": 1.5,
+      "basis": "hopper front wall windows",
+      "gate": "coupon stiffness/strength BLOCKED"
+    },
+    {
+      "id": "A10",
+      "from_g": 12.8,
+      "to_g": 8.3,
+      "saved_g": 4.5,
+      "basis": "rear crossbar windows outside mount lands",
+      "gate": "coupon stiffness/strength BLOCKED"
+    },
+    {
+      "id": "TB1",
+      "from_g": 14,
+      "to_g": 10.0,
+      "saved_g": 4.0,
+      "basis": "ThingBot tray windowed, mount lands retained",
+      "gate": "coupon stiffness/strength BLOCKED"
+    }
+  ],
+  "mass_saved_g": 53.0,
+  "bearings_625_added": [
+    "BRG_BELT_LO_L",
+    "BRG_BELT_LO_R",
+    "BRG_BELT_HI_L",
+    "BRG_BELT_HI_R",
+    "BRG_ROLLER_L",
+    "BRG_ROLLER_R",
+    "BRG_JACK",
+    "BRG_DRUM_L",
+    "BRG_DRUM_R",
+    "BRG_MOVPUL",
+    "BRG_DEPGUIDE",
+    "BRG_HOOK_L",
+    "BRG_HOOK_R",
+    "BRG_CHUTE_L",
+    "BRG_S1OUT"
+  ],
+  "wire_anchors": 16,
+  "pulleys": {
+    "winch": "20:60",
+    "belt": "36:36",
+    "M3": "48:20"
+  },
+  "blocked": [
+    "caster trail/fork sweep and hole pattern",
+    "real ThingBot/PS2/battery/TT/servo dims and connector/horn sweeps",
+    "belt lengths/tension after pulley changes",
+    "wire bend/service loops",
+    "coupon/bench/BTC legality and print readiness"
+  ]
+}
