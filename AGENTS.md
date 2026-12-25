@@ -4,7 +4,7 @@ Mục đích repo: để Codex/AI đọc, kiểm tra và chỉnh tiếp ThingBot
 
 ## Cấu trúc
 - `index.html`, `model.json`, `sim.js`, `vendor/three.module.js`: trang xem 3D deploy Vercel.
-- `project/`: toàn bộ file text của gói HG1_R4_RELEASE partial-15 (CAD STEP text, STL ASCII, CSV, Markdown, JSON, mã nguồn).
+- `project/`: toàn bộ file text của gói HG1_R4_RELEASE partial-15; 2 STEP toàn robot ở dạng `.step.gz.b64`, khôi phục bằng `python3 project/CAD/restore_full_step.py`.
 - `BINARY-MANIFEST.csv`: 204 file nhị phân gốc chưa có trong repo (STL nhị phân/PNG/PDF/GLB), kèm dung lượng + SHA-256.
 - `CODEX-HANDOFF.md`: trạng thái, giới hạn và việc tiếp theo.
 

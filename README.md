@@ -4,7 +4,7 @@ Trang xem 3D tương tác của ThingBot HG-1, triển khai tĩnh trên Vercel t
 
 - Mở `index.html` qua web server/Vercel để xoay, zoom, chọn chi tiết, xem exploded và chạy demo.
 - Dữ liệu mô hình: `model.json` (307 chi tiết, revision R4-partial-15-insert-offset-candidate).
-- Toàn bộ phần text của gói dự án nằm trong `project/` (476 file UTF-8).
+- Toàn bộ phần text của gói dự án nằm trong `project/`; riêng 2 STEP toàn robot được nén gzip+base64 vì mỗi file gốc hơn 8 MB, chạy `python3 project/CAD/restore_full_step.py` để khôi phục đúng SHA-256.
 - 204 file nhị phân gốc (STL nhị phân/PNG/PDF/GLB) chưa đưa lên repo bằng connector GitHub hiện tại; danh sách, dung lượng và SHA-256 nằm trong `BINARY-MANIFEST.csv`. ZIP gốc 680 file có SHA-256 `29da22b9017f6cc3900288a6b72259a499f169b497ddccc1cbabb32796f971a5`.
 
 ## Trạng thái

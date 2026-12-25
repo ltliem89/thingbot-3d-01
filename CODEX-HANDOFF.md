@@ -3,7 +3,7 @@
 ## Đã có
 - Mẫu số 307 chi tiết; trang 3D xoay/zoom/chọn chi tiết/exploded/demo lái, hút 8 bóng, nhả, cờ, leo Đất.
 - Bao gập 290×454×290,82 mm; bao mở 290×714×425,99 mm.
-- STEP 307 solid × 2 tư thế, 302 STL + 33 DXF trong gói gốc; repo chứa phần text và manifest phần nhị phân.
+- STEP 307 solid × 2 tư thế (2 file toàn robot nén gzip+base64 trong repo, có script khôi phục kiểm SHA-256), 302 STL + 33 DXF trong gói gốc; repo chứa phần text và manifest phần nhị phân.
 - Layout in 160 vị trí/10 mặt 256×256 mm, chưa slicer/coupon thật.
 - SIM 52/52, control logic 18/18 trong phạm vi số.
 
