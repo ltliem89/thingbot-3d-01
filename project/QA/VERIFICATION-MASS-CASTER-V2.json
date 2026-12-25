@@ -1,0 +1,70 @@
+{
+ "source": "/home/hatch/workspace/goals/fanroc-2026-2027-management-web/hidden_files/sprint-5h-25-12-2026/climb-v31/model_climb_v31.json",
+ "parts": 307,
+ "before": {
+  "mass_g": 2414.73,
+  "cg_mm": [
+   -4.606,
+   140.351,
+   -25.817
+  ],
+  "caster0_pct": 28.142,
+  "caster8_pct": 28.277,
+  "mass_plus_8balls_g": 2436.33
+ },
+ "after": {
+  "mass_g": 2364.73,
+  "cg_mm": [
+   -4.245,
+   138.832,
+   -24.405
+  ],
+  "caster0_pct": 29.041,
+  "caster8_pct": 29.171,
+  "mass_plus_8balls_g": 2386.33
+ },
+ "sensitivity_offsets_80pct": {
+  "mass_g": 2374.73,
+  "cg_mm": [
+   -4.318,
+   139.141,
+   -24.634
+  ],
+  "caster0_pct": 28.896,
+  "caster8_pct": 29.026
+ },
+ "sensitivity_no_tier1b": {
+  "mass_g": 2374.73,
+  "caster0_pct": 28.804,
+  "caster8_pct": 28.935
+ },
+ "envelope_aabb_stowed_mm": {
+  "min": [
+   -145.0,
+   0.0,
+   -159.82
+  ],
+  "max": [
+   145.0,
+   454.0,
+   131.0
+  ],
+  "size": [
+   290.0,
+   454.0,
+   290.82
+  ]
+ },
+ "sweep_overlaps_gt0p5": 58,
+ "sweep_new_review": 0,
+ "sweep_preexisting_aabb": 44,
+ "sweep_declared_joint": 14,
+ "targets": {
+  "mass_max_g": 2380,
+  "caster0_range_pct": [
+   28.8,
+   29.2
+  ]
+ },
+ "labels": "PARTIAL/DRAFT SIM_UNCALIBRATED; offset masses coupon-gated targets, not measured; caster not four-point weighed"
+}

@@ -1,0 +1,1085 @@
+{
+ "_meta": {
+  "status": "SIM_UNCALIBRATED",
+  "calibration": "Chua hieu chinh bang so do that; moi so la baseline R3 / de xuat R4 / gia thiet sang loc, khong phai do that",
+  "units": "mm cho hinh hoc (SI m/kg/N/s/rad khi chay solver: mm/1000)",
+  "axes": {
+   "x": "left (trai)",
+   "y": "up (len)",
+   "z": "forward (tien)"
+  },
+  "origin": "floor (mat san Y=0)",
+  "rule_snapshot": "2026-12-08",
+  "source_commit": "f4afe956f4dfa3e2c98834ceca87ae36cd49fb1b",
+  "provenance": "DATA/parameters.json + DATA/transmission.csv + DATA/calculations.csv (hg1-mule-handoff); timing/scoring tu 02_RULES_AND_FIELD.md snapshot 08/12/2026",
+  "generated": "2026-12-24 partial-7 audit"
+ },
+ "parameters": {
+  "R3_baseline": {
+   "battery_box_mm": [
+    [
+     -31,
+     17,
+     -129
+    ],
+    [
+     31,
+     36,
+     -68
+    ]
+   ],
+   "belt_pitch_mm": 2,
+   "drive_center_mm": 110,
+   "drive_track_mm": 259,
+   "envelope_mm": [
+    290,
+    252.2,
+    272
+   ],
+   "intake_angle_deg": 62,
+   "intake_axes_yz_mm": [
+    [
+     40,
+     20
+    ],
+    [
+     236.014,
+     -84.223
+    ]
+   ],
+   "intake_belt_x_mm": [
+    -72,
+    72
+   ],
+   "jack_yz_mm": [
+    91.27,
+    94.52
+   ],
+   "paddle_count": 8,
+   "paddle_pitch_mm": 64,
+   "roller_yz_mm": [
+    68.65,
+    86.5
+   ],
+   "wheel_centers_mm": [
+    [
+     129.5,
+     30,
+     -72.5
+    ],
+    [
+     -129.5,
+     30,
+     -72.5
+    ],
+    [
+     129.5,
+     30,
+     37.5
+    ],
+    [
+     -129.5,
+     30,
+     37.5
+    ]
+   ],
+   "wheel_diameter_mm": 60,
+   "wheel_width_mm": 31
+  },
+  "R4_proposed": {
+   "M4_ratio": 6,
+   "chute_gate_local_s_n_mm": [
+    132,
+    48
+   ],
+   "chute_length_mm": 180,
+   "chute_pivot_xyz_mm": [
+    0,
+    190,
+    90
+   ],
+   "drum_radius_mm": [
+    10,
+    18
+   ],
+   "drum_width_mm": 34,
+   "flag_arm_mm": 230,
+   "flag_grip_above_base_mm": 90,
+   "flag_pivot_xyz_mm": [
+    -115,
+    330,
+    -10
+   ],
+   "hopper_bottom_yz_mm": [
+    [
+     212,
+     -50
+    ],
+    [
+     190,
+     90
+    ]
+   ],
+   "hopper_inner_x_mm": [
+    -90,
+    90
+   ],
+   "mast_feet_xyz_mm": [
+    [
+     -42,
+     40,
+     -125
+    ],
+    [
+     42,
+     40,
+     -125
+    ]
+   ],
+   "mast_height_extend_mm": 680,
+   "mast_height_stow_mm": 420,
+   "mast_overlap_min_mm": 120,
+   "mast_segments_mm": [
+    380,
+    380
+   ],
+   "reeving": 2
+  },
+  "assumptions": {
+   "climb_load_factor": 2,
+   "drive_efficiency": 0.85,
+   "drive_torque_margin": 1.5,
+   "g_mps2": 9.81,
+   "inertia_y_kgm2": 0.025,
+   "reeve_efficiency": 0.75,
+   "rolling_resistance": 0.04,
+   "servo_belt_efficiency": 0.85,
+   "turn_resistance_eff": 0.4,
+   "winch_belt_efficiency": 0.7
+  },
+  "axis_order": "XYZ",
+  "control_targets": {
+   "accel_mps2": 0.75,
+   "belt_speed_mps": 0.226,
+   "belt_speed_target_mps": 0.2,
+   "belt_speed_achieved_mps": null,
+   "belt_target_met": false,
+   "belt_bench_jam_required": true,
+   "belt_note": "M3 48:20 dai190 tam60.34: 0.226 m/s GIAY tai 5V; bench tai/pin thap/dong/ket BLOCKED, chua do",
+   "ps2_link_timeout_ms": 150,
+   "ps2_stop_target_ms": 200,
+   "ps2_reconnect_needs_neutral": true,
+   "chute_stop_offset_mm": {
+    "fire": 96,
+    "r1": 96,
+    "r2": 165,
+    "r3": 176
+   },
+   "chute_stop_note": "tam ngang dau mang ~ theo dich, chenh ~80mm, diem dung rieng tung dich, chua do bench",
+   "s5_load_bearing": false,
+   "pawl": "coc khoa truc tiep tang/banh 96 giu tai; S5 chi gat cam; mat dien/PS2 khong tu nha",
+   "caster_z_current_mm": 87,
+   "caster_z_planned_mm": 87,
+   "wheelbase_current_mm": 157,
+   "wheelbase_planned_mm": 157,
+   "half_track_K_mm": 128,
+   "command_period_ms": 10,
+   "intake_speed_dense_mps": 0.1,
+   "intake_speed_sparse_mps": 0.226,
+   "jerk_mps3": 5,
+   "speed_mps": 0.28,
+   "yaw_accel_rad_s2": 3,
+   "reverse_speed_mps": 0.18,
+   "belt_speed_paper_mps": 0.226,
+   "belt_target_met_paper": true,
+   "belt_bench_verified": false
+  },
+  "coordinates": {
+   "origin": "floor",
+   "original_Ydoc": "132.5 - z_mm",
+   "units": "mm",
+   "x": "left",
+   "y": "up",
+   "z": "forward"
+  },
+  "mass_target_kg": [
+   2.2,
+   2.4
+  ],
+  "revision": "R4-handoff-proposed",
+  "rule_active_mm": [
+   300,
+   850,
+   500
+  ],
+  "rule_snapshot": "2026-12-08",
+  "rule_start_mm": [
+   300,
+   500,
+   300
+  ],
+  "source_commit": "f4afe956f4dfa3e2c98834ceca87ae36cd49fb1b",
+  "status": "R3 CAD baseline; R4 placement proposals not collision or physical validated; see measurements.json",
+  "width_target_mm": 290
+ },
+ "transmission": [
+  {
+   "stage": "M1 rear-front",
+   "in_teeth": 20,
+   "out_teeth": 20,
+   "pitch_mm": 2,
+   "belt_mm": 260,
+   "belt_teeth": 130,
+   "width_mm": 6,
+   "ratio_reduction": 1,
+   "center_mm": 110,
+   "pitch_d_in_mm": 12.732,
+   "pitch_d_out_mm": 12.732,
+   "basis": "R3"
+  },
+  {
+   "stage": "M2 rear-front",
+   "in_teeth": 20,
+   "out_teeth": 20,
+   "pitch_mm": 2,
+   "belt_mm": 260,
+   "belt_teeth": 130,
+   "width_mm": 6,
+   "ratio_reduction": 1,
+   "center_mm": 110,
+   "pitch_d_in_mm": 12.732,
+   "pitch_d_out_mm": 12.732,
+   "basis": "R3"
+  },
+  {
+   "stage": "M3 motor-top",
+   "in_teeth": 20,
+   "out_teeth": 24,
+   "pitch_mm": 2,
+   "belt_mm": 180,
+   "belt_teeth": 90,
+   "width_mm": 6,
+   "ratio_reduction": 1.2,
+   "center_mm": 67.988,
+   "pitch_d_in_mm": 12.732,
+   "pitch_d_out_mm": 15.279,
+   "basis": "R3"
+  },
+  {
+   "stage": "M3 dual elevator",
+   "in_teeth": 34,
+   "out_teeth": 34,
+   "pitch_mm": 2,
+   "belt_mm": 512,
+   "belt_teeth": 256,
+   "width_mm": 6,
+   "ratio_reduction": 1,
+   "center_mm": 222,
+   "pitch_d_in_mm": 21.645,
+   "pitch_d_out_mm": 21.645,
+   "basis": "R3 two belts"
+  },
+  {
+   "stage": "M3 top-jack",
+   "in_teeth": 20,
+   "out_teeth": 20,
+   "pitch_mm": 2,
+   "belt_mm": 500,
+   "belt_teeth": 250,
+   "width_mm": 6,
+   "ratio_reduction": 1,
+   "center_mm": 230,
+   "pitch_d_in_mm": 12.732,
+   "pitch_d_out_mm": 12.732,
+   "basis": "R3"
+  },
+  {
+   "stage": "M3 jack-roller spur module1",
+   "in_teeth": 20,
+   "out_teeth": 28,
+   "pitch_mm": "NA",
+   "belt_mm": "NA",
+   "belt_teeth": "NA",
+   "width_mm": 6,
+   "ratio_reduction": 1.4,
+   "center_mm": 24,
+   "pitch_d_in_mm": 20,
+   "pitch_d_out_mm": 28,
+   "basis": "R3 reverse; gear face verify"
+  },
+  {
+   "stage": "S1 optional",
+   "in_teeth": 25,
+   "out_teeth": 20,
+   "pitch_mm": 2,
+   "belt_mm": 146,
+   "belt_teeth": 73,
+   "width_mm": 6,
+   "ratio_reduction": 0.8,
+   "center_mm": "SEE_CALC",
+   "pitch_d_in_mm": 15.915,
+   "pitch_d_out_mm": 12.732,
+   "basis": "R4 increases angle"
+  },
+  {
+   "stage": "S4 arm",
+   "in_teeth": 20,
+   "out_teeth": 36,
+   "pitch_mm": 2,
+   "belt_mm": 200,
+   "belt_teeth": 100,
+   "width_mm": 6,
+   "ratio_reduction": 1.8,
+   "center_mm": "SEE_CALC",
+   "pitch_d_in_mm": 12.732,
+   "pitch_d_out_mm": 22.918,
+   "basis": "R4"
+  },
+  {
+   "stage": "M4 winch",
+   "in_teeth": 16,
+   "out_teeth": 96,
+   "pitch_mm": 2,
+   "belt_mm": 234,
+   "belt_teeth": 117,
+   "width_mm": "9_or_12",
+   "ratio_reduction": 6,
+   "center_mm": "SEE_CALC",
+   "pitch_d_in_mm": 10.186,
+   "pitch_d_out_mm": 61.115,
+   "basis": "R4 width rating pending"
+  }
+ ],
+ "calculations_screening": {
+  "drive.center": {
+   "value": 110.0,
+   "unit": "mm",
+   "basis": "ideal pitch geometry; confirm actual belt and travel"
+  },
+  "drive.D_pitch1": {
+   "value": 12.732395,
+   "unit": "mm",
+   "basis": "ideal pitch geometry; confirm actual belt and travel"
+  },
+  "drive.D_pitch2": {
+   "value": 12.732395,
+   "unit": "mm",
+   "basis": "ideal pitch geometry; confirm actual belt and travel"
+  },
+  "drive.ratio_out_to_in_reduction": {
+   "value": 1.0,
+   "unit": "1",
+   "basis": "ideal pitch geometry; confirm actual belt and travel"
+  },
+  "M3.center": {
+   "value": 67.988077,
+   "unit": "mm",
+   "basis": "ideal pitch geometry; confirm actual belt and travel"
+  },
+  "M3.D_pitch1": {
+   "value": 12.732395,
+   "unit": "mm",
+   "basis": "ideal pitch geometry; confirm actual belt and travel"
+  },
+  "M3.D_pitch2": {
+   "value": 15.278875,
+   "unit": "mm",
+   "basis": "ideal pitch geometry; confirm actual belt and travel"
+  },
+  "M3.ratio_out_to_in_reduction": {
+   "value": 1.2,
+   "unit": "1",
+   "basis": "ideal pitch geometry; confirm actual belt and travel"
+  },
+  "elevator.center": {
+   "value": 222.0,
+   "unit": "mm",
+   "basis": "ideal pitch geometry; confirm actual belt and travel"
+  },
+  "elevator.D_pitch1": {
+   "value": 21.645072,
+   "unit": "mm",
+   "basis": "ideal pitch geometry; confirm actual belt and travel"
+  },
+  "elevator.D_pitch2": {
+   "value": 21.645072,
+   "unit": "mm",
+   "basis": "ideal pitch geometry; confirm actual belt and travel"
+  },
+  "elevator.ratio_out_to_in_reduction": {
+   "value": 1.0,
+   "unit": "1",
+   "basis": "ideal pitch geometry; confirm actual belt and travel"
+  },
+  "aux.center": {
+   "value": 230.0,
+   "unit": "mm",
+   "basis": "ideal pitch geometry; confirm actual belt and travel"
+  },
+  "aux.D_pitch1": {
+   "value": 12.732395,
+   "unit": "mm",
+   "basis": "ideal pitch geometry; confirm actual belt and travel"
+  },
+  "aux.D_pitch2": {
+   "value": 12.732395,
+   "unit": "mm",
+   "basis": "ideal pitch geometry; confirm actual belt and travel"
+  },
+  "aux.ratio_out_to_in_reduction": {
+   "value": 1.0,
+   "unit": "1",
+   "basis": "ideal pitch geometry; confirm actual belt and travel"
+  },
+  "S1.center": {
+   "value": 50.474906,
+   "unit": "mm",
+   "basis": "ideal pitch geometry; confirm actual belt and travel"
+  },
+  "S1.D_pitch1": {
+   "value": 15.915494,
+   "unit": "mm",
+   "basis": "ideal pitch geometry; confirm actual belt and travel"
+  },
+  "S1.D_pitch2": {
+   "value": 12.732395,
+   "unit": "mm",
+   "basis": "ideal pitch geometry; confirm actual belt and travel"
+  },
+  "S1.ratio_out_to_in_reduction": {
+   "value": 0.8,
+   "unit": "1",
+   "basis": "ideal pitch geometry; confirm actual belt and travel"
+  },
+  "S4.center": {
+   "value": 71.819345,
+   "unit": "mm",
+   "basis": "ideal pitch geometry; confirm actual belt and travel"
+  },
+  "S4.D_pitch1": {
+   "value": 12.732395,
+   "unit": "mm",
+   "basis": "ideal pitch geometry; confirm actual belt and travel"
+  },
+  "S4.D_pitch2": {
+   "value": 22.918312,
+   "unit": "mm",
+   "basis": "ideal pitch geometry; confirm actual belt and travel"
+  },
+  "S4.ratio_out_to_in_reduction": {
+   "value": 1.8,
+   "unit": "1",
+   "basis": "ideal pitch geometry; confirm actual belt and travel"
+  },
+  "M4.center": {
+   "value": 54.991125,
+   "unit": "mm",
+   "basis": "ideal pitch geometry; confirm actual belt and travel"
+  },
+  "M4.D_pitch1": {
+   "value": 10.185916,
+   "unit": "mm",
+   "basis": "ideal pitch geometry; confirm actual belt and travel"
+  },
+  "M4.D_pitch2": {
+   "value": 61.115498,
+   "unit": "mm",
+   "basis": "ideal pitch geometry; confirm actual belt and travel"
+  },
+  "M4.ratio_out_to_in_reduction": {
+   "value": 6.0,
+   "unit": "1",
+   "basis": "ideal pitch geometry; confirm actual belt and travel"
+  },
+  "drive.T_straight_margin_m2_mu0.2": {
+   "value": 0.06048,
+   "unit": "Nm",
+   "basis": "screening 1.5x"
+  },
+  "drive.T_turn_margin_m2_mu0.2": {
+   "value": 0.062499,
+   "unit": "Nm",
+   "basis": "mu_eff and I assumed"
+  },
+  "drive.T_straight_margin_m2_mu0.4": {
+   "value": 0.06048,
+   "unit": "Nm",
+   "basis": "screening 1.5x"
+  },
+  "drive.T_turn_margin_m2_mu0.4": {
+   "value": 0.093463,
+   "unit": "Nm",
+   "basis": "mu_eff and I assumed"
+  },
+  "drive.T_straight_margin_m2_mu0.6": {
+   "value": 0.06048,
+   "unit": "Nm",
+   "basis": "screening 1.5x"
+  },
+  "drive.T_turn_margin_m2_mu0.6": {
+   "value": 0.124427,
+   "unit": "Nm",
+   "basis": "mu_eff and I assumed"
+  },
+  "climb.rope_design_m2_r0.01": {
+   "value": 26.16,
+   "unit": "N",
+   "basis": "2x load; reeve efficiency .75"
+  },
+  "climb.T_drum_m2_r0.01": {
+   "value": 0.2616,
+   "unit": "Nm",
+   "basis": "screening only"
+  },
+  "climb.T_M4_m2_r0.01": {
+   "value": 0.062286,
+   "unit": "Nm",
+   "basis": "screening only"
+  },
+  "climb.RPM_M4_v20mm_s_r0.01": {
+   "value": 229.183118,
+   "unit": "rpm",
+   "basis": "loaded target"
+  },
+  "climb.rope_design_m2_r0.014": {
+   "value": 26.16,
+   "unit": "N",
+   "basis": "2x load; reeve efficiency .75"
+  },
+  "climb.T_drum_m2_r0.014": {
+   "value": 0.36624,
+   "unit": "Nm",
+   "basis": "screening only"
+  },
+  "climb.T_M4_m2_r0.014": {
+   "value": 0.0872,
+   "unit": "Nm",
+   "basis": "screening only"
+  },
+  "climb.RPM_M4_v20mm_s_r0.014": {
+   "value": 163.702227,
+   "unit": "rpm",
+   "basis": "loaded target"
+  },
+  "climb.rope_design_m2_r0.018": {
+   "value": 26.16,
+   "unit": "N",
+   "basis": "2x load; reeve efficiency .75"
+  },
+  "climb.T_drum_m2_r0.018": {
+   "value": 0.47088,
+   "unit": "Nm",
+   "basis": "screening only"
+  },
+  "climb.T_M4_m2_r0.018": {
+   "value": 0.112114,
+   "unit": "Nm",
+   "basis": "screening only"
+  },
+  "climb.RPM_M4_v20mm_s_r0.018": {
+   "value": 127.323954,
+   "unit": "rpm",
+   "basis": "loaded target"
+  },
+  "drive.T_straight_margin_m2.2_mu0.2": {
+   "value": 0.066528,
+   "unit": "Nm",
+   "basis": "screening 1.5x"
+  },
+  "drive.T_turn_margin_m2.2_mu0.2": {
+   "value": 0.067672,
+   "unit": "Nm",
+   "basis": "mu_eff and I assumed"
+  },
+  "drive.T_straight_margin_m2.2_mu0.4": {
+   "value": 0.066528,
+   "unit": "Nm",
+   "basis": "screening 1.5x"
+  },
+  "drive.T_turn_margin_m2.2_mu0.4": {
+   "value": 0.101733,
+   "unit": "Nm",
+   "basis": "mu_eff and I assumed"
+  },
+  "drive.T_straight_margin_m2.2_mu0.6": {
+   "value": 0.066528,
+   "unit": "Nm",
+   "basis": "screening 1.5x"
+  },
+  "drive.T_turn_margin_m2.2_mu0.6": {
+   "value": 0.135794,
+   "unit": "Nm",
+   "basis": "mu_eff and I assumed"
+  },
+  "climb.rope_design_m2.2_r0.01": {
+   "value": 28.776,
+   "unit": "N",
+   "basis": "2x load; reeve efficiency .75"
+  },
+  "climb.T_drum_m2.2_r0.01": {
+   "value": 0.28776,
+   "unit": "Nm",
+   "basis": "screening only"
+  },
+  "climb.T_M4_m2.2_r0.01": {
+   "value": 0.068514,
+   "unit": "Nm",
+   "basis": "screening only"
+  },
+  "climb.rope_design_m2.2_r0.014": {
+   "value": 28.776,
+   "unit": "N",
+   "basis": "2x load; reeve efficiency .75"
+  },
+  "climb.T_drum_m2.2_r0.014": {
+   "value": 0.402864,
+   "unit": "Nm",
+   "basis": "screening only"
+  },
+  "climb.T_M4_m2.2_r0.014": {
+   "value": 0.09592,
+   "unit": "Nm",
+   "basis": "screening only"
+  },
+  "climb.rope_design_m2.2_r0.018": {
+   "value": 28.776,
+   "unit": "N",
+   "basis": "2x load; reeve efficiency .75"
+  },
+  "climb.T_drum_m2.2_r0.018": {
+   "value": 0.517968,
+   "unit": "Nm",
+   "basis": "screening only"
+  },
+  "climb.T_M4_m2.2_r0.018": {
+   "value": 0.123326,
+   "unit": "Nm",
+   "basis": "screening only"
+  },
+  "drive.T_straight_margin_m2.4_mu0.2": {
+   "value": 0.072576,
+   "unit": "Nm",
+   "basis": "screening 1.5x"
+  },
+  "drive.T_turn_margin_m2.4_mu0.2": {
+   "value": 0.072846,
+   "unit": "Nm",
+   "basis": "mu_eff and I assumed"
+  },
+  "drive.T_straight_margin_m2.4_mu0.4": {
+   "value": 0.072576,
+   "unit": "Nm",
+   "basis": "screening 1.5x"
+  },
+  "drive.T_turn_margin_m2.4_mu0.4": {
+   "value": 0.110003,
+   "unit": "Nm",
+   "basis": "mu_eff and I assumed"
+  },
+  "drive.T_straight_margin_m2.4_mu0.6": {
+   "value": 0.072576,
+   "unit": "Nm",
+   "basis": "screening 1.5x"
+  },
+  "drive.T_turn_margin_m2.4_mu0.6": {
+   "value": 0.14716,
+   "unit": "Nm",
+   "basis": "mu_eff and I assumed"
+  },
+  "climb.rope_design_m2.4_r0.01": {
+   "value": 31.392,
+   "unit": "N",
+   "basis": "2x load; reeve efficiency .75"
+  },
+  "climb.T_drum_m2.4_r0.01": {
+   "value": 0.31392,
+   "unit": "Nm",
+   "basis": "screening only"
+  },
+  "climb.T_M4_m2.4_r0.01": {
+   "value": 0.074743,
+   "unit": "Nm",
+   "basis": "screening only"
+  },
+  "climb.rope_design_m2.4_r0.014": {
+   "value": 31.392,
+   "unit": "N",
+   "basis": "2x load; reeve efficiency .75"
+  },
+  "climb.T_drum_m2.4_r0.014": {
+   "value": 0.439488,
+   "unit": "Nm",
+   "basis": "screening only"
+  },
+  "climb.T_M4_m2.4_r0.014": {
+   "value": 0.10464,
+   "unit": "Nm",
+   "basis": "screening only"
+  },
+  "climb.rope_design_m2.4_r0.018": {
+   "value": 31.392,
+   "unit": "N",
+   "basis": "2x load; reeve efficiency .75"
+  },
+  "climb.T_drum_m2.4_r0.018": {
+   "value": 0.565056,
+   "unit": "Nm",
+   "basis": "screening only"
+  },
+  "climb.T_M4_m2.4_r0.018": {
+   "value": 0.134537,
+   "unit": "Nm",
+   "basis": "screening only"
+  },
+  "drive.T_straight_margin_m2.7_mu0.2": {
+   "value": 0.081648,
+   "unit": "Nm",
+   "basis": "screening 1.5x"
+  },
+  "drive.T_turn_margin_m2.7_mu0.2": {
+   "value": 0.080607,
+   "unit": "Nm",
+   "basis": "mu_eff and I assumed"
+  },
+  "drive.T_straight_margin_m2.7_mu0.4": {
+   "value": 0.081648,
+   "unit": "Nm",
+   "basis": "screening 1.5x"
+  },
+  "drive.T_turn_margin_m2.7_mu0.4": {
+   "value": 0.122409,
+   "unit": "Nm",
+   "basis": "mu_eff and I assumed"
+  },
+  "drive.T_straight_margin_m2.7_mu0.6": {
+   "value": 0.081648,
+   "unit": "Nm",
+   "basis": "screening 1.5x"
+  },
+  "drive.T_turn_margin_m2.7_mu0.6": {
+   "value": 0.16421,
+   "unit": "Nm",
+   "basis": "mu_eff and I assumed"
+  },
+  "climb.rope_design_m2.7_r0.01": {
+   "value": 35.316,
+   "unit": "N",
+   "basis": "2x load; reeve efficiency .75"
+  },
+  "climb.T_drum_m2.7_r0.01": {
+   "value": 0.35316,
+   "unit": "Nm",
+   "basis": "screening only"
+  },
+  "climb.T_M4_m2.7_r0.01": {
+   "value": 0.084086,
+   "unit": "Nm",
+   "basis": "screening only"
+  },
+  "climb.rope_design_m2.7_r0.014": {
+   "value": 35.316,
+   "unit": "N",
+   "basis": "2x load; reeve efficiency .75"
+  },
+  "climb.T_drum_m2.7_r0.014": {
+   "value": 0.494424,
+   "unit": "Nm",
+   "basis": "screening only"
+  },
+  "climb.T_M4_m2.7_r0.014": {
+   "value": 0.11772,
+   "unit": "Nm",
+   "basis": "screening only"
+  },
+  "climb.rope_design_m2.7_r0.018": {
+   "value": 35.316,
+   "unit": "N",
+   "basis": "2x load; reeve efficiency .75"
+  },
+  "climb.T_drum_m2.7_r0.018": {
+   "value": 0.635688,
+   "unit": "Nm",
+   "basis": "screening only"
+  },
+  "climb.T_M4_m2.7_r0.018": {
+   "value": 0.151354,
+   "unit": "Nm",
+   "basis": "screening only"
+  },
+  "chute.angle_tip38": {
+   "value": -57.612461,
+   "unit": "deg",
+   "basis": "point path; CAD correction needed"
+  },
+  "chute.z_tip38": {
+   "value": 186.415766,
+   "unit": "mm",
+   "basis": "point path; CAD correction needed"
+  },
+  "chute.angle_tip118": {
+   "value": -23.578178,
+   "unit": "deg",
+   "basis": "point path; CAD correction needed"
+  },
+  "chute.z_tip118": {
+   "value": 254.972725,
+   "unit": "mm",
+   "basis": "point path; CAD correction needed"
+  },
+  "chute.angle_tip153": {
+   "value": -11.862023,
+   "unit": "deg",
+   "basis": "point path; CAD correction needed"
+  },
+  "chute.z_tip153": {
+   "value": 266.156181,
+   "unit": "mm",
+   "basis": "point path; CAD correction needed"
+  },
+  "flag.angle_grip100": {
+   "value": -90.0,
+   "unit": "deg",
+   "basis": "point path"
+  },
+  "flag.z_grip100": {
+   "value": -10.0,
+   "unit": "mm",
+   "basis": "point path"
+  },
+  "flag.angle_grip250": {
+   "value": -20.354406,
+   "unit": "deg",
+   "basis": "point path"
+  },
+  "flag.z_grip250": {
+   "value": 205.638587,
+   "unit": "mm",
+   "basis": "point path"
+  },
+  "flag.angle_grip210": {
+   "value": -31.448981,
+   "unit": "deg",
+   "basis": "point path"
+  },
+  "flag.z_grip210": {
+   "value": 186.214169,
+   "unit": "mm",
+   "basis": "point path"
+  },
+  "drive.rpm_at_0_4": {
+   "value": 127.323954,
+   "unit": "rpm",
+   "basis": "assumed geometry/load; not measured"
+  },
+  "drive.yaw_K": {
+   "value": 0.1845,
+   "unit": "m",
+   "basis": "assumed geometry/load; not measured"
+  },
+  "drive.pitch_belt_deltaF_at_T0_11": {
+   "value": 17.27876,
+   "unit": "N",
+   "basis": "assumed geometry/load; not measured"
+  },
+  "drive.CG_margin_nominal": {
+   "value": 43.53211,
+   "unit": "mm",
+   "basis": "assumed geometry/load; not measured"
+  },
+  "intake.belt_rpm": {
+   "value": 176.470588,
+   "unit": "rpm",
+   "basis": "assumed geometry/load; not measured"
+  },
+  "intake.M3_rpm": {
+   "value": 211.764706,
+   "unit": "rpm",
+   "basis": "assumed geometry/load; not measured"
+  },
+  "intake.roller_rpm": {
+   "value": 126.05042,
+   "unit": "rpm",
+   "basis": "assumed geometry/load; not measured"
+  },
+  "intake.roller_surface": {
+   "value": 0.395999,
+   "unit": "m/s",
+   "basis": "assumed geometry/load; not measured"
+  },
+  "S1.servo_torque": {
+   "value": 0.467418,
+   "unit": "Nm",
+   "basis": "assumed geometry/load; not measured"
+  },
+  "S3.gate_torque": {
+   "value": 0.08,
+   "unit": "Nm",
+   "basis": "assumed geometry/load; not measured"
+  },
+  "S4.servo_torque": {
+   "value": 0.412918,
+   "unit": "Nm",
+   "basis": "assumed geometry/load; not measured"
+  },
+  "score.example_common": {
+   "value": 135.0,
+   "unit": "points",
+   "basis": "assumed geometry/load; not measured"
+  },
+  "intake.belt_T_F5": {
+   "value": 0.054113,
+   "unit": "Nm",
+   "basis": "excluding roller and losses"
+  },
+  "intake.belt_T_F10": {
+   "value": 0.108225,
+   "unit": "Nm",
+   "basis": "excluding roller and losses"
+  },
+  "intake.belt_T_F15": {
+   "value": 0.162338,
+   "unit": "Nm",
+   "basis": "excluding roller and losses"
+  }
+ },
+ "timing_s": {
+  "prestart_still": 10,
+  "match": 180,
+  "settle_after_stop": 5
+ },
+ "scoring": {
+  "orange": 5,
+  "green_R1": 5,
+  "green_R2": 10,
+  "green_R3": 15,
+  "flag_normal": 20,
+  "flag_all_3_grooves": 40,
+  "wrong_color": -3,
+  "climb_increments": [
+   0,
+   0.05,
+   0.1,
+   0.2
+  ],
+  "formula": "S=5*cam+5*R1+10*R2+15*R3+20*co_thuong+40*co_du_3_ranh-3*sai_mau; M=1+sum(4 muc leo); diem_tran=ceil(S*M)"
+ },
+ "field_snapshot_mm": {
+  "field": [
+   2400,
+   2400
+  ],
+  "ball_diameter": 40,
+  "groove_y": {
+   "R1": 15,
+   "decorative_no_score": 50,
+   "R2": 95,
+   "R3": 130
+  },
+  "flag_hole": {
+   "diameter": 45,
+   "depth": 45,
+   "y": 160
+  },
+  "bar": {
+   "y": 650,
+   "length": 1300,
+   "land_approx": 430,
+   "water_approx": 870,
+   "diameter": null
+  },
+  "mountain_approx": [
+   400,
+   400,
+   160
+  ],
+  "note": "Snapshot chua do san that; bar diameter null=BLOCKED, khong gia D22"
+ },
+ "actuators": {
+  "TT": {
+   "M1": "left drive",
+   "M2": "right drive",
+   "M3": "intake/elevator+roller",
+   "M4": "winch"
+  },
+  "servo": {
+   "S1": "MG996R chute",
+   "S2": "SG90 flag clamp",
+   "S3": "SG90 ball gate",
+   "S4": "MG996R flag arm",
+   "S5": "MG996R hook/clutch"
+  },
+  "strafe_independent": false,
+  "battery": "2x18650 series",
+  "control": "PS2 only (competition)"
+ },
+ "hardware_from_liem_links": {
+  "thingbot": "ESP32-C3 Core+Shield input5-9V servo GND-5V-S1..S5 rail current BLOCKED",
+  "thingblock": "0.6+ M1 left M2 right M3 intake M4 lift S1-S5",
+  "tt": "70x22x18 flat shaft D5.4 1:120 83rpm/5V design<=6V not8.4V",
+  "mg996r_travel_deg": 120,
+  "s1_servo_deg": 111.688,
+  "s4_servo_deg": 97.5,
+  "s5_design_deg": 60,
+  "ps2_receiver_envelope_mm": [
+   45,
+   32,
+   15
+  ],
+  "caster": "D25 height34 load/base BLOCKED"
+ },
+ "current_partial11": {
+  "revision": "R4-partial-11-staging-sprint5h-25-12-2026",
+  "status": "PARTIAL/DRAFT SIM_UNCALIBRATED",
+  "chassis": "2 yellow D65 direct TT1:120 x+-128 y32.5 z-70 + 2 ball casters D25 h34 x+-115 z87",
+  "envelope_stowed_mm": [
+   290,
+   454,
+   290.8
+  ],
+  "mass_estimate_g": 2375.15,
+  "mass_target_g": [
+   2200,
+   2400
+  ],
+  "mass_status": "PASS-SO estimate margin24.85g to2400, not weighed",
+  "cg_estimate_mm": [
+   -5.1,
+   138.42,
+   -24.6
+  ],
+  "front_caster_load_pct": 28.92,
+  "drive_load_pct": 71.08,
+  "thickness_mm": {
+   "ball_path": 1.5,
+   "stiff": 2,
+   "frame_beam": 3,
+   "pet_comb": 0.65
+  },
+  "ball_line": "mouth160 -> PET comb -> rollerD60x156 -> back plate/paddle pocket -> stripper fingers -> flap/hopper -> funnel -> mouth gate s12 -> gate s132 -> chute",
+  "transmission_current": {
+   "M1_M2": "direct TT1:120",
+   "M3": "48:20 step-up belt paper0.226m/s dai190 tam60.34; lower shaft20:20 jack;20:28 reverse roller; bench BLOCKED",
+   "M4": "16:96 drumD20 true reeving2:1 drum->movable pulley GPUL1 on mast->frame dead-end ANCH1",
+   "S1": "25:20 servo111.7deg",
+   "S4": "20:30 servo97.5deg"
+  },
+  "historical_note": "R3_baseline/transmission/calculations below are historical screening, not current chassis/M3/S4",
+  "tests_node": "52/52 PASS (kinematics SIM_UNCALIBRATED)",
+  "sweep": "static stowed508/active486 AABB pairs + dynamic200 poses/6 demos, 0 real interference >0.5mm (model)",
+  "front_caster_load_tray8_pct": 29.05,
+  "envelope_active_mm": [
+   290,
+   714,
+   426.0
+  ],
+  "print_volume_mm": [
+   256,
+   256,
+   256
+  ],
+  "print_note": "Sprint 5h 25/12: bed layout/coupon plan 256mm da lap (envelope); chua slicer/coupon/in that, khong READY_TO_PRINT",
+  "s3_pocket": "finger centres s36/s87=51mm, tip envelope6mm, pocket clear45mm for D40 ball; bench BLOCKED",
+  "parts": 288,
+  "stl_custom_parts": 170
+ }
+}

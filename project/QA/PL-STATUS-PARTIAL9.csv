@@ -1,0 +1,26 @@
+id,trang_thai_partial9,bang_chung_blocker
+PL-01,BLOCKED,BTC/24 muc/envelope500-850/MG90S-UBEC chua van ban; baseline bao thu giu
+PL-02,BLOCKED,san/nui/ranh/lo co/xa chua do; preset dung so snapshot
+PL-03,PASS-SO/BLOCKED,mass uoc 2361.9g bien38.1g PASS-SO; chua can that BLOCKED
+PL-04,PASS-SO/BLOCKED,CG -4.7/134.7/-24.5 caster29.01% tray0 29.14% tray8 PASS-SO; chua can 4 diem BLOCKED
+PL-05,BLOCKED,S2 pad/pin/lo xo dong/over-center trong model; bench kep/keo chua
+PL-06,BLOCKED,S3 ngon/tip/tay/cam/lo xo lech pha; bench dung1 chua
+PL-07,BLOCKED,S5 cam/follower/link2doan + ratchet/pawl pin/spring; treo mat dien chua
+PL-08,BLOCKED,guide 2 collar POM + chot lo xo + chi thi; truot/150N chua
+PL-09,BLOCKED,neo thimble/ferrule + puly dan + day 3 doan ne vong bang; WLL/BTC chua
+PL-10,BLOCKED,dai S1 L106 giu; S4/M4/M3 tensioner/dinh muc chua
+PL-11,BLOCKED,boss seat625/insert mau; coupon/in de sau kho256
+PL-12,BLOCKED,rail5V chua bench; sequencing ghi CONTROL
+PL-13,BLOCKED,cong M1-M4 ap/dong/rpm chua bench; M3 0.169 chua0.20
+PL-14,BLOCKED,"lai/caster chua chay that; caster z87, go5mm 1.33x tai canh bao"
+PL-15,BLOCKED,intake hinh hoc thong; bench100 bong chua
+PL-16,BLOCKED,khay/flap/pheu/escapement; diem dung116/174/181; bench xa chua
+PL-17,BLOCKED,S1/S4 goc so dat; torque/backlash that chua
+PL-18,BLOCKED,caster/banh dinh muc/de/hub chua do
+PL-19,BLOCKED,khung khoet1.5/2/3 giu duong luc; FEA/vong chua
+PL-20,BLOCKED,"envelope day/vit/caster trong model, ENVELOPE_CONTACT gap28/mo27; khe che tao chua chung minh"
+PL-21,BLOCKED,physics solver/timestep SIM_UNCALIBRATED
+PL-22,PASS-SO,failsafe PS2/Pause/mat dien sim+viewer nut; firmware that BLOCKED
+PL-23,PASS-SO,237 chi tiet/143 STL/STEP-GLB-model-spec dong bo; CAD analytic BLOCKED
+PL-24,BLOCKED,prototype chua in/lap
+PL-25,BLOCKED,20 tran tap chua

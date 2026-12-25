@@ -1,0 +1,106 @@
+{
+  "status": "PARTIAL/DRAFT SIM_UNCALIBRATED",
+  "parts_before": 288,
+  "parts_after": 300,
+  "mass_before_g": 2375.1499999999996,
+  "mass_after_g": 2372.25,
+  "mass_delta_g": -2.899999999999636,
+  "mass_margin_to_2400_g": 27.75,
+  "mass_with_8_balls_2p7g": 2393.85,
+  "cg_before_mm": [
+    -5.100519967159969,
+    138.42026523979857,
+    -24.59572079004788
+  ],
+  "cg_after_mm": [
+    -4.6243439772368,
+    138.28896321395618,
+    -25.176215084616807
+  ],
+  "caster_before_pct": 28.91992306366377,
+  "caster_after_pct": 28.55018147476637,
+  "envelope_aabb_naive_rotation_ignored_stowed": [
+    [
+      -213.0,
+      0.0,
+      -159.82
+    ],
+    [
+      145.0,
+      454.0,
+      192.5255790864059
+    ],
+    [
+      358.0,
+      454.0,
+      352.3455790864059
+    ]
+  ],
+  "envelope_aabb_naive_rotation_ignored_extended": [
+    [
+      -213.0,
+      0.0,
+      -159.82
+    ],
+    [
+      145.0,
+      714.0,
+      192.5255790864059
+    ],
+    [
+      358.0,
+      714.0,
+      352.3455790864059
+    ]
+  ],
+  "envelope_note": "Naive AABB ignores part rotation and is not comparable with staging 290mm envelope; new climb parts bounds x<=117, z>=-152, y stowed<=454, y extended<=714.",
+  "sweep_rows": 64,
+  "sweep_review_rows": 0,
+  "kinematics": {
+    "6": {
+      "drum_rpm": 13.833333333333334,
+      "lift_mm_s_noload": 10.864674593664704,
+      "lift_80mm_s_noload": 7.36331302979371,
+      "deploy_mm_s_noload": 10.864674593664704,
+      "deploy_260mm_s_noload": 23.93076734682956,
+      "tt_torque_kgcm_lift": 0.32947916666666666,
+      "torque_margin_vs_1kgcm_page": 3.0350932658868164
+    },
+    "4": {
+      "drum_rpm": 20.75,
+      "lift_mm_s_noload": 16.297011890497053,
+      "lift_80mm_s_noload": 4.908875353195808,
+      "deploy_mm_s_noload": 16.297011890497053,
+      "deploy_260mm_s_noload": 15.953844897886375,
+      "tt_torque_kgcm_lift": 0.49421875000000004,
+      "torque_margin_vs_1kgcm_page": 2.023395510591211
+    },
+    "3": {
+      "drum_rpm": 27.666666666666668,
+      "lift_mm_s_noload": 21.729349187329408,
+      "lift_80mm_s_noload": 3.681656514896855,
+      "deploy_mm_s_noload": 21.729349187329408,
+      "deploy_260mm_s_noload": 11.96538367341478,
+      "tt_torque_kgcm_lift": 0.6589583333333333,
+      "torque_margin_vs_1kgcm_page": 1.5175466329434082
+    },
+    "2": {
+      "drum_rpm": 41.5,
+      "lift_mm_s_noload": 32.59402378099411,
+      "lift_80mm_s_noload": 2.454437676597904,
+      "deploy_mm_s_noload": 32.59402378099411,
+      "deploy_260mm_s_noload": 7.976922448943188,
+      "tt_torque_kgcm_lift": 0.9884375000000001,
+      "torque_margin_vs_1kgcm_page": 1.0116977552956055
+    }
+  },
+  "cable_sync": {
+    "deploy_mast_mm": 260,
+    "lift_cable_pay_mm": 520,
+    "deploy_cable_wind_mm": 260,
+    "lift_frame_mm": 80,
+    "lift_cable_wind_mm": 160,
+    "deploy_cable_pay_mm": 80,
+    "deploy_segment_change_lift_mm": 80
+  }
+}

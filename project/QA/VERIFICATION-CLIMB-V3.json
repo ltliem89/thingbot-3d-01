@@ -1,0 +1,55 @@
+{
+ "status": "PARTIAL/DRAFT SIM_UNCALIBRATED",
+ "parts": 307,
+ "pin": {
+  "tip_engaged_x": 46.0,
+  "upper_od_x": 48.0,
+  "retract_mm": 6.0,
+  "tip_retracted_x": 52.0,
+  "clear_mm": 4.0,
+  "s5_drum_pitch_r": 20,
+  "pull_lift_release_25deg_mm": 8.73,
+  "pull_deploy_40deg_mm": 13.96,
+  "bowden_loss_allow_mm": 1.5,
+  "net_lift_release_mm": 7.23,
+  "required_plus_margin_mm": 7.0
+ },
+ "cable": {
+  "lift_cable_d": 2.0,
+  "lift_groove_bottom_d": 28,
+  "lift_pitch_r": 15.0,
+  "deploy_cable_d": 1.5,
+  "deploy_groove_bottom_d": 13.5,
+  "deploy_pitch_r": 7.5,
+  "ratio": 2.0,
+  "sync_error_ideal_mm": 0,
+  "fleet_angle_deg": 0.0,
+  "lift_turns_pay": 5.52,
+  "deploy_turns_wind": 5.52,
+  "anchor_adjust_mm": 6,
+  "series_spring": "k~2N/mm preload5N TARGET"
+ },
+ "mass_model_g": 2414.73,
+ "mass_model_with_8_balls_g": 2436.33,
+ "cg_model_mm": [
+  -4.61,
+  140.35,
+  -25.82
+ ],
+ "caster_model_pct": 28.14,
+ "mass_target_offsets_g": 106.6,
+ "mass_tier_rear_offsets_only_g": 2375.83,
+ "mass_tier_rear_offsets_with_balls_g": 2397.43,
+ "mass_if_all_offsets_g": 2308.13,
+ "mass_if_all_offsets_with_balls_g": 2329.73,
+ "cg_target_mm": [
+  -4.25,
+  139.24,
+  -25.95
+ ],
+ "caster_target_pct": 28.05,
+ "sweep_rows": 233,
+ "sweep_review_rows": 1,
+ "overlap_extended_mm": 60,
+ "note": "overlap: lower top400, upper bottom extended340 => 60mm; guide collar at395"
+}

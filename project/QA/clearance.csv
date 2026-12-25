@@ -1,0 +1,13 @@
+id,check,value,limit,status,evidence
+I01,stowed envelope X,290.0,<=300,PASS,builder bbox/CG from model.json; sweep not full CAD
+I01,stowed envelope Y,454.0,<=500,PASS,builder bbox/CG from model.json; sweep not full CAD
+I01,stowed envelope Z,290.8,<=300,PASS,builder bbox/CG from model.json; sweep not full CAD
+I02,active envelope X (chute/flag/mast poses in sim),290,<=300,PASS,builder bbox/CG from model.json; sweep not full CAD
+I02,active envelope Y mast extended hook top,714,<=850,PASS,builder bbox/CG from model.json; sweep not full CAD
+I02,active envelope Z chute tip R1,426.0,<=500,PASS,builder bbox/CG from model.json; sweep not full CAD
+I03,wire clearance,n/a,>=5mm,BLOCKED,builder bbox/CG from model.json; sweep not full CAD
+I03,hard moving clearance sweep,n/a,>=2mm,BLOCKED,builder bbox/CG from model.json; sweep not full CAD
+I05,mass estimate kg,2.38,2.2-2.4 target,PASS,builder bbox/CG from model.json; sweep not full CAD
+I05,CG x mm,-5.1,+/-8,PASS,builder bbox/CG from model.json; sweep not full CAD
+I05,CG y mm,138.4,<=150 target,PASS,builder bbox/CG from model.json; sweep not full CAD
+I05,CG z mm,-24.6,-17.5+/-15,PASS,builder bbox/CG from model.json; sweep not full CAD

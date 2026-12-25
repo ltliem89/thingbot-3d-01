@@ -1,0 +1,13 @@
+metric,unit,partial11,partial12,delta,source_partial11,source_partial12,status,note
+version,-,R4-partial-11-staging,R4-partial-12-climb-v2-candidate,,staging,merge-climb,PARTIAL/DRAFT,Mot ban ung vien hien hanh; partial-10 khong ghi de
+parts,count,288,300,+12,part_map partial-11,model climb-v2,PASS-SO,12 envelope MAKE/BUY chua STL/STEP rieng
+mass tray0 estimate,g,2375.15,2372.25,-2.90,spec partial-11,model climb-v2,BLOCKED,Co dieu kien muc tieu giam F01/SHELL1/A08; khong dat 2392.15
+mass tray8 assumed,g,2396.75,2393.85,-2.90,spec partial-11,model climb-v2,BLOCKED,8 bong 2.7g gia dinh
+CG estimate,mm,-5.10/138.42/-24.60,-4.62/138.29/-25.18,,spec partial-11,model climb-v2,BLOCKED,Chua can 4 diem
+caster tray0,%,28.92,28.55,-0.37,spec partial-11,model climb-v2,BLOCKED,Bien duoi mong
+caster tray8,%,29.05,28.68,-0.37,spec partial-11,model climb-v2,BLOCKED,Gia dinh bong
+M4 winch ratio,-,16:96 (6:1),24:72 (3:1) dual-spool,fallback 20:80,model partial-11,climb-v2,BLOCKED,Bench dong/nhiet/stall
+deploy/lift speed paper,mm/s,7.2 lift,21.73 deploy+lift no-load,,spec partial-11,climb-v2 kinematics,BLOCKED,"260mm ~11.97s, 80mm ~3.68s khong tai"
+spec rows,count,381,398,+17,spec partial-11,spec partial-12,BLOCKED,"{'PARTIAL/DRAFT': 1, 'PASS-SO': 173, 'BLOCKED': 224}"
+STEP solids,count,288x2,300x2,+12x2,STEP partial-11,STEP partial-12,PASS-SO,Faceted
+TRAVERSE/Nuoc,-,locked,"locked hard, Dat only",,control-v2,climb-v2,BLOCKED,FAIL truyen dong doc xa

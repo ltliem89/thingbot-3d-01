@@ -1,0 +1,171 @@
+{
+  "model_revision": "R4-partial-15-insert-offset-candidate",
+  "parts": 307,
+  "unique_ids": 307,
+  "mass_g": 2364.73,
+  "cg_mm": [
+    -4.24,
+    138.83,
+    -24.4
+  ],
+  "caster_tray0_pct": 29.04,
+  "mass_plus8balls_g": 2386.33,
+  "caster_tray8_pct_assumed": 29.17,
+  "provisional_parts": 150,
+  "provisional_mass_g": 759.0,
+  "spec_rows": 427,
+  "spec_status": {
+    "PARTIAL/DRAFT": 1,
+    "PASS-SO": 158,
+    "BLOCKED": 267,
+    "FAIL": 1
+  },
+  "spec_fail": [
+    "TOAN_XE/TRAVERSE/Nuoc truyen dong doc xa"
+  ],
+  "part_map_rows": 307,
+  "bom_rows": 307,
+  "classification_rows": 307,
+  "step_stowed": {
+    "solid": 307,
+    "closed_shell": 307,
+    "open_shell": 0
+  },
+  "step_active": {
+    "solid": 307,
+    "closed_shell": 307,
+    "open_shell": 0
+  },
+  "detail_step": 170,
+  "stl_groups": {
+    "PRINT/STL": {
+      "count": 164,
+      "bad_mesh": [],
+      "box12": [],
+      "over256": []
+    },
+    "MAKE_REFERENCE": {
+      "count": 27,
+      "bad_mesh": [],
+      "box12": [],
+      "over256": [
+        [
+          "F01_assembly_ref.stl",
+          [
+            12.0,
+            300.0,
+            20.0
+          ]
+        ]
+      ]
+    },
+    "SELF_MAKE_LONG": {
+      "count": 4,
+      "bad_mesh": [],
+      "box12": [
+        "C01L_Mast_lower_alu_15x15x0.8_L380_L.stl",
+        "C01R_Mast_lower_alu_15x15x0.8_L380_R.stl",
+        "C02L_Mast_upper_alu_12x12x0.8_L380_L.stl",
+        "C02R_Mast_upper_alu_12x12x0.8_L380_R.stl"
+      ],
+      "over256": [
+        [
+          "C01L_Mast_lower_alu_15x15x0.8_L380_L.stl",
+          [
+            15.0,
+            380.0,
+            15.0
+          ]
+        ],
+        [
+          "C01R_Mast_lower_alu_15x15x0.8_L380_R.stl",
+          [
+            15.0,
+            380.0,
+            15.0
+          ]
+        ],
+        [
+          "C02L_Mast_upper_alu_12x12x0.8_L380_L.stl",
+          [
+            12.0,
+            380.0,
+            12.0
+          ]
+        ],
+        [
+          "C02R_Mast_upper_alu_12x12x0.8_L380_R.stl",
+          [
+            12.0,
+            380.0,
+            12.0
+          ]
+        ]
+      ]
+    },
+    "COUPONS": {
+      "count": 10,
+      "bad_mesh": [],
+      "box12": [],
+      "over256": []
+    },
+    "COUPONS_CLIMB": {
+      "count": 7,
+      "bad_mesh": [],
+      "box12": [],
+      "over256": []
+    },
+    "COUPONS_OFFSET": {
+      "count": 9,
+      "bad_mesh": [],
+      "box12": [],
+      "over256": []
+    },
+    "INSERT_DRAWINGS": {
+      "count": 81,
+      "bad_mesh": [],
+      "box12": [
+        "INS-FANCHBR-ALU-BAR.stl",
+        "INS-GUIDE2L-POM-PAD.stl",
+        "INS-GUIDE2R-POM-PAD.stl",
+        "INS-GUIDEL-POM-PAD.stl",
+        "INS-GUIDER-POM-PAD.stl"
+      ],
+      "over256": []
+    }
+  },
+  "stl_total": 302,
+  "dxf_count": 33,
+  "layout": {
+    "rows": 160,
+    "plates": 10,
+    "dup_ids": [],
+    "outside": [],
+    "overlaps": [],
+    "min_gap_mm_approx": 4.0
+  },
+  "renders": [
+    "active_back.png",
+    "active_bottom.png",
+    "active_front.png",
+    "active_left.png",
+    "active_right.png",
+    "active_top.png",
+    "contact_active.png",
+    "contact_stowed.png",
+    "stowed_back.png",
+    "stowed_bottom.png",
+    "stowed_front.png",
+    "stowed_left.png",
+    "stowed_right.png",
+    "stowed_top.png"
+  ],
+  "sim": {
+    "rc": 0,
+    "total_line": "TOTAL pass=52 fail=0"
+  },
+  "control": {
+    "rc": 0,
+    "total_line": "TOTAL pass=18 fail=0"
+  }
+}

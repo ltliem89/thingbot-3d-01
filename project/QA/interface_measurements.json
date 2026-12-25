@@ -1,0 +1,323 @@
+{
+  "_meta": {
+    "provenance": "Copy nguyen cau truc tu hg1-mule-handoff/DATA/measurements.json (khong sua gia tri); null = BLOCKED/chua do, khong bien null thanh 0",
+    "source_file": "hg1-mule-handoff/DATA/measurements.json",
+    "rule_snapshot": "2026-12-08",
+    "units": "mm (tru truong ghi rieng)",
+    "axes": "X trai, Y len, Z tien",
+    "null_field_count": 222,
+    "total_leaf_field_count": 229,
+    "measurement_group_count": 34,
+    "status": "BLOCKED cho moi truong null; gia tri khong-null la thiet ke/baseline noi bo, khong phai so do that",
+    "generated": "2026-12-24/25 HG1 R4 G0/QA (digital release, chua do that)"
+  },
+  "baseline_hub_fields": {
+    "TT_output": {
+      "body_to_axis_offset_mm": null,
+      "dimension_a_mm": null,
+      "dimension_b_mm": null,
+      "mount_hole_spacing_mm": null,
+      "profile": null,
+      "usable_length_mm": null
+    },
+    "internal_shaft_design_mm": 5,
+    "note": "Chưa đo. Không tạo profile hoặc adapter lắp khớp trước khi xác minh các trường này; shaft 5mm là lựa chọn thiết kế nội bộ, không là lỗ bánh thật.",
+    "units": "mm",
+    "wheel_effective_radius_under_load_mm": null,
+    "wheel_envelope": {
+      "count": 4,
+      "diameter_mm": 60,
+      "width_mm": 31
+    },
+    "wheel_mass_g": null,
+    "wheel_socket_left": {
+      "axial_protrusion_mm": null,
+      "depth_mm": null,
+      "dimension_a_mm": null,
+      "dimension_b_mm": null,
+      "profile": null
+    },
+    "wheel_socket_right": {
+      "axial_protrusion_mm": null,
+      "depth_mm": null,
+      "dimension_a_mm": null,
+      "dimension_b_mm": null,
+      "profile": null
+    }
+  },
+  "measurements": {
+    "BTC_latest_rule_confirmation": {
+      "date": null,
+      "evidence": null,
+      "instrument": null,
+      "uncertainty": null,
+      "unit": null,
+      "value": null
+    },
+    "GT2_actual_profile_belt_rating_tension": {
+      "date": null,
+      "evidence": null,
+      "instrument": null,
+      "uncertainty": null,
+      "unit": null,
+      "value": null
+    },
+    "PETG_TPU_material_strength_print_direction": {
+      "date": null,
+      "evidence": null,
+      "instrument": null,
+      "uncertainty": null,
+      "unit": null,
+      "value": null
+    },
+    "PS2_latency_timeout_ms": {
+      "date": null,
+      "evidence": null,
+      "instrument": null,
+      "uncertainty": null,
+      "unit": null,
+      "value": null
+    },
+    "TT_gear_ratio_each": {
+      "date": null,
+      "evidence": null,
+      "instrument": null,
+      "uncertainty": null,
+      "unit": null,
+      "value": null
+    },
+    "TT_loaded_torque_rpm_current_each": {
+      "date": null,
+      "evidence": null,
+      "instrument": null,
+      "uncertainty": null,
+      "unit": null,
+      "value": null
+    },
+    "TT_model_M1_M2_M3_M4": {
+      "date": null,
+      "evidence": null,
+      "instrument": null,
+      "uncertainty": null,
+      "unit": null,
+      "value": null
+    },
+    "TT_rated_voltage": {
+      "date": null,
+      "evidence": null,
+      "instrument": null,
+      "uncertainty": null,
+      "unit": null,
+      "value": null
+    },
+    "ThingBot_version_pinout_rail_voltage_current_limit": {
+      "date": null,
+      "evidence": null,
+      "instrument": null,
+      "uncertainty": null,
+      "unit": null,
+      "value": null
+    },
+    "ball_diameter_mass_compression_restitution": {
+      "date": null,
+      "evidence": null,
+      "instrument": null,
+      "uncertainty": null,
+      "unit": null,
+      "value": null
+    },
+    "bar_diameter_profile_height": {
+      "date": null,
+      "evidence": null,
+      "instrument": null,
+      "uncertainty": null,
+      "unit": null,
+      "value": null
+    },
+    "bar_rolling_resistance": {
+      "date": null,
+      "evidence": null,
+      "instrument": null,
+      "uncertainty": null,
+      "unit": null,
+      "value": null
+    },
+    "board_bbox_connector_clearance": {
+      "date": null,
+      "evidence": null,
+      "instrument": null,
+      "uncertainty": null,
+      "unit": null,
+      "value": null
+    },
+    "cell_model_capacity_current_limit_internal_resistance": {
+      "date": null,
+      "evidence": null,
+      "instrument": null,
+      "uncertainty": null,
+      "unit": null,
+      "value": null
+    },
+    "fastener_grade_and_thread_engagement": {
+      "date": null,
+      "evidence": null,
+      "instrument": null,
+      "uncertainty": null,
+      "unit": null,
+      "value": null
+    },
+    "flag_hole_actual_mm": {
+      "date": null,
+      "evidence": null,
+      "instrument": null,
+      "uncertainty": null,
+      "unit": null,
+      "value": null
+    },
+    "foam_force_vs_compression": {
+      "date": null,
+      "evidence": null,
+      "instrument": null,
+      "uncertainty": null,
+      "unit": null,
+      "value": null
+    },
+    "full_mass_CG_inertia": {
+      "date": null,
+      "evidence": null,
+      "instrument": null,
+      "uncertainty": null,
+      "unit": null,
+      "value": null
+    },
+    "gear_backlash_mm": {
+      "date": null,
+      "evidence": null,
+      "instrument": null,
+      "uncertainty": null,
+      "unit": null,
+      "value": null
+    },
+    "holder_bbox_and_mount": {
+      "date": null,
+      "evidence": null,
+      "instrument": null,
+      "uncertainty": null,
+      "unit": null,
+      "value": null
+    },
+    "mountain_groove_exact_geometry_and_position": {
+      "date": null,
+      "evidence": null,
+      "instrument": null,
+      "uncertainty": null,
+      "unit": null,
+      "value": null
+    },
+    "mounting_print_coupon_fit": {
+      "date": null,
+      "evidence": null,
+      "instrument": null,
+      "uncertainty": null,
+      "unit": null,
+      "value": null
+    },
+    "mu_ball_PET_foam": {
+      "date": null,
+      "evidence": null,
+      "instrument": null,
+      "uncertainty": null,
+      "unit": null,
+      "value": null
+    },
+    "mu_floor_long_lat_rolling": {
+      "date": null,
+      "evidence": null,
+      "instrument": null,
+      "uncertainty": null,
+      "unit": null,
+      "value": null
+    },
+    "receiver_bbox": {
+      "date": null,
+      "evidence": null,
+      "instrument": null,
+      "uncertainty": null,
+      "unit": null,
+      "value": null
+    },
+    "rope_WLL_and_pulley_rating": {
+      "date": null,
+      "evidence": null,
+      "instrument": null,
+      "uncertainty": null,
+      "unit": null,
+      "value": null
+    },
+    "servo_SG90_MG996R_dimensions_ear_pitch": {
+      "date": null,
+      "evidence": null,
+      "instrument": null,
+      "uncertainty": null,
+      "unit": null,
+      "value": null
+    },
+    "servo_loaded_angle_torque_current": {
+      "date": null,
+      "evidence": null,
+      "instrument": null,
+      "uncertainty": null,
+      "unit": null,
+      "value": null
+    },
+    "shaft_material_grade": {
+      "date": null,
+      "evidence": null,
+      "instrument": null,
+      "uncertainty": null,
+      "unit": null,
+      "value": null
+    },
+    "wheel_loaded_rolling_radius_mm": {
+      "date": null,
+      "evidence": null,
+      "instrument": null,
+      "uncertainty": null,
+      "unit": null,
+      "value": null
+    },
+    "wheel_mass_each_g": {
+      "date": null,
+      "evidence": null,
+      "instrument": null,
+      "uncertainty": null,
+      "unit": null,
+      "value": null
+    },
+    "wheel_roller_angle_deg": {
+      "date": null,
+      "evidence": null,
+      "instrument": null,
+      "uncertainty": null,
+      "unit": null,
+      "value": null
+    },
+    "wheel_runout_mm": {
+      "date": null,
+      "evidence": null,
+      "instrument": null,
+      "uncertainty": null,
+      "unit": null,
+      "value": null
+    },
+    "wheel_socket_profile_depth_left_right": {
+      "date": null,
+      "evidence": null,
+      "instrument": null,
+      "uncertainty": null,
+      "unit": null,
+      "value": null
+    }
+  },
+  "requirement": "null means unmeasured; fill value/unit/instrument/date/uncertainty/evidence; no production adapter until measured"
+}

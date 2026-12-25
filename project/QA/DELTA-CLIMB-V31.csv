@@ -1,0 +1,12 @@
+item,climb_v3,climb_v31,reason,status
+S5 LIFT_RELEASE detent,-25deg,-35deg,QA margin 0.23mm too thin,PASS-SO paper / cam profile BLOCKED
+Pin drum pitch radius,r20,r20 (kept),r22 cuts S5 force 46.1->41.9N and grows envelope/mass,PASS-SO
+Gross pull LIFT_RELEASE,8.73mm,12.22mm,r20 x 35deg,PASS-SO
+Net pull after 1.5mm Bowden allowance,7.23mm,10.72mm,,BLOCKED loss unmeasured
+Margin over 6.0+1.0mm requirement,0.23mm,3.72mm,,PASS-SO paper
+Max Bowden loss tolerated,1.73mm,5.22mm,,PASS-SO paper
+S5 total force @4.8V,46.1N,46.1N (unchanged),both pins + cam; split BLOCKED bench,BLOCKED
+Excess pull past 6.0mm hard stop,1.23mm,4.72mm,lost-motion slot >=5mm + light series spring TARGET,BLOCKED bench
+PIN/yoke stale note >=8mm,present x4,"removed, 6.0mm stated",QA FAIL 3,PASS-SO
+Control logic climb states,not patched,"DEPLOY_MAST..RETRACT + guards, 18/18 tests",QA FAIL 3,PASS-SO logic / bench BLOCKED
+Mass/caster/envelope,2414.73g FAIL pre-offset,unchanged (no geometry change),angle-only change,FAIL/BLOCKED as v3

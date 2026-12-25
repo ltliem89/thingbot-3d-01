@@ -1,0 +1,14 @@
+metric,unit,partial12,partial13,delta,source_partial12,source_partial13,status,note
+version,-,R4-partial-12-climb-v2-candidate,R4-partial-13-climb-v3-candidate,,staging partial12,merge-climb-v3,PARTIAL/DRAFT,Mot ban ung vien hien hanh; partial-10/12 khong ghi de
+parts,count,300,307,+7 net (+8 -1),part_map partial12,model climb-v3,PASS-SO,Them PIN_BOSS_L/R BOWDEN_L_IN BOWDEN_SYNC DEP_ANCHOR DEP_GBR2 UP_TIE_STUB_L/R; bo BOWDEN_R
+mass tray0 estimate unoffset,g,2372.25 target (2421.15 unoffset),2414.73,FAIL 2400,spec partial12 QA,model climb-v3,FAIL,Chua offset FAIL; offset tang1 -38.9 -> 2375.83 conditional coupon
+mass tray1 offset,g,-,2375.83 (+8 bong 2397.43),,-,mass_offsets climb-v3,BLOCKED,Conditional coupon do cung tung muc
+CG estimate,mm,-4.62/138.29/-25.18,-4.61/140.35/-25.82,,spec partial12,model climb-v3,BLOCKED,Chua can 4 diem
+caster tray0,%,28.55,28.14,-0.41,spec partial12,model climb-v3,BLOCKED,Bien duoi mong; offset tang1 nang ~28.6
+caster tray8,%,28.68,28.28,-0.40,spec partial12,model climb-v3,BLOCKED,Gia dinh bong
+PIN retract,mm,"can >=23, S5 6.54/13.09 FAIL","rut 6.0, S5 r20 rong 7.23",,QA climb-v2,climb-v3,BLOCKED,Sua tren giay; coupon luc/snap BLOCKED
+cable pitch/fleet,-,lech -23.6mm/duoi fleet 4.57 FAIL,pitch r15/r7.5 ti le 2:1 fleet 0,,QA climb-v2,climb-v3,BLOCKED,Spooling bench BLOCKED
+mast tubes,mm,380/380,360/340 overlap 60,,model partial12,climb-v3,BLOCKED,Coupon overlap BLOCKED
+spec rows,count,404,419,+15,spec partial12,spec partial13,BLOCKED,"{'PARTIAL/DRAFT': 1, 'PASS-SO': 168, 'BLOCKED': 247, 'FAIL': 3}"
+STEP solids,count,300x2,307x2,+7x2,STEP partial12,STEP partial13,PASS-SO,Faceted
+TRAVERSE/Nuoc,-,locked,"locked hard, Dat only",,control,climb-v3,FAIL,FAIL truyen dong doc xa

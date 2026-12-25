@@ -1,0 +1,13 @@
+hang_muc,ket_luan,so_qa_tinh_lai,viec_sua_truoc_1605
+Chot PIN hanh trinh,PASS-SO hinh hoc / FAIL bien mong,"rut 6.0mm ho 4.0mm; keo rong 7.23 vs yeu cau 7.0 du 0.23mm","tang goc LIFT_RELEASE -30/-35 hoac tang r22; sua note stale >=8mm"
+Chot PIN luc,BLOCKED,"S5 toi da ~46N tong 2 chot+cam; bearing 31MPa/thanh 0.8 @150N","bench luc Bowden/cam/doubler coupon"
+Pitch radius/fleet,PASS-SO,"15.0/7.5 ti le 2:1; 5.52 vong; fleet 0 do","spooling/neo bench BLOCKED"
+Sweep 5 pha,PASS-SO sang loc,"233 dong 232 declared + 1 REVIEW UP_TIE-SUPM3R","CAD that xac nhan lo/khe khai bao"
+Mass model,FAIL,"2414.73g > 2400; kem bong 2436.33","ghi mass muc tieu; coupon offset tang1"
+Mass offset tang1,PASS-SO giay,"-38.9g -> 2375.83g; kem bong 2397.43 bien 2.57","coupon do cung tung muc"
+Caster,PASS-SO mong / BLOCKED that,"model 28.14% cach nguong 0.22mm CGz; tang1 28.65%","can bon diem khay0/8; khong ap tang2 truoc can"
+Chien thuat duoi truoc co,PASS-SO ke hoach / BLOCKED bench,"co<=115 moc<=133; cuu ho 139","toc do co tai + bao di chuyen cot vuon"
+Control tai lieu,PASS-SO,"trinh tu v3 goc S5 -40/-25/0/+25/+50 TRAVERSE khoa","-"
+Control logic,FAIL,"chua patch DEPLOY_MAST/guard chot-latch","patch + chay lai test khi merge"
+TRAVERSE/Nuoc,FAIL khoa cung,leo Dat,"-"
+Goi in/lap climb-v3,FAIL,"chua STL/STEP/coupon","sinh CAD + coupon fixture"

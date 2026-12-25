@@ -1,0 +1,54 @@
+PASS CAD-01 288 parts with IDs parts=288
+PASS CAD-02 9 actuators M1-M4 S1-S5 present 
+PASS CAD-04 provisional parts flagged 
+PASS CAD-03 2 yellow drive wheels D65 direct + 2 ball casters D25 front 
+PASS CAD-05 caster balls tangent floor, base top y=34 total height casters=2
+PASS CAD-06 CG x/y/z in target cg=-5.1,138.4,-24.6
+PASS CAD-07 battery low forward for CG bat=88,16,93
+PASS CAD-08 dynamic sweep 6 demos, 0 real interference >0.5mm demos=6
+PASS AUD-01 thickness rule ball1.5 stiff2 frame3 + real windows A01 holes=4 BCK=1.5 A08=2
+PASS AUD-02 floor lane open z>5, back plate + H03 opening + funnel/gates present 
+PASS AUD-03 roller drive connected lower shaft-jack-spur, stripper fingers present 
+PASS AUD-04 mass <=2380g (margin>=20g), caster load 29+-1% tray0 estimate mass=2375.1g cg=-5.1,138.4,-24.6 front=28.9% drive=71.1%
+PASS AUD-05 ball path pocket/strip geometry + tray slope slots pathLen=482 slotsY=228/219
+PASS TR-01 drive direct TT 1:120, no side GT2 
+PASS TR-02 M3 step-up 48:20=2.4, roller reverse 1.4 
+PASS TR-03 flag reduction 1.5 for MG996R 120deg margin, winch 6:1 
+PASS D-01 drive forward, lateral velocity identically 0 (no strafe) z=1350mm
+PASS D-02 turn in place ~90deg dHeading=1.35rad
+PASS B-01 intake fills tray 8 balls tray=8 pathLen=482
+PASS B-02 ball motion continuous (no teleport) maxStep=3.77mm/frame
+PASS B-03 ball spacing >=42mm on path (no overlap) minGap=46.0
+PASS H-fire discharge fire scores S=5 expect=5
+PASS H-r1 discharge r1 scores S=5 expect=5
+PASS H-r2 discharge r2 scores S=10 expect=10
+PASS H-r3 discharge r3 scores S=15 expect=15
+PASS P-04 score formula S=90 flag40 M=1.35 total122 {"S":90,"M":1.35,"total":122}
+PASS AUD-06 discharge travels funnel->chute (no tray teleport) states=funnel,chute S=10
+PASS F-01 flag arm deploys to insert angle arm=-25.0deg
+PASS C-01 mast extends fully mast=1.00
+PASS C-02 lift 80mm at7.2mm/s with hook locked lift=80mm
+PASS C-03 traverse 500mm to Nuoc (kinematics PROVISIONAL) trav=500mm
+PASS E-03 link loss >150ms neutrals command 
+PASS E-03b robot decelerates to stop after link loss v 280->0
+PASS E-04 match end 180s locks state END_HOLD 
+PASS E-05 cannot start before 10s arm wait 
+PASS P-05 climb highest-per-robot M=1.30 not cumulative {"S":0,"M":1.3,"total":0}
+PASS TR-04 M3 TT1:120 83rpm step-up2.4 belt paper0.226m/s torque0.35kgcm paddle-centre1.7N bench BLOCKED belt=226mm/s torque=0.35kgcm F=1.7N jam test required
+PASS HW-01 MG996R travel120: S1 25:20 servo111.7, S4 servo97.5, S5 design60 {"designDeg":120,"S1ChuteDeg":139.61,"S1ServoDeg":111.68800000000002,"S4ArmDeg":65,"S4ServoDeg":97.5,"S5DesignDeg":60}
+PASS HW-02 TT design <=6V speed cap280 no-load5V, RX envelope45x32x15, TT body70x22x18 
+PASS NV6-01 stop offset rieng tung dich cam/R1~116 R2~174 R3~181 (do tu model gom offset phap tuyen) fire/r1=116 r2=174 r3=181
+PASS NV11-02 M3 48:20 bang giay 0.226 dat muc tieu giay 0.20, bench tai/dong/ket BLOCKED target=0.2 paper=0.226 benchVerified=false limit=226mm/s
+PASS NV6-03 S5 khong giu tai: chua dong coc thi khong nang, dong coc moi nang liftNoPawl=0 liftPawl=22mm
+PASS NV6-04 mat dien coc/moc/kep giu tai, khong tu nha, cap lai can neutral lift=36mm held=true
+PASS NV6-05 mat PS2 >150ms dung (target<=200), noi lai can neutral, khong tu chay z0=230 vAfterNeutral=280
+PASS NV6-06 Hold noi bo mo phong giua macro giu trang thai (khong phai nut Pause thi dau) khong tha bong/co/tai, resume tiep tuc held=true S=10
+PASS NV6-07 mat PS2 khi dang treo: M4 neutral, coc/moc giu, khong tut tai lift=36mm
+PASS NV6-08 caster z87 wheelbase157 (PL-04 90+-3), K half-track 128 giu nguyen caster 87->87 wb 157->157 K=128 
+PASS NV10-01 envelope stowed partial-11 290x454x290.8 <=300/500/300, width 290-295 mass=2375.1g margin=24.9g cg=-5.1,138.4,-24.6 caster0=28.92% caster8=29.05% (ball2.7g assumed)
+PASS NV10-02 mechanism detail present S2 pad/pin S3 tip/arm S5 pawl pin/spring guide2 cable wrap envelopes 
+PASS NV10-05 true winch 2:1 movable pulley+frame dead-end, S3 pocket clear45, explicit shafts/brackets gpulY=402 anchZ=-124 cabX=-2/2 pocketCentres=51.0 clear=45.0 joints=44
+PASS NV10-03 ball path centre >=47mm from roller centre (no roller penetration) min=47.3mm
+PASS NV10-04 discharge waits chute align, gate closed while rotating, then scores held=true S=15
+
+TOTAL pass=52 fail=0

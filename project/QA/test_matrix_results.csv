@@ -1,0 +1,46 @@
+id,gate,priority,subsystem,condition,acceptance,status,evidence_type,evidence
+L01,G0,S0,rule,confirm latest BTC version and parts,4TT 5 legal servo ThingBot PS2 2cell direct wiring,BLOCKED,REAL,chưa đo/thử thật G6
+L02,G0,S0,interface,measure actual shafts hubs servo ear and TT,all null interface fields resolved before manufacturing,BLOCKED,REAL,chưa đo/thử thật G6
+L03,G0,S0,field,measure bar groove and flag hole,field CAD matched to actual gauge,BLOCKED,REAL,chưa đo/thử thật G6
+D01,G1,S1,drive,measure 4 rolling diameters loaded,paired circumference difference <=1 percent,BLOCKED,REAL,chưa đo/thử thật G6
+D02,G1,S1,drive,rotation straight unloaded and loaded 100 cycles,no skip or rub; axial play <=0.3 mm; runout <=0.5mm,BLOCKED,REAL,chưa đo/thử thật G6
+D03,G1,S1,drive,straight 2m 0.2 and 0.4 mps 5 each direction,>=4/5 lateral deviation <=50mm,BLOCKED,REAL,chưa đo/thử thật G6
+D04,G1,S1,drive,90 degree turn CW CCW 10 each under load,>=9/10 angle error <=5 deg,BLOCKED,REAL,chưa đo/thử thật G6
+D05,G1,S1,drive,command 0.4 to zero 10 trials,record distance; target <=250mm normal stop,BLOCKED,REAL,chưa đo/thử thật G6
+D06,G1,S0,drive,torque rpm current at 2.4kg low pack voltage,>=required loaded torque with margin; within component ratings,BLOCKED,REAL,chưa đo/thử thật G6
+D07,G1,S0,drive,check shaft/bearing/belt stress and deflection,proof per measured rating; <=1mm deflect <=0.2mm residual,BLOCKED,REAL,chưa đo/thử thật G6
+B01,G1,S0,intake,20 manual and 100 powered cycles guard installed,phase difference <=1mm; no hard contact; no loose lug,BLOCKED,REAL,chưa đo/thử thật G6
+B02,G1,S1,intake,positions x=0 ±22 ±44 ±50 5 repeats each,>=4/5 per position captured and held 1s,BLOCKED,REAL,chưa đo/thử thật G6
+B03,G1,S1,intake,100 balls color mixed in bench only,>=95 captured; 0 crushed; 0 thrown outside test tray,BLOCKED,REAL,sim thu 8/8 liên tục PASS kinematics; 100 bóng thật chưa
+B04,G1,S1,intake,10 sequences 8 balls pitch85mm at .2mps and pitch40 at .1mps,>=9/10 complete for each mode,BLOCKED,REAL,chưa đo/thử thật G6
+B05,G1,S0,intake,hopper full jam and reverse repeated,no overcurrent reset or damage; stop safe,BLOCKED,REAL,chưa đo/thử thật G6
+H01,G2,S1,hopper,0 4 8 and 10 balls mono color,8 balls retained during 5 maneuvers; 10 stress only,BLOCKED,REAL,chưa đo/thử thật G6
+H02,G2,S1,gate,100 single releases,>=95 exactly one; no damaged ball,BLOCKED,REAL,sim nhả đúng 1 + điểm 4 preset PASS; 100 lần thật chưa
+H03,G2,S1,orange,10 Fire zone drops,>=9/10 legal retained after 5s,BLOCKED,REAL,chưa đo/thử thật G6
+H04,G2,S1,greenR1,10 trials,>=9/10 legal stable groove after 5s,BLOCKED,REAL,chưa đo/thử thật G6
+H05,G2,S1,greenR2,10 trials,>=9/10 legal stable groove after 5s,BLOCKED,REAL,chưa đo/thử thật G6
+H06,G2,S1,greenR3,10 trials,>=9/10 legal stable groove after 5s,BLOCKED,REAL,chưa đo/thử thật G6
+H07,G2,S1,HP,10 unload-start and 10 reload-supply,100 percent legal location and no human touch,BLOCKED,REAL,chưa đo/thử thật G6
+F01,G2,S1,flag,10 cắm on measured mountain,>=9/10 retained; angle <=45deg,BLOCKED,REAL,chưa đo/thử thật G6
+F02,G2,S0,flag,full arm arc stow deploy and clamp,clearance and legal envelope; no sharp protrusion,BLOCKED,REAL,chưa đo/thử thật G6
+C01,G3,S0,climb,load path analysis all bolts anchors shafts cables,qualified review with actual material and documented WLL,BLOCKED,REAL,chưa đo/thử thật G6
+C02,G3,S0,climb,deploy from stow to bar y650,reversible controlled deployment and locked; no projectile,BLOCKED,REAL,chưa đo/thử thật G6
+C03,G3,S0,climb,fixture incremental load + qualified proof,retain 60s no crack no slip >2mm,BLOCKED,REAL,chưa đo/thử thật G6
+C04,G3,S0,climb,10 rated loads and power off 5s,no drops; independent mechanical lock,BLOCKED,REAL,chưa đo/thử thật G6
+C05,G3,S1,climb,10 independent Zone1 starts,>=9/10 legal self-support after 5s,BLOCKED,REAL,chưa đo/thử thật G6
+C06,G3,S1,climb,10 traverse Land to Water solo or declared assisted,>=9/10 wholly past marker held 5s and mode identified,BLOCKED,REAL,sim traverse 500mm kinematics PROVISIONAL; cơ cấu ly hợp chưa kiểm
+I01,G4,S0,CAD,gapped start all components except flag,<=300x500x300 XYZ,PASS,CAD,bbox gập 290x454x278 từ model.json (builder)
+I02,G4,S0,CAD,sweep all deployed states with fastener wire and full load deflection,<=300x850x500 XYZ no forbidden interference,PASS,KINEMATICS,bao mở sim: X290 Y695 Z276; sweep CAD đầy đủ chưa
+I03,G4,S1,CAD,clearance through sweep,wires >=5mm; hard moving >=2mm except proven functional gaps,BLOCKED,REAL,chưa đo/thử thật G6
+I04,G4,S1,print,all STL and STEP exported and opened,mm scale watertight single solid per part; no false mesh,BLOCKED,CAD,STL 51 kín mm PASS phần STL; STEP BLOCKED không kernel
+I05,G4,S1,mass,full weighed with payload,2.2–2.4kg goal; CG x ±8mm and min tip margin 20mm,BLOCKED,REAL,chưa đo/thử thật G6
+E01,G5,S0,electric,peak and RMS current simultaneous modes,within board cell motor rated limits; no reset,BLOCKED,REAL,chưa đo/thử thật G6
+E02,G5,S0,electric,15 minute duty representative not stall,temperature within component rating; no overheated part,BLOCKED,REAL,chưa đo/thử thật G6
+E03,G5,S0,control,power on ps2 link loss end match,zero motors safe hold; no auto restart; <=200ms link-loss design target,PASS,SIM,"test E-03/E-03b: mất link >150ms neutral, dừng; thử thật BLOCKED"
+E04,G5,S0,control,prestart 10s and end180s plus settle5s,no movement before start or after end,PASS,SIM,"test E-04/E-05: arm 10s, hết 180s END_HOLD; thử thật BLOCKED"
+P01,G5,S1,physics,rigid ball contact and 300-ball scatter,penetration <=0.5mm except measured compliance; no teleport,BLOCKED,REAL,chưa đo/thử thật G6
+P02,G5,S1,physics,step 1/2/4ms and measured trajectory,metric convergence <5 percent; speed ±10 percent,BLOCKED,REAL,chưa đo/thử thật G6
+P03,G5,S1,physics,calibration stop yaw intake and current,stop ±20 percent yaw ±5deg feed ±15 percent current ±20 percent,BLOCKED,REAL,chưa đo/thử thật G6
+P04,G5,S1,score,scenario S100 increments .2 .1 .05 0,common exactly135; correct penalties and flags no double count,PASS,SIM,test P-04 Node: S=90 M=1.35 total=122
+R01,G6,S0,match,20 trial matches 180s plus settle,zero S0 failure and all required mission evidence,BLOCKED,REAL,chưa đo/thử thật G6
+R02,G6,S1,match,full 4 missions correct start,all pass; autonomous vs assisted separate; minute schedule measured,BLOCKED,REAL,chưa đo/thử thật G6

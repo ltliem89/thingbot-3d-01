@@ -1,0 +1,455 @@
+demo,pose,a,b,pen_mm,class,reason
+demo1_drive,summary,W1/W2/CAST1/CAST2,FLOOR,0.0,DESIGN_CONTACT,"D65 wheels + D25 caster balls tangent floor y=0, rotation symmetric"
+demo2_intake,belt_s=32,PADCL8,SUPTB3,3.0,DECLARED_JOINT,support bracket bolted joint (declared)
+demo2_intake,belt_s=32,PADCL8,SUPTB4,3.0,DECLARED_JOINT,support bracket bolted joint (declared)
+demo2_intake,belt_s=96,PADCL7,SUPTB3,3.0,DECLARED_JOINT,support bracket bolted joint (declared)
+demo2_intake,belt_s=96,PADCL7,SUPTB4,3.0,DECLARED_JOINT,support bracket bolted joint (declared)
+demo2_intake,belt_s=160,PADCL6,SUPTB3,3.0,DECLARED_JOINT,support bracket bolted joint (declared)
+demo2_intake,belt_s=160,PADCL6,SUPTB4,3.0,DECLARED_JOINT,support bracket bolted joint (declared)
+demo2_intake,belt_s=224,PADCL5,SUPTB3,3.0,DECLARED_JOINT,support bracket bolted joint (declared)
+demo2_intake,belt_s=224,PADCL5,SUPTB4,3.0,DECLARED_JOINT,support bracket bolted joint (declared)
+demo2_intake,belt_s=288,PADCL4,SUPTB3,3.0,DECLARED_JOINT,support bracket bolted joint (declared)
+demo2_intake,belt_s=288,PADCL4,SUPTB4,3.0,DECLARED_JOINT,support bracket bolted joint (declared)
+demo2_intake,belt_s=352,PADCL3,SUPTB3,3.0,DECLARED_JOINT,support bracket bolted joint (declared)
+demo2_intake,belt_s=352,PADCL3,SUPTB4,3.0,DECLARED_JOINT,support bracket bolted joint (declared)
+demo2_intake,belt_s=416,PADCL2,SUPTB3,3.0,DECLARED_JOINT,support bracket bolted joint (declared)
+demo2_intake,belt_s=416,PADCL2,SUPTB4,3.0,DECLARED_JOINT,support bracket bolted joint (declared)
+demo2_intake,belt_s=480,PADCL1,SUPTB3,3.0,DECLARED_JOINT,support bracket bolted joint (declared)
+demo2_intake,belt_s=480,PADCL1,SUPTB4,3.0,DECLARED_JOINT,support bracket bolted joint (declared)
+demo2_intake,belt_s=448,PAD1,PADCL1,1.5,DECLARED_JOINT,paddle clamp bar screwed to its paddle/belts (declared)
+demo2_intake,belt_s=496,PAD2,PADCL2,1.5,DECLARED_JOINT,paddle clamp bar screwed to its paddle/belts (declared)
+demo2_intake,belt_s=0,PAD3,PADCL3,1.5,DECLARED_JOINT,paddle clamp bar screwed to its paddle/belts (declared)
+demo2_intake,belt_s=0,PAD4,PADCL4,1.5,DECLARED_JOINT,paddle clamp bar screwed to its paddle/belts (declared)
+demo2_intake,belt_s=0,PAD5,PADCL5,1.5,DECLARED_JOINT,paddle clamp bar screwed to its paddle/belts (declared)
+demo2_intake,belt_s=0,PAD6,PADCL6,1.5,DECLARED_JOINT,paddle clamp bar screwed to its paddle/belts (declared)
+demo2_intake,belt_s=432,PAD7,PADCL7,1.5,DECLARED_JOINT,paddle clamp bar screwed to its paddle/belts (declared)
+demo2_intake,belt_s=512,PAD8,PADCL8,1.5,DECLARED_JOINT,paddle clamp bar screwed to its paddle/belts (declared)
+demo2_intake,belt_s=16,PADCL4,TOP1L,1.5,DECLARED_JOINT,paddle slot / one-way flap contact by design
+demo2_intake,belt_s=16,PADCL4,TOP1R,1.5,DECLARED_JOINT,paddle slot / one-way flap contact by design
+demo2_intake,belt_s=32,PAD8,SUPTB3,1.5,DECLARED_JOINT,support bracket bolted joint (declared)
+demo2_intake,belt_s=32,PAD8,SUPTB4,1.5,DECLARED_JOINT,support bracket bolted joint (declared)
+demo2_intake,belt_s=48,H02,PAD3,1.5,DECLARED_JOINT,"paddle slot cutout in hopper back wall / top shell (declared, cut in manufacture)"
+demo2_intake,belt_s=48,FLAP1,PAD3,1.5,DECLARED_JOINT,paddle slot / one-way flap contact by design
+demo2_intake,belt_s=80,PADCL3,TOP1L,1.5,DECLARED_JOINT,paddle slot / one-way flap contact by design
+demo2_intake,belt_s=80,PADCL3,TOP1R,1.5,DECLARED_JOINT,paddle slot / one-way flap contact by design
+demo2_intake,belt_s=96,PAD7,SUPTB3,1.5,DECLARED_JOINT,support bracket bolted joint (declared)
+demo2_intake,belt_s=96,PAD7,SUPTB4,1.5,DECLARED_JOINT,support bracket bolted joint (declared)
+demo2_intake,belt_s=112,H02,PAD2,1.5,DECLARED_JOINT,"paddle slot cutout in hopper back wall / top shell (declared, cut in manufacture)"
+demo2_intake,belt_s=112,FLAP1,PAD2,1.5,DECLARED_JOINT,paddle slot / one-way flap contact by design
+demo2_intake,belt_s=144,PADCL2,TOP1L,1.5,DECLARED_JOINT,paddle slot / one-way flap contact by design
+demo2_intake,belt_s=144,PADCL2,TOP1R,1.5,DECLARED_JOINT,paddle slot / one-way flap contact by design
+demo2_intake,belt_s=160,PAD6,SUPTB3,1.5,DECLARED_JOINT,support bracket bolted joint (declared)
+demo2_intake,belt_s=160,PAD6,SUPTB4,1.5,DECLARED_JOINT,support bracket bolted joint (declared)
+demo2_intake,belt_s=176,H02,PAD1,1.5,DECLARED_JOINT,"paddle slot cutout in hopper back wall / top shell (declared, cut in manufacture)"
+demo2_intake,belt_s=176,FLAP1,PAD1,1.5,DECLARED_JOINT,paddle slot / one-way flap contact by design
+demo2_intake,belt_s=208,PADCL1,TOP1L,1.5,DECLARED_JOINT,paddle slot / one-way flap contact by design
+demo2_intake,belt_s=208,PADCL1,TOP1R,1.5,DECLARED_JOINT,paddle slot / one-way flap contact by design
+demo2_intake,belt_s=224,PAD5,SUPTB3,1.5,DECLARED_JOINT,support bracket bolted joint (declared)
+demo2_intake,belt_s=224,PAD5,SUPTB4,1.5,DECLARED_JOINT,support bracket bolted joint (declared)
+demo2_intake,belt_s=240,H02,PAD8,1.5,DECLARED_JOINT,"paddle slot cutout in hopper back wall / top shell (declared, cut in manufacture)"
+demo2_intake,belt_s=240,FLAP1,PAD8,1.5,DECLARED_JOINT,paddle slot / one-way flap contact by design
+demo2_intake,belt_s=272,PADCL8,TOP1L,1.5,DECLARED_JOINT,paddle slot / one-way flap contact by design
+demo2_intake,belt_s=272,PADCL8,TOP1R,1.5,DECLARED_JOINT,paddle slot / one-way flap contact by design
+demo2_intake,belt_s=288,PAD4,SUPTB3,1.5,DECLARED_JOINT,support bracket bolted joint (declared)
+demo2_intake,belt_s=288,PAD4,SUPTB4,1.5,DECLARED_JOINT,support bracket bolted joint (declared)
+demo2_intake,belt_s=304,H02,PAD7,1.5,DECLARED_JOINT,"paddle slot cutout in hopper back wall / top shell (declared, cut in manufacture)"
+demo2_intake,belt_s=304,FLAP1,PAD7,1.5,DECLARED_JOINT,paddle slot / one-way flap contact by design
+demo2_intake,belt_s=336,PADCL7,TOP1L,1.5,DECLARED_JOINT,paddle slot / one-way flap contact by design
+demo2_intake,belt_s=336,PADCL7,TOP1R,1.5,DECLARED_JOINT,paddle slot / one-way flap contact by design
+demo2_intake,belt_s=352,PAD3,SUPTB3,1.5,DECLARED_JOINT,support bracket bolted joint (declared)
+demo2_intake,belt_s=352,PAD3,SUPTB4,1.5,DECLARED_JOINT,support bracket bolted joint (declared)
+demo2_intake,belt_s=368,H02,PAD6,1.5,DECLARED_JOINT,"paddle slot cutout in hopper back wall / top shell (declared, cut in manufacture)"
+demo2_intake,belt_s=368,FLAP1,PAD6,1.5,DECLARED_JOINT,paddle slot / one-way flap contact by design
+demo2_intake,belt_s=400,PADCL6,TOP1L,1.5,DECLARED_JOINT,paddle slot / one-way flap contact by design
+demo2_intake,belt_s=400,PADCL6,TOP1R,1.5,DECLARED_JOINT,paddle slot / one-way flap contact by design
+demo2_intake,belt_s=416,PAD2,SUPTB3,1.5,DECLARED_JOINT,support bracket bolted joint (declared)
+demo2_intake,belt_s=416,PAD2,SUPTB4,1.5,DECLARED_JOINT,support bracket bolted joint (declared)
+demo2_intake,belt_s=432,H02,PAD5,1.5,DECLARED_JOINT,"paddle slot cutout in hopper back wall / top shell (declared, cut in manufacture)"
+demo2_intake,belt_s=432,FLAP1,PAD5,1.5,DECLARED_JOINT,paddle slot / one-way flap contact by design
+demo2_intake,belt_s=464,PADCL5,TOP1L,1.5,DECLARED_JOINT,paddle slot / one-way flap contact by design
+demo2_intake,belt_s=464,PADCL5,TOP1R,1.5,DECLARED_JOINT,paddle slot / one-way flap contact by design
+demo2_intake,belt_s=480,PAD1,SUPTB3,1.5,DECLARED_JOINT,support bracket bolted joint (declared)
+demo2_intake,belt_s=480,PAD1,SUPTB4,1.5,DECLARED_JOINT,support bracket bolted joint (declared)
+demo2_intake,belt_s=496,H02,PAD4,1.5,DECLARED_JOINT,"paddle slot cutout in hopper back wall / top shell (declared, cut in manufacture)"
+demo2_intake,belt_s=496,FLAP1,PAD4,1.5,DECLARED_JOINT,paddle slot / one-way flap contact by design
+demo2_intake,belt_s=32,PAD4,TOP1L,1.295,DECLARED_JOINT,paddle slot / one-way flap contact by design
+demo2_intake,belt_s=32,PAD4,TOP1R,1.295,DECLARED_JOINT,paddle slot / one-way flap contact by design
+demo2_intake,belt_s=480,PAD5,TOP1L,1.295,DECLARED_JOINT,paddle slot / one-way flap contact by design
+demo2_intake,belt_s=480,PAD5,TOP1R,1.295,DECLARED_JOINT,paddle slot / one-way flap contact by design
+demo2_intake,belt_s=96,PAD3,TOP1L,1.295,DECLARED_JOINT,paddle slot / one-way flap contact by design
+demo2_intake,belt_s=96,PAD3,TOP1R,1.295,DECLARED_JOINT,paddle slot / one-way flap contact by design
+demo2_intake,belt_s=160,PAD2,TOP1L,1.295,DECLARED_JOINT,paddle slot / one-way flap contact by design
+demo2_intake,belt_s=160,PAD2,TOP1R,1.295,DECLARED_JOINT,paddle slot / one-way flap contact by design
+demo2_intake,belt_s=224,PAD1,TOP1L,1.295,DECLARED_JOINT,paddle slot / one-way flap contact by design
+demo2_intake,belt_s=224,PAD1,TOP1R,1.295,DECLARED_JOINT,paddle slot / one-way flap contact by design
+demo2_intake,belt_s=288,PAD8,TOP1L,1.295,DECLARED_JOINT,paddle slot / one-way flap contact by design
+demo2_intake,belt_s=288,PAD8,TOP1R,1.295,DECLARED_JOINT,paddle slot / one-way flap contact by design
+demo2_intake,belt_s=352,PAD7,TOP1L,1.295,DECLARED_JOINT,paddle slot / one-way flap contact by design
+demo2_intake,belt_s=352,PAD7,TOP1R,1.295,DECLARED_JOINT,paddle slot / one-way flap contact by design
+demo2_intake,belt_s=416,PAD6,TOP1L,1.295,DECLARED_JOINT,paddle slot / one-way flap contact by design
+demo2_intake,belt_s=416,PAD6,TOP1R,1.295,DECLARED_JOINT,paddle slot / one-way flap contact by design
+demo2_intake,belt_s=16,PAD8,TB2,0.27,DESIGN_CONTACT,penetration <=0.5mm
+demo2_intake,belt_s=80,PAD7,TB2,0.27,DESIGN_CONTACT,penetration <=0.5mm
+demo2_intake,belt_s=144,PAD6,TB2,0.27,DESIGN_CONTACT,penetration <=0.5mm
+demo2_intake,belt_s=208,PAD5,TB2,0.27,DESIGN_CONTACT,penetration <=0.5mm
+demo2_intake,belt_s=272,PAD4,TB2,0.27,DESIGN_CONTACT,penetration <=0.5mm
+demo2_intake,belt_s=336,PAD3,TB2,0.27,DESIGN_CONTACT,penetration <=0.5mm
+demo2_intake,belt_s=400,PAD2,TB2,0.27,DESIGN_CONTACT,penetration <=0.5mm
+demo2_intake,belt_s=464,PAD1,TB2,0.27,DESIGN_CONTACT,penetration <=0.5mm
+demo2_intake,belt_s=48,FLAP1,PADCL3,0.116,DESIGN_CONTACT,penetration <=0.5mm
+demo2_intake,belt_s=112,FLAP1,PADCL2,0.116,DESIGN_CONTACT,penetration <=0.5mm
+demo2_intake,belt_s=176,FLAP1,PADCL1,0.116,DESIGN_CONTACT,penetration <=0.5mm
+demo2_intake,belt_s=240,FLAP1,PADCL8,0.116,DESIGN_CONTACT,penetration <=0.5mm
+demo2_intake,belt_s=304,FLAP1,PADCL7,0.116,DESIGN_CONTACT,penetration <=0.5mm
+demo2_intake,belt_s=368,FLAP1,PADCL6,0.116,DESIGN_CONTACT,penetration <=0.5mm
+demo2_intake,belt_s=432,FLAP1,PADCL5,0.116,DESIGN_CONTACT,penetration <=0.5mm
+demo2_intake,belt_s=496,FLAP1,PADCL4,0.116,DESIGN_CONTACT,penetration <=0.5mm
+demo2_intake,belt_s=0,BPLOL,PAD1,-0.002,SEPARATED,AABB overlap only
+demo2_intake,belt_s=0,BPLOR,PAD1,-0.002,SEPARATED,AABB overlap only
+demo2_intake,belt_s=0,BPHIL,PAD5,-0.002,SEPARATED,AABB overlap only
+demo2_intake,belt_s=0,BPHIR,PAD5,-0.002,SEPARATED,AABB overlap only
+demo2_intake,belt_s=64,BPHIL,PAD4,-0.002,SEPARATED,AABB overlap only
+demo2_intake,belt_s=64,BPHIR,PAD4,-0.002,SEPARATED,AABB overlap only
+demo2_intake,belt_s=64,BPLOL,PAD8,-0.002,SEPARATED,AABB overlap only
+demo2_intake,belt_s=64,BPLOR,PAD8,-0.002,SEPARATED,AABB overlap only
+demo2_intake,belt_s=128,BPHIL,PAD3,-0.002,SEPARATED,AABB overlap only
+demo2_intake,belt_s=128,BPHIR,PAD3,-0.002,SEPARATED,AABB overlap only
+demo2_intake,belt_s=128,BPLOL,PAD7,-0.002,SEPARATED,AABB overlap only
+demo2_intake,belt_s=128,BPLOR,PAD7,-0.002,SEPARATED,AABB overlap only
+demo2_intake,belt_s=192,BPHIL,PAD2,-0.002,SEPARATED,AABB overlap only
+demo2_intake,belt_s=192,BPHIR,PAD2,-0.002,SEPARATED,AABB overlap only
+demo2_intake,belt_s=192,BPLOL,PAD6,-0.002,SEPARATED,AABB overlap only
+demo2_intake,belt_s=192,BPLOR,PAD6,-0.002,SEPARATED,AABB overlap only
+demo2_intake,belt_s=256,BPHIL,PAD1,-0.002,SEPARATED,AABB overlap only
+demo2_intake,belt_s=256,BPHIR,PAD1,-0.002,SEPARATED,AABB overlap only
+demo2_intake,belt_s=256,BPLOL,PAD5,-0.002,SEPARATED,AABB overlap only
+demo2_intake,belt_s=256,BPLOR,PAD5,-0.002,SEPARATED,AABB overlap only
+demo2_intake,belt_s=320,BPLOL,PAD4,-0.002,SEPARATED,AABB overlap only
+demo2_intake,belt_s=320,BPLOR,PAD4,-0.002,SEPARATED,AABB overlap only
+demo2_intake,belt_s=320,BPHIL,PAD8,-0.002,SEPARATED,AABB overlap only
+demo2_intake,belt_s=320,BPHIR,PAD8,-0.002,SEPARATED,AABB overlap only
+demo2_intake,belt_s=384,BPLOL,PAD3,-0.002,SEPARATED,AABB overlap only
+demo2_intake,belt_s=384,BPLOR,PAD3,-0.002,SEPARATED,AABB overlap only
+demo2_intake,belt_s=384,BPHIL,PAD7,-0.002,SEPARATED,AABB overlap only
+demo2_intake,belt_s=384,BPHIR,PAD7,-0.002,SEPARATED,AABB overlap only
+demo2_intake,belt_s=448,BPLOL,PAD2,-0.002,SEPARATED,AABB overlap only
+demo2_intake,belt_s=448,BPLOR,PAD2,-0.002,SEPARATED,AABB overlap only
+demo2_intake,belt_s=448,BPHIL,PAD6,-0.002,SEPARATED,AABB overlap only
+demo2_intake,belt_s=448,BPHIR,PAD6,-0.002,SEPARATED,AABB overlap only
+demo2_intake,belt_s=0,PAD5,SUPM3R,-0.31,SEPARATED,AABB overlap only
+demo2_intake,belt_s=64,PAD4,SUPM3R,-0.31,SEPARATED,AABB overlap only
+demo2_intake,belt_s=128,PAD3,SUPM3R,-0.31,SEPARATED,AABB overlap only
+demo2_intake,belt_s=192,PAD2,SUPM3R,-0.31,SEPARATED,AABB overlap only
+demo2_intake,belt_s=256,PAD1,SUPM3R,-0.31,SEPARATED,AABB overlap only
+demo2_intake,belt_s=320,PAD8,SUPM3R,-0.31,SEPARATED,AABB overlap only
+demo2_intake,belt_s=384,PAD7,SUPM3R,-0.31,SEPARATED,AABB overlap only
+demo2_intake,belt_s=448,PAD6,SUPM3R,-0.31,SEPARATED,AABB overlap only
+demo2_intake,belt_s=32,PADCL8,TB1,-2.375,SEPARATED,AABB overlap only
+demo2_intake,belt_s=96,PADCL7,TB1,-2.375,SEPARATED,AABB overlap only
+demo2_intake,belt_s=160,PADCL6,TB1,-2.375,SEPARATED,AABB overlap only
+demo2_intake,belt_s=224,PADCL5,TB1,-2.375,SEPARATED,AABB overlap only
+demo2_intake,belt_s=288,PADCL4,TB1,-2.375,SEPARATED,AABB overlap only
+demo2_intake,belt_s=352,PADCL3,TB1,-2.375,SEPARATED,AABB overlap only
+demo2_intake,belt_s=416,PADCL2,TB1,-2.375,SEPARATED,AABB overlap only
+demo2_intake,belt_s=480,PADCL1,TB1,-2.375,SEPARATED,AABB overlap only
+demo2_intake,belt_s=480,BCK1,PAD2,-2.987,SEPARATED,AABB overlap only
+demo2_intake,belt_s=416,BCK1,PAD3,-2.987,SEPARATED,AABB overlap only
+demo2_intake,belt_s=160,BCK1,PAD7,-2.987,SEPARATED,AABB overlap only
+demo2_intake,belt_s=32,BCK1,PAD1,-2.987,SEPARATED,AABB overlap only
+demo2_intake,belt_s=224,BCK1,PAD6,-2.987,SEPARATED,AABB overlap only
+demo2_intake,belt_s=96,BCK1,PAD8,-2.987,SEPARATED,AABB overlap only
+demo2_intake,belt_s=288,BCK1,PAD5,-2.987,SEPARATED,AABB overlap only
+demo2_intake,belt_s=352,BCK1,PAD4,-2.987,SEPARATED,AABB overlap only
+demo2_intake,belt_s=32,PAD8,TB1,-3.125,SEPARATED,AABB overlap only
+demo2_intake,belt_s=96,PAD7,TB1,-3.125,SEPARATED,AABB overlap only
+demo2_intake,belt_s=160,PAD6,TB1,-3.125,SEPARATED,AABB overlap only
+demo2_intake,belt_s=224,PAD5,TB1,-3.125,SEPARATED,AABB overlap only
+demo2_intake,belt_s=288,PAD4,TB1,-3.125,SEPARATED,AABB overlap only
+demo2_intake,belt_s=352,PAD3,TB1,-3.125,SEPARATED,AABB overlap only
+demo2_intake,belt_s=416,PAD2,TB1,-3.125,SEPARATED,AABB overlap only
+demo2_intake,belt_s=480,PAD1,TB1,-3.125,SEPARATED,AABB overlap only
+demo2_intake,belt_s=496,BCK1,PADCL2,-8.987,SEPARATED,AABB overlap only
+demo2_intake,belt_s=432,BCK1,PADCL3,-8.987,SEPARATED,AABB overlap only
+demo2_intake,belt_s=176,BCK1,PADCL7,-8.987,SEPARATED,AABB overlap only
+demo2_intake,belt_s=48,BCK1,PADCL1,-8.987,SEPARATED,AABB overlap only
+demo2_intake,belt_s=240,BCK1,PADCL6,-8.987,SEPARATED,AABB overlap only
+demo2_intake,belt_s=304,BCK1,PADCL5,-8.987,SEPARATED,AABB overlap only
+demo2_intake,belt_s=112,BCK1,PADCL8,-8.987,SEPARATED,AABB overlap only
+demo2_intake,belt_s=368,BCK1,PADCL4,-8.987,SEPARATED,AABB overlap only
+demo2_intake,belt_s=0,CAB1B,PAD5,-9.367,SEPARATED,AABB overlap only
+demo2_intake,belt_s=64,CAB1B,PAD4,-9.367,SEPARATED,AABB overlap only
+demo2_intake,belt_s=128,CAB1B,PAD3,-9.367,SEPARATED,AABB overlap only
+demo2_intake,belt_s=192,CAB1B,PAD2,-9.367,SEPARATED,AABB overlap only
+demo2_intake,belt_s=256,CAB1B,PAD1,-9.367,SEPARATED,AABB overlap only
+demo2_intake,belt_s=320,CAB1B,PAD8,-9.367,SEPARATED,AABB overlap only
+demo2_intake,belt_s=384,CAB1B,PAD7,-9.367,SEPARATED,AABB overlap only
+demo2_intake,belt_s=448,CAB1B,PAD6,-9.367,SEPARATED,AABB overlap only
+demo2_intake,belt_s=224,BEL,PAD2,-9.816,SEPARATED,AABB overlap only
+demo2_intake,belt_s=224,BER,PAD2,-9.816,SEPARATED,AABB overlap only
+demo2_intake,belt_s=160,BEL,PAD3,-9.816,SEPARATED,AABB overlap only
+demo2_intake,belt_s=160,BER,PAD3,-9.816,SEPARATED,AABB overlap only
+demo2_intake,belt_s=96,BEL,PAD4,-9.816,SEPARATED,AABB overlap only
+demo2_intake,belt_s=96,BER,PAD4,-9.816,SEPARATED,AABB overlap only
+demo2_intake,belt_s=224,BEL,PAD6,-9.816,SEPARATED,AABB overlap only
+demo2_intake,belt_s=224,BER,PAD6,-9.816,SEPARATED,AABB overlap only
+demo2_intake,belt_s=160,BEL,PAD7,-9.816,SEPARATED,AABB overlap only
+demo2_intake,belt_s=160,BER,PAD7,-9.816,SEPARATED,AABB overlap only
+demo2_intake,belt_s=96,BEL,PAD8,-9.816,SEPARATED,AABB overlap only
+demo2_intake,belt_s=96,BER,PAD8,-9.816,SEPARATED,AABB overlap only
+demo2_intake,belt_s=32,BEL,PAD1,-9.816,SEPARATED,AABB overlap only
+demo2_intake,belt_s=32,BER,PAD1,-9.816,SEPARATED,AABB overlap only
+demo2_intake,belt_s=32,BEL,PAD5,-9.816,SEPARATED,AABB overlap only
+demo2_intake,belt_s=32,BER,PAD5,-9.816,SEPARATED,AABB overlap only
+demo2_intake,belt_s=496,CAB2B,PAD5,-10.056,SEPARATED,AABB overlap only
+demo2_intake,belt_s=48,CAB2B,PAD4,-10.056,SEPARATED,AABB overlap only
+demo2_intake,belt_s=112,CAB2B,PAD3,-10.056,SEPARATED,AABB overlap only
+demo2_intake,belt_s=176,CAB2B,PAD2,-10.056,SEPARATED,AABB overlap only
+demo2_intake,belt_s=240,CAB2B,PAD1,-10.056,SEPARATED,AABB overlap only
+demo2_intake,belt_s=304,CAB2B,PAD8,-10.056,SEPARATED,AABB overlap only
+demo2_intake,belt_s=368,CAB2B,PAD7,-10.056,SEPARATED,AABB overlap only
+demo2_intake,belt_s=432,CAB2B,PAD6,-10.056,SEPARATED,AABB overlap only
+demo2_intake,belt_s=480,BEL,PADCL2,-15.816,SEPARATED,AABB overlap only
+demo2_intake,belt_s=480,BER,PADCL2,-15.816,SEPARATED,AABB overlap only
+demo2_intake,belt_s=416,BEL,PADCL3,-15.816,SEPARATED,AABB overlap only
+demo2_intake,belt_s=416,BER,PADCL3,-15.816,SEPARATED,AABB overlap only
+demo2_intake,belt_s=352,BEL,PADCL4,-15.816,SEPARATED,AABB overlap only
+demo2_intake,belt_s=352,BER,PADCL4,-15.816,SEPARATED,AABB overlap only
+demo2_intake,belt_s=480,BEL,PADCL6,-15.816,SEPARATED,AABB overlap only
+demo2_intake,belt_s=480,BER,PADCL6,-15.816,SEPARATED,AABB overlap only
+demo2_intake,belt_s=416,BEL,PADCL7,-15.816,SEPARATED,AABB overlap only
+demo2_intake,belt_s=416,BER,PADCL7,-15.816,SEPARATED,AABB overlap only
+demo2_intake,belt_s=352,BEL,PADCL8,-15.816,SEPARATED,AABB overlap only
+demo2_intake,belt_s=352,BER,PADCL8,-15.816,SEPARATED,AABB overlap only
+demo2_intake,belt_s=288,BEL,PADCL1,-15.816,SEPARATED,AABB overlap only
+demo2_intake,belt_s=288,BER,PADCL1,-15.816,SEPARATED,AABB overlap only
+demo2_intake,belt_s=288,BEL,PADCL5,-15.816,SEPARATED,AABB overlap only
+demo2_intake,belt_s=288,BER,PADCL5,-15.816,SEPARATED,AABB overlap only
+demo2_intake,belt_s=0,CAB2B,PADCL5,-17.487,SEPARATED,AABB overlap only
+demo2_intake,belt_s=64,CAB2B,PADCL4,-17.487,SEPARATED,AABB overlap only
+demo2_intake,belt_s=128,CAB2B,PADCL3,-17.487,SEPARATED,AABB overlap only
+demo2_intake,belt_s=192,CAB2B,PADCL2,-17.487,SEPARATED,AABB overlap only
+demo2_intake,belt_s=256,CAB2B,PADCL1,-17.487,SEPARATED,AABB overlap only
+demo2_intake,belt_s=320,CAB2B,PADCL8,-17.487,SEPARATED,AABB overlap only
+demo2_intake,belt_s=384,CAB2B,PADCL7,-17.487,SEPARATED,AABB overlap only
+demo2_intake,belt_s=448,CAB2B,PADCL6,-17.487,SEPARATED,AABB overlap only
+demo3_discharge,r3 chute=-11.86 gate=1.0,S1P20,S1SH,4.957,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+demo3_discharge,fire/r1 chute=82.0 gate=0,S3,S3BR,4.0,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+demo3_discharge,fire/r1 chute=82.0 gate=0,S3,S3OUT,3.966,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+demo3_discharge,fire/r1 chute=82.0 gate=0,S3CAM,S3OUT,3.966,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+demo3_discharge,fire/r1 chute=82.0 gate=0,S3,S3SPR,3.5,DECLARED_JOINT,"S3 tip/spring, pawl pin/spring, S5 follower, cable wrap/slot assembly (declared)"
+demo3_discharge,r3 chute=-11.86 gate=1.0,S3FA,S3TIPA,3.0,DECLARED_JOINT,"S3 tip/spring, pawl pin/spring, S5 follower, cable wrap/slot assembly (declared)"
+demo3_discharge,r3 chute=-11.86 gate=1.0,S3FA,S3PINA,3.0,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+demo3_discharge,fire/r1 chute=70.4 gate=0,S3FB,S3TIPB,3.0,DECLARED_JOINT,"S3 tip/spring, pawl pin/spring, S5 follower, cable wrap/slot assembly (declared)"
+demo3_discharge,fire/r1 chute=70.4 gate=0,S3FB,S3PINB,3.0,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+demo3_discharge,fire/r1 chute=82.0 gate=0,CH2L,S1SH,2.0,DECLARED_JOINT,chute pivot shaft/servo mount at hopper front
+demo3_discharge,fire/r1 chute=82.0 gate=0,CH2R,S1SH,2.0,DECLARED_JOINT,chute pivot shaft/servo mount at hopper front
+demo3_discharge,r3 chute=-0.1 gate=0,CH1,S1SH,1.5,DECLARED_JOINT,chute pivot shaft/servo mount at hopper front
+demo3_discharge,r3 chute=-7.9 gate=0,CH3,GATEPIN3,1.5,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+demo3_discharge,r3 chute=-11.9 gate=0,CH0,GATEPIN0,1.5,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+demo3_discharge,fire/r1 chute=41.3 gate=0,H03TL,S3ARMA,1.418,DECLARED_JOINT,finger arm through lintel slot (declared cut in manufacture)
+demo3_discharge,r3 chute=82.0 gate=0,CH2L,H04,1.205,DECLARED_JOINT,chute pivot shaft/servo mount at hopper front
+demo3_discharge,r3 chute=82.0 gate=0,CH2R,H04,1.205,DECLARED_JOINT,chute pivot shaft/servo mount at hopper front
+demo3_discharge,fire/r1 chute=82.0 gate=0,CH2L,H03,1.0,DECLARED_JOINT,chute pivot shaft/servo mount at hopper front
+demo3_discharge,fire/r1 chute=82.0 gate=0,CH2L,S3BR,1.0,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+demo3_discharge,fire/r1 chute=82.0 gate=0,CH2R,H03,1.0,DECLARED_JOINT,chute pivot shaft/servo mount at hopper front
+demo3_discharge,fire/r1 chute=82.0 gate=0,S3BR,S3OUT,1.0,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+demo3_discharge,fire/r1 chute=6.4 gate=0,S1BD1,S1P20,0.865,DECLARED_JOINT,S1 boost GT2 belt engaging pulley
+demo3_discharge,r3 chute=7.7 gate=0,S1BD2,S1P20,0.865,DECLARED_JOINT,S1 boost GT2 belt engaging pulley
+demo3_discharge,fire/r1 chute=70.4 gate=0,CH1,H04,0.764,DECLARED_JOINT,chute pivot shaft/servo mount at hopper front
+demo3_discharge,r3 chute=-4.0 gate=0,CH1,CH2L,0.75,DECLARED_JOINT,chute wall joined to chute bottom
+demo3_discharge,r3 chute=-4.0 gate=0,CH1,CH2R,0.75,DECLARED_JOINT,chute wall joined to chute bottom
+demo3_discharge,fire/r1 chute=-57.61 gate=1.0,CH0,S3TIPA,0.243,DESIGN_CONTACT,penetration <=0.5mm
+demo3_discharge,r3 chute=-11.9 gate=0,CH1,CH3,-0.75,SEPARATED,AABB overlap only
+demo3_discharge,r3 chute=-11.9 gate=0,CH0,CH1,-0.75,SEPARATED,AABB overlap only
+demo3_discharge,r3 chute=-11.86 gate=1.0,S3CAM,S3LINK,-0.772,SEPARATED,AABB overlap only
+demo3_discharge,r3 chute=42.9 gate=0,S3ARMA,S3PINA,-1.0,SEPARATED,AABB overlap only
+demo3_discharge,r3 chute=27.2 gate=0,S3ARMB,S3PINB,-1.0,SEPARATED,AABB overlap only
+demo3_discharge,fire/r1 chute=82.0 gate=0,FUNL,S3ARMA,-2.763,SEPARATED,AABB overlap only
+demo3_discharge,r3 chute=82.0 gate=0,FUNL,S3FA,-3.397,SEPARATED,AABB overlap only
+demo3_discharge,r3 chute=82.0 gate=0,FUNR,S3FA,-3.397,SEPARATED,AABB overlap only
+demo3_discharge,fire/r1 chute=-57.61 gate=0.75,CH0,S3FA,-4.409,SEPARATED,AABB overlap only
+demo3_discharge,fire/r1 chute=82.0 gate=0,FUNL,GATEPIN0,-6.567,SEPARATED,AABB overlap only
+demo3_discharge,fire/r1 chute=82.0 gate=0,FUNR,GATEPIN0,-6.567,SEPARATED,AABB overlap only
+demo3_discharge,r3 chute=82.0 gate=0,CH0,FUNL,-8.879,SEPARATED,AABB overlap only
+demo3_discharge,r3 chute=82.0 gate=0,CH0,FUNR,-8.879,SEPARATED,AABB overlap only
+demo3_discharge,r3 chute=15.5 gate=0,CH2L,S3ARMB,-9.0,SEPARATED,AABB overlap only
+demo3_discharge,r3 chute=7.7 gate=0,CH2L,S3ARMA,-9.0,SEPARATED,AABB overlap only
+demo3_discharge,fire/r1 chute=82.0 gate=0,CH0,H04,-9.743,SEPARATED,AABB overlap only
+demo3_discharge,r3 chute=82.0 gate=0,FUNL,S3PINA,-9.835,SEPARATED,AABB overlap only
+demo3_discharge,r3 chute=82.0 gate=0,FUNR,S3PINA,-9.835,SEPARATED,AABB overlap only
+demo3_discharge,r3 chute=31.2 gate=0,S3LINK,S3OUT,-13.675,SEPARATED,AABB overlap only
+demo3_discharge,r3 chute=39.0 gate=0,CH2L,GATEPIN3,-16.0,SEPARATED,AABB overlap only
+demo3_discharge,r3 chute=39.0 gate=0,CH2R,GATEPIN3,-16.0,SEPARATED,AABB overlap only
+demo3_discharge,fire/r1 chute=-57.61 gate=1.0,CH1,RX1,-16.686,SEPARATED,AABB overlap only
+demo3_discharge,fire/r1 chute=-57.61 gate=1.0,CH2R,RX1,-17.436,SEPARATED,AABB overlap only
+demo3_discharge,fire/r1 chute=82.0 gate=0,CH2L,FUNL,-20.432,SEPARATED,AABB overlap only
+demo3_discharge,fire/r1 chute=82.0 gate=0,CH2R,FUNR,-20.432,SEPARATED,AABB overlap only
+demo3_discharge,fire/r1 chute=64.5 gate=0,S3LINK,S3SPR,-21.663,SEPARATED,AABB overlap only
+demo3_discharge,r3 chute=82.0 gate=0,FUNL,S3TIPA,-21.813,SEPARATED,AABB overlap only
+demo3_discharge,r3 chute=82.0 gate=0,FUNR,S3TIPA,-21.813,SEPARATED,AABB overlap only
+demo3_discharge,fire/r1 chute=-57.61 gate=1.0,CH1,SUPRX2,-22.188,SEPARATED,AABB overlap only
+demo3_discharge,fire/r1 chute=-57.61 gate=1.0,CH2R,SUPRX2,-22.938,SEPARATED,AABB overlap only
+demo3_discharge,r3 chute=35.1 gate=0,CH1,S3TIPB,-30.25,SEPARATED,AABB overlap only
+demo3_discharge,r3 chute=15.5 gate=0,CH1,S3TIPA,-30.25,SEPARATED,AABB overlap only
+demo3_discharge,r3 chute=27.2 gate=0,CH1,S3FB,-32.25,SEPARATED,AABB overlap only
+demo3_discharge,r3 chute=15.5 gate=0,CH1,S3FA,-32.25,SEPARATED,AABB overlap only
+demo3_discharge,r3 chute=27.2 gate=0,CH1,S3ARMB,-36.25,SEPARATED,AABB overlap only
+demo3_discharge,fire/r1 chute=18.0 gate=0,CH1,S3ARMA,-36.25,SEPARATED,AABB overlap only
+demo3_discharge,fire/r1 chute=-57.6 gate=0,CH1,ROL1,-37.236,SEPARATED,AABB overlap only
+demo3_discharge,fire/r1 chute=-57.6 gate=0,CH2L,ROL1,-37.986,SEPARATED,AABB overlap only
+demo3_discharge,fire/r1 chute=-57.6 gate=0,CH2R,ROL1,-37.986,SEPARATED,AABB overlap only
+demo3_discharge,r3 chute=62.4 gate=0,CH1,GATEPIN3,-43.25,SEPARATED,AABB overlap only
+demo3_discharge,r3 chute=50.7 gate=0,CH1,S3PINB,-43.25,SEPARATED,AABB overlap only
+demo4_flag,flagarm=-62.5,F02,F03,12.0,DECLARED_JOINT,flag arm/clamp/servo/pole joint
+demo4_flag,flagarm=-90.0,F03,S2JAW1,10.0,DECLARED_JOINT,"S2 spring clamp assembly inside clamp head, jaws tangent flag pole (declared)"
+demo4_flag,flagarm=-25.0,FLAG1,S2,9.914,DECLARED_JOINT,flag arm/clamp/servo/pole joint
+demo4_flag,flagarm=-25.0,F02,S2JAW1,9.0,DECLARED_JOINT,"S2 spring clamp assembly inside clamp head, jaws tangent flag pole (declared)"
+demo4_flag,flagarm=-90.0,F03,S2,8.0,DECLARED_JOINT,flag arm/clamp/servo/pole joint
+demo4_flag,flagarm=-72.5,S2,SUPHR,8.0,DECLARED_JOINT,support bracket bolted joint (declared)
+demo4_flag,flagarm=-72.5,FLAG1,SUPHR,8.0,DECLARED_JOINT,support bracket bolted joint (declared)
+demo4_flag,flagarm=-90.0,F03,FLAG1,7.0,DECLARED_JOINT,flag arm/clamp/servo/pole joint
+demo4_flag,flagarm=-65.0,FLAG1,SUPHRA,7.0,DECLARED_JOINT,support bracket bolted joint (declared)
+demo4_flag,flagarm=-75.0,F03,SUPHR,6.0,DECLARED_JOINT,support bracket bolted joint (declared)
+demo4_flag,flagarm=-90.0,S2,S2SPR,5.949,DECLARED_JOINT,"S2 spring clamp assembly inside clamp head, jaws tangent flag pole (declared)"
+demo4_flag,flagarm=-72.5,S2SPR,SUPHR,5.949,DECLARED_JOINT,support bracket bolted joint (declared)
+demo4_flag,flagarm=-72.5,S2JAW2,SUPRX,5.32,DECLARED_JOINT,support bracket bolted joint (declared)
+demo4_flag,flagarm=-25.0,F01,F02SH,4.957,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+demo4_flag,flagarm=-25.0,F02SH,FP2,4.957,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+demo4_flag,flagarm=-25.0,F02BRG,F02SH,4.957,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+demo4_flag,flagarm=-90.0,F02,S2SPR,4.0,DECLARED_JOINT,"S2 spring clamp assembly inside clamp head, jaws tangent flag pole (declared)"
+demo4_flag,flagarm=-90.0,F03,S2PAD1,4.0,DECLARED_JOINT,S2 jaw pad/pivot pin assembly inside clamp head (declared)
+demo4_flag,flagarm=-27.5,FLAG1,S2SPR,4.0,DECLARED_JOINT,"S2 spring clamp assembly inside clamp head, jaws tangent flag pole (declared)"
+demo4_flag,flagarm=-90.0,F02,S2PIN,3.966,DECLARED_JOINT,S2 jaw pad/pivot pin assembly inside clamp head (declared)
+demo4_flag,flagarm=-90.0,F03,S2PIN,3.966,DECLARED_JOINT,S2 jaw pad/pivot pin assembly inside clamp head (declared)
+demo4_flag,flagarm=-90.0,S2,S2PIN,3.966,DECLARED_JOINT,S2 jaw pad/pivot pin assembly inside clamp head (declared)
+demo4_flag,flagarm=-72.5,S2PIN,SUPHR,3.648,DECLARED_JOINT,support bracket bolted joint (declared)
+demo4_flag,flagarm=-90.0,F02,S2PAD1,3.0,DECLARED_JOINT,S2 jaw pad/pivot pin assembly inside clamp head (declared)
+demo4_flag,flagarm=-27.5,FLAG1,S2PIN,3.0,DECLARED_JOINT,S2 jaw pad/pivot pin assembly inside clamp head (declared)
+demo4_flag,flagarm=-90.0,S2JAW1,S2PAD1,3.0,DECLARED_JOINT,S2 jaw pad/pivot pin assembly inside clamp head (declared)
+demo4_flag,flagarm=-25.0,S2JAW1,S2PIN,3.0,DECLARED_JOINT,S2 jaw pad/pivot pin assembly inside clamp head (declared)
+demo4_flag,flagarm=-90.0,S2JAW2,S2PAD2,3.0,DECLARED_JOINT,S2 jaw pad/pivot pin assembly inside clamp head (declared)
+demo4_flag,flagarm=-25.0,S2JAW2,S2PIN,3.0,DECLARED_JOINT,S2 jaw pad/pivot pin assembly inside clamp head (declared)
+demo4_flag,flagarm=-75.0,S2TIE,SUPHR,3.0,DECLARED_JOINT,support bracket bolted joint (declared)
+demo4_flag,flagarm=-75.0,SUPHR,TIEPIN1,2.286,DECLARED_JOINT,support bracket bolted joint (declared)
+demo4_flag,flagarm=-90.0,F02,FAST4,2.0,ENVELOPE_CONTACT,envelope volume (not a solid); clearance BLOCKED for manufacture
+demo4_flag,flagarm=-25.0,F03,S2TIE,2.0,DECLARED_JOINT,"S2 spring clamp assembly inside clamp head, jaws tangent flag pole (declared)"
+demo4_flag,flagarm=-25.0,F03,TIEPIN1,2.0,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+demo4_flag,flagarm=-90.0,S2,S2PAD1,2.0,DECLARED_JOINT,S2 jaw pad/pivot pin assembly inside clamp head (declared)
+demo4_flag,flagarm=-90.0,S2,S2PAD2,2.0,DECLARED_JOINT,S2 jaw pad/pivot pin assembly inside clamp head (declared)
+demo4_flag,flagarm=-90.0,FLAG1,FLAG2,2.0,DECLARED_JOINT,flag arm/clamp/servo/pole joint
+demo4_flag,flagarm=-90.0,FLAG2,SUPHR,2.0,DECLARED_JOINT,support bracket bolted joint (declared)
+demo4_flag,flagarm=-90.0,FLAG2,SUPHRA,2.0,DECLARED_JOINT,support bracket bolted joint (declared)
+demo4_flag,flagarm=-90.0,S2LINK,S2PIN,2.0,DECLARED_JOINT,S2 jaw pad/pivot pin assembly inside clamp head (declared)
+demo4_flag,flagarm=-25.0,S2TIE,TIEPIN1,2.0,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+demo4_flag,flagarm=-37.5,S2TIE,TIEPIN2,2.0,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+demo4_flag,flagarm=-75.0,S2JAW2,SUPRX2,2.0,DECLARED_JOINT,support bracket bolted joint (declared)
+demo4_flag,flagarm=-75.0,S2PAD2,SUPRX2,2.0,DECLARED_JOINT,support bracket bolted joint (declared)
+demo4_flag,flagarm=-90.0,F02,S2,1.0,DECLARED_JOINT,flag arm/clamp/servo/pole joint
+demo4_flag,flagarm=-90.0,S2,S2JAW1,1.0,DECLARED_JOINT,"S2 spring clamp assembly inside clamp head, jaws tangent flag pole (declared)"
+demo4_flag,flagarm=-90.0,S2,S2JAW2,1.0,DECLARED_JOINT,"S2 spring clamp assembly inside clamp head, jaws tangent flag pole (declared)"
+demo4_flag,flagarm=-90.0,FLAG1,S2PAD1,1.0,DECLARED_JOINT,S2 jaw pad/pivot pin assembly inside clamp head (declared)
+demo4_flag,flagarm=-90.0,FLAG1,S2PAD2,1.0,DECLARED_JOINT,S2 jaw pad/pivot pin assembly inside clamp head (declared)
+demo4_flag,flagarm=-25.0,S2JAW2,S2LINK,1.0,DECLARED_JOINT,"S2 spring clamp assembly inside clamp head, jaws tangent flag pole (declared)"
+demo4_flag,flagarm=-25.0,S2PAD1,S2PIN,1.0,DECLARED_JOINT,S2 jaw pad/pivot pin assembly inside clamp head (declared)
+demo4_flag,flagarm=-25.0,S2PAD2,S2PIN,1.0,DECLARED_JOINT,S2 jaw pad/pivot pin assembly inside clamp head (declared)
+demo4_flag,flagarm=-90.0,F02BR,F02SH,1.0,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+demo4_flag,flagarm=-70.0,S2TIE,SUPHRA,1.0,DECLARED_JOINT,support bracket bolted joint (declared)
+demo4_flag,flagarm=-90.0,FAST4,FLAG1,0.991,ENVELOPE_CONTACT,envelope volume (not a solid); clearance BLOCKED for manufacture
+demo4_flag,flagarm=-27.5,S2,S2TIE,-0.5,SEPARATED,AABB overlap only
+demo4_flag,flagarm=-32.5,S2,TIEPIN1,-0.5,SEPARATED,AABB overlap only
+demo4_flag,flagarm=-25.0,S2JAW1,TIEPIN1,-1.0,SEPARATED,AABB overlap only
+demo4_flag,flagarm=-37.5,F01,F02,-1.979,SEPARATED,AABB overlap only
+demo4_flag,flagarm=-27.5,F03,S2SPR,-2.0,SEPARATED,AABB overlap only
+demo4_flag,flagarm=-57.5,S2PAD1,TIEPIN1,-3.0,SEPARATED,AABB overlap only
+demo4_flag,flagarm=-57.5,S2PAD2,TIEPIN1,-3.0,SEPARATED,AABB overlap only
+demo4_flag,flagarm=-72.5,S2PAD1,S2TIE,-3.105,SEPARATED,AABB overlap only
+demo4_flag,flagarm=-37.5,S2JAW1,S2SPR,-4.0,SEPARATED,AABB overlap only
+demo4_flag,flagarm=-37.5,S2JAW2,S2SPR,-4.0,SEPARATED,AABB overlap only
+demo4_flag,flagarm=-87.5,S2SPR,S2TIE,-4.174,SEPARATED,AABB overlap only
+demo4_flag,flagarm=-62.5,S2PIN,S2TIE,-5.688,SEPARATED,AABB overlap only
+demo4_flag,flagarm=-80.0,F02,TIEPIN2,-6.0,SEPARATED,AABB overlap only
+demo4_flag,flagarm=-25.0,F02,TIEPIN1,-6.0,SEPARATED,AABB overlap only
+demo4_flag,flagarm=-45.0,S2PAD1,S2SPR,-6.0,SEPARATED,AABB overlap only
+demo4_flag,flagarm=-45.0,S2PAD2,S2SPR,-6.0,SEPARATED,AABB overlap only
+demo4_flag,flagarm=-57.5,FLAG1,TIEPIN1,-6.287,SEPARATED,AABB overlap only
+demo4_flag,flagarm=-25.0,FLAG1,S2TIE,-7.332,SEPARATED,AABB overlap only
+demo4_flag,flagarm=-27.5,F02,F02BRG,-8.008,SEPARATED,AABB overlap only
+demo4_flag,flagarm=-30.0,F02,S4,-55.603,SEPARATED,AABB overlap only
+demo5_climb,mast=0.00,C05,C06L,16.0,DECLARED_JOINT,hook head crossbar/roller/lock-pin assembly
+demo5_climb,mast=0.00,C05,C06R,16.0,DECLARED_JOINT,hook head crossbar/roller/lock-pin assembly
+demo5_climb,mast=0.00,C01L,C02L,12.0,DECLARED_JOINT,"telescoping mast nested tubes (380+380, overlap>=120)"
+demo5_climb,mast=0.00,C02L,GUIDEL,12.0,DECLARED_JOINT,mast guide collar pads / spring pin through mast (declared)
+demo5_climb,mast=0.00,C02L,GUIDE2L,12.0,DECLARED_JOINT,mast lower guide collar pads (declared)
+demo5_climb,mast=0.00,C01R,C02R,12.0,DECLARED_JOINT,"telescoping mast nested tubes (380+380, overlap>=120)"
+demo5_climb,mast=0.00,C02R,GUIDER,12.0,DECLARED_JOINT,mast guide collar pads / spring pin through mast (declared)
+demo5_climb,mast=0.00,C02R,GUIDE2R,12.0,DECLARED_JOINT,mast lower guide collar pads (declared)
+demo5_climb,mast=0.00,C01L,GUIDE2L,12.0,DECLARED_JOINT,mast lower guide collar pads (declared)
+demo5_climb,mast=0.00,C01R,GUIDE2R,12.0,DECLARED_JOINT,mast lower guide collar pads (declared)
+demo5_climb,mast=0.00,C04,C06L,11.0,DECLARED_JOINT,hook head crossbar/roller/lock-pin assembly
+demo5_climb,mast=0.00,C04,C06R,11.0,DECLARED_JOINT,hook head crossbar/roller/lock-pin assembly
+demo5_climb,mast=0.00,C02L,C03L,10.0,DECLARED_JOINT,mast foot bracket mount
+demo5_climb,mast=0.00,C02R,C03R,10.0,DECLARED_JOINT,mast foot bracket mount
+demo5_climb,mast=1.00,C02L,PINL,4.957,DECLARED_JOINT,mast guide collar pads / spring pin through mast (declared)
+demo5_climb,mast=1.00,C02R,PINR,4.957,DECLARED_JOINT,mast guide collar pads / spring pin through mast (declared)
+demo5_climb,mast=1.00,C06L,HOOKAXL,4.957,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+demo5_climb,mast=1.00,C06R,HOOKAXR,4.957,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+demo5_climb,mast=1.00,GPUL1,MPULPIN,4.957,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+demo5_climb,mast=0.00,C05,HOOKAXL,4.5,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+demo5_climb,mast=0.00,C05,HOOKAXR,4.5,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+demo5_climb,mast=0.00,C04,GUIDEL,4.0,DECLARED_JOINT,guide collar / cable anchor mounted at mast head
+demo5_climb,mast=0.00,C04,GUIDER,4.0,DECLARED_JOINT,guide collar / cable anchor mounted at mast head
+demo5_climb,mast=0.00,C04,LOCKRETL,4.0,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+demo5_climb,mast=0.00,C04,LOCKRETR,4.0,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+demo5_climb,mast=0.00,GUIDEL,LOCKRETL,4.0,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+demo5_climb,mast=0.00,GUIDER,LOCKRETR,4.0,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+demo5_climb,mast=0.00,MPULBRL,MPULPIN,3.0,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+demo5_climb,mast=0.00,MPULBRR,MPULPIN,3.0,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+demo5_climb,mast=0.00,C04,C07,2.5,DECLARED_JOINT,hook head crossbar/roller/lock-pin assembly
+demo5_climb,mast=0.00,C04,HOOKEARL,2.0,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+demo5_climb,mast=0.00,C04,HOOKEARR,2.0,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+demo5_climb,mast=0.00,CAB1D,GPUL1,2.0,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+demo5_climb,mast=0.00,C06L,LOCKRETL,1.983,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+demo5_climb,mast=0.00,C06R,LOCKRETR,1.983,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+demo5_climb,mast=0.00,C07,MPULBRL,1.5,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+demo5_climb,mast=0.00,C07,MPULBRR,1.5,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+demo5_climb,mast=0.00,C02L,SUPCL,1.0,DECLARED_JOINT,support bracket bolted joint (declared)
+demo5_climb,mast=0.00,C02R,SUPCR,1.0,DECLARED_JOINT,support bracket bolted joint (declared)
+demo5_climb,mast=0.00,C06L,GUIDEL,1.0,DECLARED_JOINT,guide collar / cable anchor mounted at mast head
+demo5_climb,mast=0.00,C06R,GUIDER,1.0,DECLARED_JOINT,guide collar / cable anchor mounted at mast head
+demo5_climb,mast=0.00,CAB1C,GPUL1,1.0,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+demo5_climb,mast=0.00,HOOKAXL,HOOKEARL,1.0,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+demo5_climb,mast=0.00,HOOKAXR,HOOKEARR,1.0,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+demo5_climb,mast=0.00,CAB2C,GPUL1,0.991,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+demo6_traverse,mast=1 lift=80 traverse=500 (rigid),C05,C06L,16.0,DECLARED_JOINT,hook head crossbar/roller/lock-pin assembly
+demo6_traverse,mast=1 lift=80 traverse=500 (rigid),C05,C06R,16.0,DECLARED_JOINT,hook head crossbar/roller/lock-pin assembly
+demo6_traverse,mast=1 lift=80 traverse=500 (rigid),C01L,C02L,12.0,DECLARED_JOINT,"telescoping mast nested tubes (380+380, overlap>=120)"
+demo6_traverse,mast=1 lift=80 traverse=500 (rigid),C02L,GUIDEL,12.0,DECLARED_JOINT,mast guide collar pads / spring pin through mast (declared)
+demo6_traverse,mast=1 lift=80 traverse=500 (rigid),C02L,GUIDE2L,12.0,DECLARED_JOINT,mast lower guide collar pads (declared)
+demo6_traverse,mast=1 lift=80 traverse=500 (rigid),C01R,C02R,12.0,DECLARED_JOINT,"telescoping mast nested tubes (380+380, overlap>=120)"
+demo6_traverse,mast=1 lift=80 traverse=500 (rigid),C02R,GUIDER,12.0,DECLARED_JOINT,mast guide collar pads / spring pin through mast (declared)
+demo6_traverse,mast=1 lift=80 traverse=500 (rigid),C02R,GUIDE2R,12.0,DECLARED_JOINT,mast lower guide collar pads (declared)
+demo6_traverse,mast=1 lift=80 traverse=500 (rigid),C01L,GUIDE2L,12.0,DECLARED_JOINT,mast lower guide collar pads (declared)
+demo6_traverse,mast=1 lift=80 traverse=500 (rigid),C01R,GUIDE2R,12.0,DECLARED_JOINT,mast lower guide collar pads (declared)
+demo6_traverse,mast=1 lift=80 traverse=500 (rigid),C04,C06L,11.0,DECLARED_JOINT,hook head crossbar/roller/lock-pin assembly
+demo6_traverse,mast=1 lift=80 traverse=500 (rigid),C04,C06R,11.0,DECLARED_JOINT,hook head crossbar/roller/lock-pin assembly
+demo6_traverse,mast=1 lift=80 traverse=500 (rigid),C02L,PINL,4.957,DECLARED_JOINT,mast guide collar pads / spring pin through mast (declared)
+demo6_traverse,mast=1 lift=80 traverse=500 (rigid),C02R,PINR,4.957,DECLARED_JOINT,mast guide collar pads / spring pin through mast (declared)
+demo6_traverse,mast=1 lift=80 traverse=500 (rigid),C06L,HOOKAXL,4.957,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+demo6_traverse,mast=1 lift=80 traverse=500 (rigid),C06R,HOOKAXR,4.957,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+demo6_traverse,mast=1 lift=80 traverse=500 (rigid),GPUL1,MPULPIN,4.957,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+demo6_traverse,mast=1 lift=80 traverse=500 (rigid),C05,HOOKAXL,4.5,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+demo6_traverse,mast=1 lift=80 traverse=500 (rigid),C05,HOOKAXR,4.5,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+demo6_traverse,mast=1 lift=80 traverse=500 (rigid),C04,LOCKRETL,4.0,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+demo6_traverse,mast=1 lift=80 traverse=500 (rigid),C04,LOCKRETR,4.0,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+demo6_traverse,mast=1 lift=80 traverse=500 (rigid),MPULBRL,MPULPIN,3.0,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+demo6_traverse,mast=1 lift=80 traverse=500 (rigid),MPULBRR,MPULPIN,3.0,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+demo6_traverse,mast=1 lift=80 traverse=500 (rigid),C04,C07,2.5,DECLARED_JOINT,hook head crossbar/roller/lock-pin assembly
+demo6_traverse,mast=1 lift=80 traverse=500 (rigid),C04,HOOKEARL,2.0,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+demo6_traverse,mast=1 lift=80 traverse=500 (rigid),C04,HOOKEARR,2.0,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+demo6_traverse,mast=1 lift=80 traverse=500 (rigid),CAB1D,GPUL1,2.0,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+demo6_traverse,mast=1 lift=80 traverse=500 (rigid),C06L,LOCKRETL,1.983,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+demo6_traverse,mast=1 lift=80 traverse=500 (rigid),C06R,LOCKRETR,1.983,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+demo6_traverse,mast=1 lift=80 traverse=500 (rigid),C07,MPULBRL,1.5,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+demo6_traverse,mast=1 lift=80 traverse=500 (rigid),C07,MPULBRR,1.5,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+demo6_traverse,mast=1 lift=80 traverse=500 (rigid),HOOKAXL,HOOKEARL,1.0,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+demo6_traverse,mast=1 lift=80 traverse=500 (rigid),HOOKAXR,HOOKEARR,1.0,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"

@@ -1,0 +1,11 @@
+id,lock,design_value,source,status,note
+LOCK-01,2 banh vang D65 TT1:120 truc tiep + 2 caster D25,W x+-128 y32.5 z-70; caster x+-115 z105 de y34,Chot Liem 18:37 + link linh kien,PASS,Be rong banh/de caster chua do
+LOCK-02,Khong strafe,Vi sai M1/M2 K128mm,Chot chassis,PASS,
+LOCK-03,M3 36:20 + roller jack,Bang0.169m/s; 20:20 jack;20:28 dao chieu,TT1:120 link,BLOCKED,Jam/dong/nhiet
+LOCK-04,S1 25:20,Servo111.7/120; tam30.5 dai L106,MG996R120,BLOCKED,Tang dai/rail
+LOCK-05,S4 20:30,Servo97.5/120,MG996R120,BLOCKED,Dai/tensioner/linkage
+LOCK-06,M4 16:96 drumD20 reeving2:1,Nang7.2mm/s khong tai,TT1:120,BLOCKED,Khoa/co/cable/tai
+LOCK-07,Servo5,3 MG996R +2 SG90; MG90S loai tru,Snapshot/link,BLOCKED,BTC + rail dong
+LOCK-08,Bao gap,290x454x290.5,Model/sweep,PASS,Luat500 vs850 BTC
+LOCK-09,Mass/CG,2.628kg CG-6.2/134.2/-32.2 caster21.6%,Model estimate,BLOCKED,Vuot muc tieu228g; can that
+LOCK-10,Khung1.5/2/3,Cua so that; giu vung TT/caster/servo/toi/cot,Yeu cau Liem19:50,PASS,Coupon/FEA

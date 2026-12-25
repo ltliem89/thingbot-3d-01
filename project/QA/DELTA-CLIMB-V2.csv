@@ -1,0 +1,31 @@
+action,id,before,after,note
+MODIFY,WP1,"{""name"": ""Winch pulley 16T M4"", ""size"": [9, 10.19, 10.19], ""mass_g"": 8}","{""name"": ""Winch pulley 24T M4 climb-v2"", ""size"": [9, 15.28, 15.28], ""mass_g"": 9}",GT2 24T driver; belt length target ~210mm at centre 55mm; fallback 20:80 if bench current/heat fails
+MODIFY,WP2,"{""name"": ""Winch pulley 96T drum 6:1 lightened spokes"", ""size"": [9, 61.12, 61.12], ""mass_g"": 18}","{""name"": ""Winch pulley 72T drum 3:1 lightened climb-v2"", ""size"": [9, 45.84, 45.84], ""mass_g"": 13}","GT2 72T drum pulley; lightened target mass, weigh BLOCKED"
+MODIFY,DR1,"{""name"": ""Winch drum core D20 w34"", ""size"": [34, 20, 20], ""center"": [0, 115, -98], ""mass_g"": 22}","{""name"": ""Winch lift drum hollow D30 w30 climb-v2"", ""size"": [30, 30, 30], ""center"": [-2, 115, -98], ""mass_g"": 16}",hollow lift drum core D30 r15 width30; opposite-wrap deploy spool r7.5 gives exact cable synchronisation
+MODIFY,C05,"{""mass_g"": 22}","{""mass_g"": 18}",lightened hook saddle target; bar section unmeasured BLOCKED
+MODIFY,C06L,"{""mass_g"": 14}","{""mass_g"": 9}",hollow POM hook roller target; traverse brake pad interface BLOCKED
+MODIFY,C06R,"{""mass_g"": 14}","{""mass_g"": 9}",hollow POM hook roller target; traverse brake pad interface BLOCKED
+MODIFY,C07,"{""name"": ""Lock pin D5 steel"", ""size"": [60, 5, 5], ""center"": [0, 420, -123], ""mass_g"": 10}","{""name"": ""Hook passive spring latch finger L climb-v2"", ""size"": [6, 14, 36], ""center"": [24, 420, -123], ""mass_g"": 4}","passive spring latch finger L inboard of roller; bar cams it open, spring closes, load geometry self-locks; indicator linked; bar geometry BLOCKED"
+MODIFY,LOCKRETL,"{""mass_g"": 0.5}","{""mass_g"": 1}",latch spring + red/green indicator L; false-closed indication must be bench-proven impossible
+MODIFY,LOCKRETR,"{""mass_g"": 0.5}","{""mass_g"": 1}",latch spring + red/green indicator R; false-closed indication must be bench-proven impossible
+MODIFY,PINL,{},{},Bowden pull yoke releases pin outward >=8mm; spring re-engages; indicator; 150N/column test BLOCKED
+MODIFY,PINR,{},{},Bowden pull yoke releases pin outward >=8mm; spring re-engages; indicator; 150N/column test BLOCKED
+MODIFY,TB2,"{""center"": [16, 36, -16]}","{""center"": [16, 36, -6]}",shift +10mm z caster compensation; wire/connector clearance BLOCKED
+MODIFY,RX1,"{""center"": [-48, 120, 93]}","{""center"": [-48, 120, 98]}",shift +5mm z caster compensation; receiver/wire clearance BLOCKED
+MODIFY,SUPRX,"{""center"": [-88, 76, 93]}","{""center"": [-88, 76, 98]}",shift +5mm z with receiver
+MODIFY,SUPRX2,"{""center"": [-58, 111.5, 93]}","{""center"": [-58, 111.5, 98]}",shift +5mm z with receiver
+MODIFY,F01,"{""mass_g"": 40.4}","{""mass_g"": 30.0}","mass-offset target: windowed flag column, stiffness/coupon BLOCKED"
+MODIFY,SHELL1,"{""mass_g"": 12.4}","{""mass_g"": 8.0}","mass-offset target: shell lightening outside load path, stiffness BLOCKED"
+MODIFY,A08,"{""mass_g"": 33.1}","{""mass_g"": 28.0}","mass-offset target: rear deck windows outside mast/battery/TT load zones, stiffness BLOCKED"
+ADD,DEP_SPOOL,,"size=[10, 24, 24] center=[-24, 115, -98] mass=8","coaxial with lift drum; flange D24, groove r7.5, cable D1.5 single layer target; no clutch needed by 2:1 cable synchronisation"
+ADD,DEP_CABLE,,"size=[2, 345, 4] center=[0, 242.5, -142] mass=3","stowed segment y70..415 z-140; length changes 345->85 deploy, 85->165 lift, exact opposite-wrap sync; routing/fleet BLOCKED"
+ADD,DEP_CABLE2,,"size=[2, 300, 25] center=[-12, 265, -119] mass=1",envelope only; final tangent/fleet angle and paddle clearance BLOCKED
+ADD,DEP_GUIDE,,"size=[8, 16, 16] center=[0, 415, -144] mass=4",frame-mounted guide at mast top rear; bearing/pin load BLOCKED
+ADD,DEP_GBR,,"size=[72, 10, 6] center=[0, 415, -144] mass=4",ties GUIDE collars x+-42; load path guide bracket -> lower mast collars; stiffness BLOCKED
+ADD,UP_TIE,,"size=[84, 10, 8] center=[0, 70, -140] mass=5",ties C02L/R rear faces; deploy cable anchor centre; stowed y70 extended y330
+ADD,S5_PINDRUM,,"size=[6, 30, 30] center=[114, 140, -62] mass=3",coaxial S5 cam; lost-motion cable pull only DEPLOY/LIFT_RELEASE cam zones; travel/force BLOCKED
+ADD,BOWDEN_L,,"size=[4, 280, 4] center=[52, 270, -140] mass=5",S5 to PINL yoke; bend radius/friction/hysteresis BLOCKED
+ADD,BOWDEN_R,,"size=[4, 280, 4] center=[-52, 270, -140] mass=5",S5 to PINR yoke; bend radius/friction/hysteresis BLOCKED
+ADD,PIN_YOKE_L,,"size=[18, 12, 12] center=[52, 395, -123] mass=2",pulls PINL outward >=8mm; spring re-engage; indicator interface BLOCKED
+ADD,PIN_YOKE_R,,"size=[18, 12, 12] center=[-52, 395, -123] mass=2",pulls PINR outward >=8mm; spring re-engage; indicator interface BLOCKED
+ADD,C07R,,"size=[6, 14, 36] center=[-24, 420, -123] mass=4","passive spring latch finger R inboard of roller; bar cams it open, spring closes, load geometry self-locks; indicator linked; bar geometry BLOCKED"

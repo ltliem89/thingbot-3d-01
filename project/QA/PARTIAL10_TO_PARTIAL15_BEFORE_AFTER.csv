@@ -1,0 +1,18 @@
+metric,unit,partial10,partial15,delta,status,note
+version,-,R4-partial-10-co-khi-sua-fail,R4-partial-15-insert-offset-candidate,,PARTIAL/DRAFT,Mot ban ung vien hien hanh; partial-10 khong ghi de
+parts,count,288,307,"+19 net (climb-v3.1, bo BOWDEN_R)",BLOCKED,Insert/offset khong them chi tiet toan xe
+mass_est,g,2373.65,2364.73 coupon-gated chua can,-8.92,BLOCKED,Chua offset 2414.73 FAIL 2400; +8 bong gia dinh 2386.33
+cg,mm,-4.94/138.34/-25.62,-4.24/138.83/-24.40,,BLOCKED,"Uoc, chua can 4 diem"
+caster_tray0_tray8,%,28.27/28.40,29.04/29.17,+0.77/+0.77,BLOCKED,Khay8 gia dinh bong CG z=-2; can that BLOCKED
+envelope_stowed,mm,290.0x454.0x290.46,290.0x454.0x290.82,,BLOCKED,X ngang/Y cao/Z sau; cach do BTC BLOCKED
+envelope_open,mm,290.0x714.0x425.63,290.0x714.0x425.99,,BLOCKED,Bao mo/xuat phat BTC BLOCKED
+M3_transmission,-,GT2 36:20,GT2 48:20 dai190 tam60.34 slot58.9-61.9,,BLOCKED,Du phong 47:20 dai186
+M3_belt_speed_paper,m/s,0.169 FAIL,0.226 giay,+0.057,BLOCKED,Bench tai/pin thap/dong/ket chua chay
+spec_rows,count,381 PASS-SO190 FAIL2 BLOCKED188,427 PASS-SO158 FAIL1 BLOCKED267,+46,BLOCKED,FAIL con lai TRAVERSE/Nuoc
+stl,count,170 (122 hop dac),302 phan loai + 33 DXF,,FAIL,0 hop 12 tam giac PRINT/STL; mating provisional
+bed_layout_256,pos/plates,chua co,"160/10, 0 overlap, khe min 4.0mm",,BLOCKED,Filament uoc 970.5g/29.18h chua slicer
+coupons,count,0,26 STL (10 giao dien+7 leo+9 offset),,BLOCKED,CP-CAS BLOCKED do de caster; chua in that
+composite_climb,rows,"40 composite chua tach, climb chua STL","62 dong tach, insert 101 dong/136 cai, 33 DXF, 81 STL ref",,BLOCKED,Lo mating provisional
+climb,-,chua vuon cot/nha chot/chot moc trong tran,"climb-v3.1 dual-spool M4 24:72, PIN rut 6.0mm, S5 -35do, latch thu dong",,FAIL,"TRAVERSE/Nuoc FAIL khoa cung, leo Dat; fixture BLOCKED"
+control_tests,count,SIM 52/52,control 18/18 + SIM 52/52,,BLOCKED,SIM_UNCALIBRATED; bench PS2/dien BLOCKED
+renders,count,12 anh 6 mat + 2 contact partial10,12 anh 6 mat + 2 contact partial15,,PASS-SO,Da xem truc tiep 2 contact goi cuoi

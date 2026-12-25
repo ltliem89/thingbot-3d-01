@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ThingBot HG-1 R4 — Mô hình 3D tương tác</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:15px/1.45 system-ui,sans-serif;background:#10222e;color:#eaf4f8}
+header{padding:10px 16px;background:#153d50}h1{margin:0;font-size:20px}header small{color:#badddf}
+#wrap{display:grid;grid-template-columns:1fr 320px;gap:0;height:calc(100vh - 64px)}
+#stage{position:relative;min-height:420px}canvas{display:block}
+#panel{overflow:auto;padding:12px;background:#173748}
+button{border:1px solid #4d7d90;background:#1d4a5f;color:#eaf4f8;border-radius:8px;padding:7px 10px;margin:3px;cursor:pointer;font:inherit}
+button:hover{background:#27637e}button.on{background:#087e6c}
+h3{margin:14px 0 4px;font-size:15px;color:#9fd8cb}
+#hud,#info{background:#0d2a38;border-radius:10px;padding:10px;white-space:pre-wrap;font-size:13px}
+label{display:block;margin:6px 0}input[type=range]{width:100%}
+.badge{display:inline-block;background:#8a6d00;color:#fff;border-radius:6px;padding:1px 7px;font-size:12px}
+@media(max-width:800px){#wrap{grid-template-columns:1fr;height:auto}#stage{height:55vh}}
+</style></head><body>
+<header><h1>ThingBot HG-1 R4 <span class="badge">SIM_UNCALIBRATED</span></h1>
+<small>2 bánh vàng Ø65 TT 1:120 trực tiếp + 2 caster cầu Ø25 trước · 5 servo · gập 290×454×290,5 mm · ngang 290 (≤300) · khung khoét lỗ 1,5/2/3 mm · PARTIAL/DRAFT · kinematics preview, chưa hiệu chỉnh vật lý thật</small></header>
+<div id="wrap"><div id="stage"></div><div id="panel">
+<h3>6 demo bắt buộc</h3>
+<div id="demos">
+<button data-demo="drive">1 Lái (không strafe)</button><button data-demo="intake">2 Hút/nâng 8 bóng</button>
+<button data-demo="score">3 Nhả cam/R1/R2/R3</button><button data-demo="flag">4 Cắm cờ</button>
+<button data-demo="climb">5 Leo/nâng/giữ</button><button data-demo="traverse">6 Dọc xà Đất→Nước</button>
+</div>
+<div><button id="play">⏸ Tạm dừng</button><button id="reset">↺ Reset</button><button id="arm">Arm + Start</button><button id="linkloss">Mất PS2</button><button id="powerloss">Mất điện</button></div>
+<h3>Góc nhìn</h3>
+<div><button data-view="iso">Iso</button><button data-view="top">Top</button><button data-view="front">Front</button><button data-view="side">Side</button></div>
+<label><input type="checkbox" id="shell" checked> Hiện vỏ (shell)</label>
+<label><input type="checkbox" id="field" checked> Hiện sân/núi/xà</label>
+<label><input type="checkbox" id="envelope"> Hiện bao hình gập 300×500×300</label>
+<label>Exploded <input type="range" id="explode" min="0" max="100" value="0"></label>
+<h3>Điều khiển tay</h3>
+<div>W/S tiến-lùi · A/D quay · R hút · 1/2/3/4 preset máng · Space nhả bóng · F cờ · C leo<br>
+Gamepad PS2: cần trái lái, R1 hút, ○ nhả, △ nâng (cắm tay cầm rồi bấm nút bất kỳ).</div>
+<h3>HUD</h3><div id="hud">Đang tải…</div>
+<h3>Chi tiết đã chọn (bấm vào mô hình)</h3><div id="info">Chưa chọn. Chi tiết PROVISIONAL = chưa đo thật.</div>
+<h3>Nhật ký</h3><div id="log" style="font-size:12px"></div>
+</div></div>
+<script type="importmap">{"imports":{"three":"./vendor/three.module.js"}}</script>
+<script type="module">
+import * as THREE from 'three';
+import { Sim, PRESETS, scoreMatch, TRAY_SLOTS } from './sim.js';
+const stage=document.getElementById('stage');
+const renderer=new THREE.WebGLRenderer({antialias:true});
+renderer.setPixelRatio(Math.min(devicePixelRatio,2)); stage.appendChild(renderer.domElement);
+const scene=new THREE.Scene(); scene.background=new THREE.Color(0xdfeef2);
+const camera=new THREE.PerspectiveCamera(45,1,1,20000);
+let camTheta=0.7,camPhi=1.0,camDist=1500,camTarget=new THREE.Vector3(0,220,0);
+function applyCam(){camera.position.set(camTarget.x+camDist*Math.sin(camPhi)*Math.sin(camTheta),
+ camTarget.y+camDist*Math.cos(camPhi),camTarget.z+camDist*Math.sin(camPhi)*Math.cos(camTheta));
+ camera.lookAt(camTarget);}
+scene.add(new THREE.HemisphereLight(0xffffff,0x445566,1.1));
+const sun=new THREE.DirectionalLight(0xffffff,1.6); sun.position.set(800,1400,600); scene.add(sun);
+const model=await (await fetch('./model.json')).json();
+const robot=new THREE.Group(); scene.add(robot);
+const meshes=new Map(); const basePos=new Map();
+const D=Math.PI/180;
+
+function frameGeometry(p){ // plate with rectangular windows, same grid as builder/STEP
+  const size=p.size, a=(p.plate_axis??size.indexOf(Math.min(...size)));
+  const [b,c]=[0,1,2].filter(i=>i!==a), holes=p.holes||[];
+  const ue=[...new Set([-size[b]/2,size[b]/2,...holes.flatMap(h=>[h[0]-h[2]/2,h[0]+h[2]/2])])].sort((x,y)=>x-y);
+  const ve=[...new Set([-size[c]/2,size[c]/2,...holes.flatMap(h=>[h[1]-h[3]/2,h[1]+h[3]/2])])].sort((x,y)=>x-y);
+  const cells=new Set(), pos=[];
+  const pt=(t,u,v)=>{const q=[0,0,0];q[a]=t;q[b]=u;q[c]=v;return q;};
+  const tri=(...qs)=>qs.forEach(q=>pos.push(...q));
+  for(let i=0;i<ue.length-1;i++)for(let j=0;j<ve.length-1;j++){
+    const cu=(ue[i]+ue[i+1])/2,cv=(ve[j]+ve[j+1])/2;
+    if(!holes.some(h=>Math.abs(cu-h[0])<h[2]/2-1e-9&&Math.abs(cv-h[1])<h[3]/2-1e-9))cells.add(i+','+j);}
+  const h=size[a]/2;
+  for(const key of cells){const [i,j]=key.split(',').map(Number),u0=ue[i],u1=ue[i+1],v0=ve[j],v1=ve[j+1];
+    tri(pt(h,u0,v0),pt(h,u1,v0),pt(h,u1,v1),pt(h,u0,v0),pt(h,u1,v1),pt(h,u0,v1));
+    tri(pt(-h,u0,v0),pt(-h,u1,v1),pt(-h,u1,v0),pt(-h,u0,v0),pt(-h,u0,v1),pt(-h,u1,v1));
+    const edges=[[(i-1)+','+j,[u0,v0],[u0,v1]],[(i+1)+','+j,[u1,v1],[u1,v0]],
+                 [i+','+(j-1),[u1,v0],[u0,v0]],[i+','+(j+1),[u0,v1],[u1,v1]]];
+    for(const [nb,A,B] of edges){if(cells.has(nb))continue;
+      tri(pt(-h,...A),pt(h,...A),pt(h,...B),pt(-h,...A),pt(h,...B),pt(-h,...B));}}
+  const g=new THREE.BufferGeometry();
+  g.setAttribute('position',new THREE.Float32BufferAttribute(pos,3));g.computeVertexNormals();return g;}
+
+for(const p of model.parts){
+  let geo;
+  if(p.shape==='frame') geo=frameGeometry(p);
+  else if(p.shape==='box') geo=new THREE.BoxGeometry(...p.size);
+  else if(p.shape==='sphere'){ geo=new THREE.SphereGeometry(p.size[0]/2,28,20); }
+  else if(p.shape==='barrel'){ // barrel profile, taper keeps roller inside outer radius
+    const pts=[]; for(let i=0;i<=8;i++){const x=-p.size[0]/2+p.size[0]*i/8;
+      const bb=p.barrel||[25,30,0.7071]; const rr=Math.min(p.size[1]/2,Math.sqrt(Math.max(0,bb[1]**2-(x*bb[2])**2))-bb[0]);
+      pts.push(new THREE.Vector2(rr,x));}
+    geo=new THREE.LatheGeometry(pts,28); geo.rotateZ(Math.PI/2); }
+  else { geo=new THREE.CylinderGeometry(p.size[1]/2,p.size[1]/2,p.size[0],28); geo.rotateZ(Math.PI/2); }
+  const mat=new THREE.MeshStandardMaterial({color:p.color,roughness:.65,metalness:.15,
+    transparent:p.provisional,opacity:p.provisional?.82:1});
+  const m=new THREE.Mesh(geo,mat);
+  m.position.set(...p.center); m.rotation.set(p.rot[0]*D,p.rot[1]*D,p.rot[2]*D);
+  m.userData.part=p; robot.add(m); meshes.set(p.id,m); basePos.set(p.id,m.position.clone());
+}
+// field: floor, mountain grooves, bar y650, fire zone
+const field=new THREE.Group(); scene.add(field);
+function fbox(sx,sy,sz,x,y,z,c){const m=new THREE.Mesh(new THREE.BoxGeometry(sx,sy,sz),
+ new THREE.MeshStandardMaterial({color:c,roughness:.9}));m.position.set(x,y,z);field.add(m);return m;}
+fbox(2400,4,2400,0,-2,300,0xb9d2c0);
+fbox(400,160,400,-700,80,700,0x8a9a5b);
+for(const [h,c] of [[15,0x2e7d32],[95,0x43a047],[130,0x66bb6a]]) fbox(360,8,40,-700,h,505,c);
+fbox(600,4,600,750,2,700,0xe67e22);
+const bar=new THREE.Mesh(new THREE.CylinderGeometry(10,10,1300,20),
+ new THREE.MeshStandardMaterial({color:0x888888,metalness:.7,roughness:.35}));
+bar.rotation.z=Math.PI/2; bar.position.set(0,650,-125); field.add(bar);
+fbox(20,650,20,-650,325,-125,0x666666); fbox(20,650,20,650,325,-125,0x666666);
+// envelope stowed
+const env=new THREE.LineSegments(new THREE.EdgesGeometry(new THREE.BoxGeometry(300,500,300)),
+ new THREE.LineBasicMaterial({color:0xc0392b})); env.position.set(0,250,-14.25); env.visible=false; robot.add(env);
+// balls
+const ballMeshes=new Map();
+function ballMesh(b){ if(!ballMeshes.has(b.id)){const m=new THREE.Mesh(new THREE.SphereGeometry(20,24,18),
+ new THREE.MeshStandardMaterial({color:b.color==='orange'?0xf39c12:0x27ae60,roughness:.4}));
+ scene.add(m);ballMeshes.set(b.id,m);} return ballMeshes.get(b.id); }
+// orbit controls (drag rotate, wheel zoom, right-drag pan)
+let drag=null;
+renderer.domElement.addEventListener('pointerdown',e=>{drag={x:e.clientX,y:e.clientY,b:e.button,moved:false};});
+addEventListener('pointerup',e=>{ if(drag&&!drag.moved&&e.target===renderer.domElement) pick(e); drag=null;});
+addEventListener('pointermove',e=>{ if(!drag)return; const dx=e.clientX-drag.x,dy=e.clientY-drag.y;
+ if(Math.abs(dx)+Math.abs(dy)>3)drag.moved=true;
+ if(drag.b===2){camTarget.x-=dx*1.2;camTarget.y+=dy*1.2;} else {camTheta-=dx*.008;camPhi=Math.max(.12,Math.min(1.5,camPhi-dy*.008));}
+ drag.x=e.clientX;drag.y=e.clientY;});
+renderer.domElement.addEventListener('wheel',e=>{e.preventDefault();camDist=Math.max(350,Math.min(5000,camDist*(1+Math.sign(e.deltaY)*.09)));},{passive:false});
+renderer.domElement.addEventListener('contextmenu',e=>e.preventDefault());
+const ray=new THREE.Raycaster();
+function pick(e){ const r=renderer.domElement.getBoundingClientRect();
+ const v=new THREE.Vector2(((e.clientX-r.left)/r.width)*2-1,-((e.clientY-r.top)/r.height)*2+1);
+ ray.setFromCamera(v,camera); const hit=ray.intersectObjects([...meshes.values()])[0];
+ if(hit){const p=hit.object.userData.part;
+  document.getElementById('info').textContent=
+`${p.id} — ${p.name}\nNhóm: ${p.group} · Vật liệu: ${p.material}\nKích thước mm: ${p.size.join('×')}\nTâm XYZ: ${p.center.join(', ')}\nTrục: ${p.axis||'—'} · Khối lượng ước: ${p.mass_g} g\n${p.provisional?'⚠ PROVISIONAL — chưa đo thật':'Kích thước khóa/data'} ${p.note||''}`;}}
+document.querySelectorAll('[data-view]').forEach(b=>b.onclick=()=>{
+ const v=b.dataset.view;
+ if(v==='top'){camPhi=.12;camTheta=0;} if(v==='front'){camPhi=1.35;camTheta=0;}
+ if(v==='side'){camPhi=1.35;camTheta=Math.PI/2;} if(v==='iso'){camPhi=1.0;camTheta=.7;}
+ camDist=v==='top'?1900:1500;});
+document.getElementById('shell').onchange=e=>{for(const p of model.parts)if(p.group==='shell')meshes.get(p.id).visible=e.target.checked;};
+document.getElementById('field').onchange=e=>field.visible=e.target.checked;
+document.getElementById('envelope').onchange=e=>env.visible=e.target.checked;
+let explode=0; document.getElementById('explode').oninput=e=>explode=e.target.value/100;
+// sim + demos
+let sim=new Sim(); let playing=true; let demoTimers=[];
+function clearTimers(){demoTimers.forEach(clearTimeout);demoTimers=[];}
+function after(ms,fn){demoTimers.push(setTimeout(fn,ms));}
+function fresh(){clearTimers();sim=new Sim();for(const m of ballMeshes.values())scene.remove(m);ballMeshes.clear();}
+const demos={
+ drive(){fresh();sim.demoDrive();after(3500,()=>sim.setCmd({fwd:0,turn:1}));
+   after(5000,()=>sim.setCmd({fwd:-0.7,turn:0}));after(7500,()=>sim.setCmd({fwd:0,turn:0}));},
+ intake(){fresh();sim.demoIntake(8,'green');},
+ score(){fresh();sim.demoIntake(4,'green');
+   after(16000,()=>{sim.tray.forEach((b,i)=>b.color=i===0?'orange':'green');sim.discharge('fire');});
+   after(20000,()=>sim.discharge('r1'));after(24000,()=>sim.discharge('r2'));after(28000,()=>sim.discharge('r3'));},
+ flag(){fresh();sim.demoFlag();after(2500,()=>{sim.clamp=0;sim.flagHeld=false;sim.flagInserted=true;sim.score.flag=true;sim.log('FLAG inserted, clamp open');});
+   after(4000,()=>{sim.flagArmTarget=-90;sim.log('FLAG arm retract');});},
+ climb(){fresh();sim.demoClimb();
+   after(6000,()=>{sim.state='CLIMB_LATCH';sim.hookLocked=true;sim.engagePawl();sim.log('HOOK locked on bar y650 + pawl on drum/gear96 (S5 cam only, servo not load-bearing)');});
+   after(7000,()=>{sim.state='CLIMB_LIFT';sim.setCmd({});sim.log('LIFT M4 winch 6:1 reeving 2:1');});
+   after(18500,()=>sim.log('HOLD passive pawl on drum/gear96 + pin, S5 servo not load-bearing'));},
+ traverse(){fresh();sim.demoClimb();
+   after(6000,()=>{sim.state='CLIMB_LATCH';sim.hookLocked=true;sim.engagePawl();});
+   after(7000,()=>{sim.state='CLIMB_LIFT';sim.setCmd({});});
+   after(19000,()=>{sim.state='CLIMB_TRAVERSE';sim.setCmd({});sim.log('TRAVERSE Dat->Nuoc kinematics PROVISIONAL clutch; assisted if clutch fails G3');});}
+};
+document.querySelectorAll('[data-demo]').forEach(b=>b.onclick=()=>demos[b.dataset.demo]());
+document.getElementById('play').onclick=e=>{if(sim.paused){sim.resume();e.target.textContent='⏸ Tạm dừng';}else{sim.pause();e.target.textContent='▶ Tiếp tục';}};
+document.getElementById('linkloss').onclick=()=>sim.feedLink(200);
+document.getElementById('powerloss').onclick=()=>{if(sim.powerOn)sim.powerLoss();else sim.powerRestore();};
+document.getElementById('reset').onclick=()=>fresh();
+document.getElementById('arm').onclick=()=>{sim.arm();sim.armT=99;sim.startMatch();};
+// keyboard
+const keys={};
+addEventListener('keydown',e=>{keys[e.key.toLowerCase()]=true;
+ if(e.key===' '){e.preventDefault();sim.discharge(sim.preset==='stow'?'r2':sim.preset);}
+ if(e.key==='1')sim.preset='fire',sim.chuteTarget=PRESETS.fire.angle;
+ if(e.key==='2')sim.preset='r1',sim.chuteTarget=PRESETS.r1.angle;
+ if(e.key==='3')sim.preset='r2',sim.chuteTarget=PRESETS.r2.angle;
+ if(e.key==='4')sim.preset='r3',sim.chuteTarget=PRESETS.r3.angle;
+ if(e.key.toLowerCase()==='f')sim.flagArmTarget=sim.flagArmTarget===-90?-25:-90;
+ if(e.key.toLowerCase()==='c')demos.climb();});
+addEventListener('keyup',e=>keys[e.key.toLowerCase()]=false);
+function pollInput(){
+ let fwd=(keys.w?1:0)-(keys.s?1:0), turn=(keys.a?1:0)-(keys.d?1:0), intake=keys.r?1:0;
+ const gp=navigator.getGamepads?.()[0];
+ if(gp){const dz=v=>Math.abs(v)<.15?0:v;
+   fwd=-dz(gp.axes[1]||0); turn=-dz(gp.axes[0]||0);
+   if(gp.buttons[5]?.pressed)intake=1;
+   if(gp.buttons[1]?.pressed&&!pollInput._o){sim.discharge(sim.preset==='stow'?'r2':sim.preset);}
+   pollInput._o=gp.buttons[1]?.pressed;}
+ if(fwd||turn||intake||sim.cmd.fwd||sim.cmd.turn||sim.cmd.intake) sim.setCmd({fwd,turn,intake});
+}
+// paddle centre on belt loop: straights 222 + semicircles r10.823 = 512 (pitch64 x8)
+function paddlePose(s){
+ const A=[40,20],B=[236,-84.2],L=222,r=20.823,rp=10.823;
+ const d=[(B[0]-A[0])/L,(B[1]-A[1])/L], n=[-d[1],d[0]]; s=((s%512)+512)%512;
+ let y,z,ny,nz;
+ if(s<L){y=A[0]+n[0]*r+d[0]*s; z=A[1]+n[1]*r+d[1]*s; ny=n[0]; nz=n[1];}
+ else if(s<L+34){const phi=(s-L)/rp; ny=n[0]*Math.cos(phi)+d[0]*Math.sin(phi); nz=n[1]*Math.cos(phi)+d[1]*Math.sin(phi);
+   y=B[0]+ny*r; z=B[1]+nz*r;}
+ else if(s<2*L+34){const u=s-L-34; y=B[0]-n[0]*r-d[0]*u; z=B[1]-n[1]*r-d[1]*u; ny=-n[0]; nz=-n[1];}
+ else{const phi=(s-2*L-34)/rp; ny=-n[0]*Math.cos(phi)-d[0]*Math.sin(phi); nz=-n[1]*Math.cos(phi)-d[1]*Math.sin(phi);
+   y=A[0]+ny*r; z=A[1]+nz*r;}
+ return {y,z,rot:Math.atan2(-ny,nz)*180/Math.PI};
+}
+// animate parts from sim state
+function syncParts(){
+ robot.position.set(sim.pose.x+sim.pose.barX,sim.pose.y,sim.pose.z);
+ robot.rotation.y=-sim.pose.heading;
+ 
+function frameGeometry(p){ // plate with rectangular windows, same grid as builder/STEP
+  const size=p.size, a=(p.plate_axis??size.indexOf(Math.min(...size)));
+  const [b,c]=[0,1,2].filter(i=>i!==a), holes=p.holes||[];
+  const ue=[...new Set([-size[b]/2,size[b]/2,...holes.flatMap(h=>[h[0]-h[2]/2,h[0]+h[2]/2])])].sort((x,y)=>x-y);
+  const ve=[...new Set([-size[c]/2,size[c]/2,...holes.flatMap(h=>[h[1]-h[3]/2,h[1]+h[3]/2])])].sort((x,y)=>x-y);
+  const cells=new Set(), pos=[];
+  const pt=(t,u,v)=>{const q=[0,0,0];q[a]=t;q[b]=u;q[c]=v;return q;};
+  const tri=(...qs)=>qs.forEach(q=>pos.push(...q));
+  for(let i=0;i<ue.length-1;i++)for(let j=0;j<ve.length-1;j++){
+    const cu=(ue[i]+ue[i+1])/2,cv=(ve[j]+ve[j+1])/2;
+    if(!holes.some(h=>Math.abs(cu-h[0])<h[2]/2-1e-9&&Math.abs(cv-h[1])<h[3]/2-1e-9))cells.add(i+','+j);}
+  const h=size[a]/2;
+  for(const key of cells){const [i,j]=key.split(',').map(Number),u0=ue[i],u1=ue[i+1],v0=ve[j],v1=ve[j+1];
+    tri(pt(h,u0,v0),pt(h,u1,v0),pt(h,u1,v1),pt(h,u0,v0),pt(h,u1,v1),pt(h,u0,v1));
+    tri(pt(-h,u0,v0),pt(-h,u1,v1),pt(-h,u1,v0),pt(-h,u0,v0),pt(-h,u0,v1),pt(-h,u1,v1));
+    const edges=[[(i-1)+','+j,[u0,v0],[u0,v1]],[(i+1)+','+j,[u1,v1],[u1,v0]],
+                 [i+','+(j-1),[u1,v0],[u0,v0]],[i+','+(j+1),[u0,v1],[u1,v1]]];
+    for(const [nb,A,B] of edges){if(cells.has(nb))continue;
+      tri(pt(-h,...A),pt(h,...A),pt(h,...B),pt(-h,...A),pt(h,...B),pt(-h,...B));}}
+  const g=new THREE.BufferGeometry();
+  g.setAttribute('position',new THREE.Float32BufferAttribute(pos,3));g.computeVertexNormals();return g;}
+
+for(const p of model.parts){
+  const m=meshes.get(p.id); const base=basePos.get(p.id);
+  m.position.copy(base); m.rotation.set(p.rot[0]*D,p.rot[1]*D,p.rot[2]*D);
+  if(explode){const d=base.clone().sub(new THREE.Vector3(0,200,0)).normalize().multiplyScalar(explode*160);
+    m.position.add(d);}
+  if(p.anim==='wheel0'||p.anim==='wheel1')m.rotation.x=sim.wheelAngle[p.anim==='wheel0'?0:1];
+  if(p.anim==='caster0'||p.anim==='caster1')m.rotation.x=sim.wheelAngle[p.anim==='caster0'?0:1]*32.5/12.5;
+  if(p.anim==='roller')m.rotation.x=-sim.rollerAngle;
+  if(p.anim?.startsWith('paddle')){const i=+p.anim.slice(6);
+    const pose=paddlePose((sim.beltS+i*64)%512);
+    m.position.set(0,pose.y,pose.z); m.rotation.x=pose.rot*D;}
+  if(p.anim==='chute'||p.anim==='gate'){const piv=new THREE.Vector3(...p.pivot);
+    const ang=(82-sim.chuteAngle)*D; // stowed mesh at +82
+    m.position.copy(base).sub(piv).applyAxisAngle(new THREE.Vector3(1,0,0),ang).add(piv);
+    m.rotation.x=p.rot[0]*D+ang;
+    if(p.anim==='gate')m.rotation.x+=sim.gate*1.2;}
+  if(p.anim==='flagarm'){const piv=new THREE.Vector3(...p.pivot);
+    const ang=(sim.flagArm+90)*D;
+    m.position.copy(base).sub(piv).applyAxisAngle(new THREE.Vector3(1,0,0),-ang).add(piv);
+    m.rotation.x=p.rot[0]*D-ang;}
+  if(p.anim==='flag'&&!sim.flagInserted){const piv=new THREE.Vector3(-115,330,-10);
+    const ang=(sim.flagArm+90)*D;
+    m.position.copy(base).sub(piv).applyAxisAngle(new THREE.Vector3(1,0,0),-ang).add(piv);
+    m.rotation.x=p.rot[0]*D-ang;}
+  if(p.anim==='flag'&&sim.flagInserted){m.position.set(-115,227,300);m.rotation.set(p.rot[0]*D,p.rot[1]*D,p.rot[2]*D);}
+  if(p.anim==='mast')m.position.y=base.y+sim.mast*260;
+ }
+ // balls in robot frame -> world via robot transform (except scored handled in sim frame)
+ const seen=new Set();
+ for(const b of [...sim.balls,...sim.tray]){
+   seen.add(b.id); const m=ballMesh(b);
+   const pos=b.state==='tray'?TRAY_SLOTS[b.slot]:b.pos;
+   m.position.set(...pos).applyAxisAngle(new THREE.Vector3(0,1,0),-sim.pose.heading)
+     .add(robot.position);
+ }
+ for(const [id,m] of ballMeshes) if(!seen.has(id)) m.visible=false; else m.visible=true;
+}
+function resize(){const w=stage.clientWidth,h=stage.clientHeight||500;
+ renderer.setSize(w,h);camera.aspect=w/h;camera.updateProjectionMatrix();}
+addEventListener('resize',resize); resize();
+let last=performance.now(), hudT=0;
+function frame(now){
+ requestAnimationFrame(frame);
+ const dt=Math.min(.05,(now-last)/1000); last=now;
+ if(playing){pollInput();sim.step(dt);}
+ syncParts(); applyCam(); renderer.render(scene,camera);
+ if(now-hudT>200){hudT=now;const sc=scoreMatch(sim.score);
+  document.getElementById('hud').textContent=
+`Trạng thái: ${sim.state} · t=${sim.t.toFixed(1)}/180s
+Vị trí x=${sim.pose.x.toFixed(0)} z=${sim.pose.z.toFixed(0)} y=${sim.pose.y.toFixed(0)}mm heading=${(sim.pose.heading*180/Math.PI).toFixed(0)}°
+Vận tốc=${sim.v.toFixed(0)}mm/s quay=${sim.omega.toFixed(2)}rad/s ngang=${sim.lateralV} (không strafe)
+Khay: ${sim.tray.length}/8 · máng ${sim.chuteAngle.toFixed(0)}° preset=${sim.preset} điểm dừng ~${PRESETS[sim.preset].stopOffsetMm??'—'}mm cửa=${sim.gate.toFixed(1)}
+Cờ: tay ${sim.flagArm.toFixed(0)}° kẹp=${sim.clamp} cắm=${sim.flagInserted}
+Cột: ${(sim.mast*100).toFixed(0)}% móc khóa=${sim.hookLocked} cóc tang/96=${sim.pawlLocked} link=${sim.linkLost?'MẤT (cần neutral)':'ok'}${sim.paused?' PAUSE':''}${sim.powerOn?'':' MẤT ĐIỆN'} nâng=${sim.lift.toFixed(0)}mm dọc xà=${sim.traverse.toFixed(0)}mm
+Actuator ${Object.entries(sim.act).map(([k,v])=>k+'='+v.toFixed(1)).join(' ')}
+Điểm S=${sc.S} M=${sc.M.toFixed(2)} tổng=${sc.total} ${sim.error?'· Lỗi: '+sim.error:''}`;
+  document.getElementById('log').innerHTML=sim.events.slice(-8).map(e=>`${e.t}s ${e.e}`).join('<br>');}
+}
+requestAnimationFrame(frame);
+</script></body></html>

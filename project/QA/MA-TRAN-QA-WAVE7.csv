@@ -1,0 +1,10 @@
+hang_muc,ket_qua,so_qa_tu_kiem,ghi_chu
+mass_offset,PASS-SO,"2414.73->2364.73g delta -50.0/21 dong","conditional coupon, chua can"
+caster_khay0,PASS-SO,"28.142->29.041%","chua can 4 diem"
+caster_khay8,PASS-SO,"28.277->29.171%","gia dinh 8x2.7g z-2"
+sweep_vi_phan,PASS-SO,"58=44 preexisting+14 joint, 0 review moi","AABB vi phan, chua dynamic/day"
+stl_49_8_7,PASS-SO,"64 file degenerate/boundary/nonmanifold 0/0/0","5 file multi-component mau thu/tham chieu"
+layout_152_9,PASS-SO,"0 overlap, 0 ngoai ban, khe min 4.0mm","mass layout stale SHELL1/A08/TB1/SUPM3"
+coupon_leo_7,PASS-SO,"7/7 1 mat, 0 overlap","CP-LATCH gia dinh, chua in"
+phat_hanh_in,FAIL,"62/62 provisional","insert chua ban ve, lo mating chua do"
+vat_ly,BLOCKED,"chua coupon/can/fixture/do kit-xa","Luật V4/BTC chua co"

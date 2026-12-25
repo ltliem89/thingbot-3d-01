@@ -1,0 +1,995 @@
+pose,a,b,pen_mm,class,reason
+active,CAST1,CENV1,24.486,ENVELOPE_CONTACT,envelope volume (not a solid) overlaps joint/keep-clear zone; screw/wire/caster clearance BLOCKED for manufacture
+active,CAST2,CENV2,24.486,ENVELOPE_CONTACT,envelope volume (not a solid) overlaps joint/keep-clear zone; screw/wire/caster clearance BLOCKED for manufacture
+active,DR1,CABWRAP,18.0,DECLARED_JOINT,"S3 tip/spring, pawl pin/spring, S5 follower, cable wrap/slot assembly (declared)"
+active,C05,C06L,16.0,DECLARED_JOINT,hook head crossbar/roller/lock-pin assembly
+active,C05,C06R,16.0,DECLARED_JOINT,hook head crossbar/roller/lock-pin assembly
+active,C01L,GUIDEL,14.0,DECLARED_JOINT,mast guide collar pads / spring pin through mast (declared)
+active,C01R,GUIDER,14.0,DECLARED_JOINT,mast guide collar pads / spring pin through mast (declared)
+active,F01,SUPF1,12.0,DECLARED_JOINT,support bracket bolted joint (declared)
+active,F02,F03,12.0,DECLARED_JOINT,flag arm/clamp/servo/pole joint
+active,C01L,C02L,12.0,DECLARED_JOINT,"telescoping mast nested tubes (380+380, overlap>=120)"
+active,C01L,GUIDE2L,12.0,DECLARED_JOINT,mast lower guide collar pads (declared)
+active,C02L,GUIDEL,12.0,DECLARED_JOINT,mast guide collar pads / spring pin through mast (declared)
+active,C02L,GUIDE2L,12.0,DECLARED_JOINT,mast lower guide collar pads (declared)
+active,C01R,C02R,12.0,DECLARED_JOINT,"telescoping mast nested tubes (380+380, overlap>=120)"
+active,C01R,GUIDE2R,12.0,DECLARED_JOINT,mast lower guide collar pads (declared)
+active,C02R,GUIDER,12.0,DECLARED_JOINT,mast guide collar pads / spring pin through mast (declared)
+active,C02R,GUIDE2R,12.0,DECLARED_JOINT,mast lower guide collar pads (declared)
+active,C04,C06L,11.0,DECLARED_JOINT,hook head crossbar/roller/lock-pin assembly
+active,C04,C06R,11.0,DECLARED_JOINT,hook head crossbar/roller/lock-pin assembly
+active,CSK1,CENV1,10.0,ENVELOPE_CONTACT,envelope volume (not a solid) overlaps joint/keep-clear zone; screw/wire/caster clearance BLOCKED for manufacture
+active,CSK2,CENV2,10.0,ENVELOPE_CONTACT,envelope volume (not a solid) overlaps joint/keep-clear zone; screw/wire/caster clearance BLOCKED for manufacture
+active,F03,S2JAW1,10.0,DECLARED_JOINT,"S2 spring clamp assembly inside clamp head, jaws tangent flag pole (declared)"
+active,C01L,C03L,10.0,DECLARED_JOINT,mast foot bracket mount
+active,C01R,C03R,10.0,DECLARED_JOINT,mast foot bracket mount
+active,F02,S2JAW1,9.0,DECLARED_JOINT,"S2 spring clamp assembly inside clamp head, jaws tangent flag pole (declared)"
+active,F03,S2,8.0,DECLARED_JOINT,flag arm/clamp/servo/pole joint
+active,DR1,FAST5,8.0,ENVELOPE_CONTACT,envelope volume (not a solid) overlaps joint/keep-clear zone; screw/wire/caster clearance BLOCKED for manufacture
+active,ANCH1,FANCHBR,8.0,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+active,CABWRAP,FAST5,8.0,ENVELOPE_CONTACT,envelope volume (not a solid) overlaps joint/keep-clear zone; screw/wire/caster clearance BLOCKED for manufacture
+active,BPLOJ,WIRE1,6.0,ENVELOPE_CONTACT,envelope volume (not a solid) overlaps joint/keep-clear zone; screw/wire/caster clearance BLOCKED for manufacture
+active,SUPHL,SUPHLA,6.0,DECLARED_JOINT,support bracket bolted joint (declared)
+active,SUPHR,SUPHRA,6.0,DECLARED_JOINT,support bracket bolted joint (declared)
+active,SUPM4,WIRE2,6.0,ENVELOPE_CONTACT,envelope volume (not a solid) overlaps joint/keep-clear zone; screw/wire/caster clearance BLOCKED for manufacture
+active,PAW1,S5LINK2,6.0,DECLARED_JOINT,link rod joint / finger arm through chute wall slot (declared cut)
+active,S5LINK,S5FOL,6.0,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+active,BRK1,BRKARM,6.0,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+active,S2,S2SPR,5.949,DECLARED_JOINT,"S2 spring clamp assembly inside clamp head, jaws tangent flag pole (declared)"
+active,A10T,SUPCL,5.0,DECLARED_JOINT,support bracket bolted joint (declared)
+active,A10T,SUPCR,5.0,DECLARED_JOINT,support bracket bolted joint (declared)
+active,CP1,BR12,5.0,DECLARED_JOINT,"caster socket/plate/bracket, drive coupling/shaft, M3 step-up mount (declared)"
+active,CP1,BOSSL,5.0,DECLARED_JOINT,coaxial drive shaft/bearing in seat boss
+active,CP2,BR22,5.0,DECLARED_JOINT,"caster socket/plate/bracket, drive coupling/shaft, M3 step-up mount (declared)"
+active,CP2,BOSSR,5.0,DECLARED_JOINT,coaxial drive shaft/bearing in seat boss
+active,F01,F02BRG,5.0,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+active,W1,SH1,4.957,DECLARED_JOINT,coaxial wheel shaft/bearing/pulley stack
+active,CP1,SH1,4.957,DECLARED_JOINT,"caster socket/plate/bracket, drive coupling/shaft, M3 step-up mount (declared)"
+active,SH1,BR11,4.957,DECLARED_JOINT,coaxial wheel shaft/bearing/pulley stack
+active,SH1,BR12,4.957,DECLARED_JOINT,coaxial wheel shaft/bearing/pulley stack
+active,SH1,M1,4.957,DECLARED_JOINT,wheel shaft into TT motor
+active,SH1,BOSSL,4.957,DECLARED_JOINT,coaxial drive shaft/bearing in seat boss
+active,W2,SH2,4.957,DECLARED_JOINT,coaxial wheel shaft/bearing/pulley stack
+active,CP2,SH2,4.957,DECLARED_JOINT,"caster socket/plate/bracket, drive coupling/shaft, M3 step-up mount (declared)"
+active,SH2,BR21,4.957,DECLARED_JOINT,coaxial wheel shaft/bearing/pulley stack
+active,SH2,BR22,4.957,DECLARED_JOINT,coaxial wheel shaft/bearing/pulley stack
+active,SH2,M2,4.957,DECLARED_JOINT,wheel shaft into TT motor
+active,SH2,BOSSR,4.957,DECLARED_JOINT,coaxial drive shaft/bearing in seat boss
+active,M3P48,M3OUT,4.957,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+active,M3P20,BSHI,4.957,DECLARED_JOINT,"caster socket/plate/bracket, drive coupling/shaft, M3 step-up mount (declared)"
+active,B05LLOB,BSLO,4.957,DECLARED_JOINT,intake cheek bearing boss/shaft seat
+active,B05LHIB,BSHI,4.957,DECLARED_JOINT,intake cheek bearing boss/shaft seat
+active,B05RLOB,BSLO,4.957,DECLARED_JOINT,intake cheek bearing boss/shaft seat
+active,B05RHIB,BSHI,4.957,DECLARED_JOINT,intake cheek bearing boss/shaft seat
+active,BSLO,BPLOL,4.957,DECLARED_JOINT,coaxial shaft/pulley/roller/gear
+active,BSLO,BPLOR,4.957,DECLARED_JOINT,coaxial shaft/pulley/roller/gear
+active,BSLO,BPLOJ,4.957,DECLARED_JOINT,roller/winch shaft gear belt engagement
+active,BSHI,BPHIL,4.957,DECLARED_JOINT,coaxial shaft/pulley/roller/gear
+active,BSHI,BPHIR,4.957,DECLARED_JOINT,coaxial shaft/pulley/roller/gear
+active,ROL1,ROL2,4.957,DECLARED_JOINT,coaxial shaft/pulley/roller/gear
+active,ROL2,GR2,4.957,DECLARED_JOINT,coaxial shaft/pulley/roller/gear
+active,GR1,JSH1,4.957,DECLARED_JOINT,roller/winch shaft gear belt engagement
+active,JSH1,JP1,4.957,DECLARED_JOINT,roller/winch shaft gear belt engagement
+active,S1P25,S1OUT,4.957,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+active,S1P20,S1SH,4.957,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+active,SUPS1,S1OUT,4.957,DECLARED_JOINT,support bracket bolted joint (declared)
+active,S1SH,S1SHBR,4.957,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+active,F01,F02SH,4.957,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+active,S4,S4OUT,4.957,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+active,FP1,S4OUT,4.957,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+active,FP2,F02SH,4.957,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+active,C01L,PINL,4.957,DECLARED_JOINT,mast guide collar pads / spring pin through mast (declared)
+active,C02L,PINL,4.957,DECLARED_JOINT,mast guide collar pads / spring pin through mast (declared)
+active,C01R,PINR,4.957,DECLARED_JOINT,mast guide collar pads / spring pin through mast (declared)
+active,C02R,PINR,4.957,DECLARED_JOINT,mast guide collar pads / spring pin through mast (declared)
+active,C06L,HOOKAXL,4.957,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+active,C06R,HOOKAXR,4.957,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+active,S5,S5OUT,4.957,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+active,DRSH,DR1,4.957,DECLARED_JOINT,roller/winch shaft gear belt engagement
+active,DRSH,RATCH1,4.957,DECLARED_JOINT,"S5 cam/pawl/ratchet engagement, cable on guide pulley, S3 cam on servo shaft (declared)"
+active,DRSH,CABWRAP,4.957,DECLARED_JOINT,"S3 tip/spring, pawl pin/spring, S5 follower, cable wrap/slot assembly (declared)"
+active,WP1,M4OUT,4.957,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+active,PAW1,PAWPIN,4.957,DECLARED_JOINT,"S3 tip/spring, pawl pin/spring, S5 follower, cable wrap/slot assembly (declared)"
+active,S5CAM,S5FOL,4.957,DECLARED_JOINT,"S3 tip/spring, pawl pin/spring, S5 follower, cable wrap/slot assembly (declared)"
+active,S5CAM,S5OUT,4.957,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+active,S5LINK2,PAWPIN,4.957,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+active,GPUL1,MPULPIN,4.957,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+active,S1OUT,S1BR,4.957,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+active,F02SH,F02BRG,4.957,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+active,C05,HOOKAXL,4.5,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+active,C05,HOOKAXR,4.5,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+active,M3,M3OUT,4.0,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+active,ROL2,ROLBR,4.0,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+active,S3,S3BR,4.0,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+active,F01,S4,4.0,DECLARED_JOINT,flag arm/clamp/servo/pole joint
+active,F02,S2SPR,4.0,DECLARED_JOINT,"S2 spring clamp assembly inside clamp head, jaws tangent flag pole (declared)"
+active,F03,S2PAD1,4.0,DECLARED_JOINT,S2 jaw pad/pivot pin assembly inside clamp head (declared)
+active,C04,LOCKRETL,4.0,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+active,C04,LOCKRETR,4.0,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+active,SUPW1L,DRSH,4.0,DECLARED_JOINT,support bracket bolted joint (declared)
+active,SUPW1L,M4OUT,4.0,DECLARED_JOINT,support bracket bolted joint (declared)
+active,SUPW1R,DRSH,4.0,DECLARED_JOINT,support bracket bolted joint (declared)
+active,SUPW1R,BRKSPR,4.0,DECLARED_JOINT,support bracket bolted joint (declared)
+active,PAWPIN,BRKLINK,4.0,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+active,M3OUT,M3SHBR,4.0,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+active,S3,S3OUT,3.966,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+active,F02,S2PIN,3.966,DECLARED_JOINT,S2 jaw pad/pivot pin assembly inside clamp head (declared)
+active,F03,S2PIN,3.966,DECLARED_JOINT,S2 jaw pad/pivot pin assembly inside clamp head (declared)
+active,S2,S2PIN,3.966,DECLARED_JOINT,S2 jaw pad/pivot pin assembly inside clamp head (declared)
+active,S3CAM,S3OUT,3.966,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+active,S5LINK,S5PIN1,3.966,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+active,S5LINK,S5PIN2,3.966,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+active,S5LINK2,S5PIN2,3.966,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+active,S5FOL,S5PIN1,3.966,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+active,S5,S5PIN1,3.85,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+active,BR11,M1,3.5,DECLARED_JOINT,"caster socket/plate/bracket, drive coupling/shaft, M3 step-up mount (declared)"
+active,BR21,M2,3.5,DECLARED_JOINT,"caster socket/plate/bracket, drive coupling/shaft, M3 step-up mount (declared)"
+active,B05LLOB,SUPBLLO,3.5,DECLARED_JOINT,support bracket bolted joint (declared)
+active,B05LHIB,SUPBLHI,3.5,DECLARED_JOINT,support bracket bolted joint (declared)
+active,B05RLOB,SUPBRLO,3.5,DECLARED_JOINT,support bracket bolted joint (declared)
+active,B05RHIB,SUPBRHI,3.5,DECLARED_JOINT,support bracket bolted joint (declared)
+active,S3,S3SPR,3.5,DECLARED_JOINT,"S3 tip/spring, pawl pin/spring, S5 follower, cable wrap/slot assembly (declared)"
+active,SUPBLHI,BSHI,3.3,DECLARED_JOINT,support bracket bolted joint (declared)
+active,SUPBRHI,BSHI,3.3,DECLARED_JOINT,support bracket bolted joint (declared)
+active,A01L,A01LT,3.0,DECLARED_JOINT,side frame plate/rails/outrigger joint
+active,A01L,A01LB,3.0,DECLARED_JOINT,side frame plate/rails/outrigger joint
+active,A01L,A01LF,3.0,DECLARED_JOINT,side frame plate/rails/outrigger joint
+active,A01L,A08F,3.0,DECLARED_JOINT,chassis frame joint
+active,A01L,A08M,3.0,DECLARED_JOINT,chassis frame joint
+active,A01L,A08R,3.0,DECLARED_JOINT,chassis frame joint
+active,A01L,A10,3.0,DECLARED_JOINT,chassis frame joint
+active,A01L,A10T,3.0,DECLARED_JOINT,chassis frame joint
+active,A01L,A10B,3.0,DECLARED_JOINT,chassis frame joint
+active,A01L,BR11,3.0,DECLARED_JOINT,cassette plate cutout for shaft/bearing/pulley/belt (declared)
+active,A01L,CBR1,3.0,DECLARED_JOINT,"caster socket/plate/bracket, drive coupling/shaft, M3 step-up mount (declared)"
+active,A01L,SUPHL,3.0,DECLARED_JOINT,support bracket bolted joint (declared)
+active,A01L,CENV1,3.0,ENVELOPE_CONTACT,envelope volume (not a solid) overlaps joint/keep-clear zone; screw/wire/caster clearance BLOCKED for manufacture
+active,A01LF,CBR1,3.0,DECLARED_JOINT,caster gusset bolted to socket/plate/bracket
+active,A01LF,CENV1,3.0,ENVELOPE_CONTACT,envelope volume (not a solid) overlaps joint/keep-clear zone; screw/wire/caster clearance BLOCKED for manufacture
+active,A01R,A01RT,3.0,DECLARED_JOINT,side frame plate/rails/outrigger joint
+active,A01R,A01RB,3.0,DECLARED_JOINT,side frame plate/rails/outrigger joint
+active,A01R,A01RF,3.0,DECLARED_JOINT,side frame plate/rails/outrigger joint
+active,A01R,A08F,3.0,DECLARED_JOINT,chassis frame joint
+active,A01R,A08M,3.0,DECLARED_JOINT,chassis frame joint
+active,A01R,A08R,3.0,DECLARED_JOINT,chassis frame joint
+active,A01R,A10,3.0,DECLARED_JOINT,chassis frame joint
+active,A01R,A10T,3.0,DECLARED_JOINT,chassis frame joint
+active,A01R,A10B,3.0,DECLARED_JOINT,chassis frame joint
+active,A01R,BR21,3.0,DECLARED_JOINT,cassette plate cutout for shaft/bearing/pulley/belt (declared)
+active,A01R,CBR2,3.0,DECLARED_JOINT,"caster socket/plate/bracket, drive coupling/shaft, M3 step-up mount (declared)"
+active,A01R,SUPHR,3.0,DECLARED_JOINT,support bracket bolted joint (declared)
+active,A01R,SUPF1,3.0,DECLARED_JOINT,support bracket bolted joint (declared)
+active,A01R,CENV2,3.0,ENVELOPE_CONTACT,envelope volume (not a solid) overlaps joint/keep-clear zone; screw/wire/caster clearance BLOCKED for manufacture
+active,A01RF,CBR2,3.0,DECLARED_JOINT,caster gusset bolted to socket/plate/bracket
+active,A01RF,CENV2,3.0,ENVELOPE_CONTACT,envelope volume (not a solid) overlaps joint/keep-clear zone; screw/wire/caster clearance BLOCKED for manufacture
+active,A09L,A09LT,3.0,DECLARED_JOINT,chassis frame joint
+active,A09L,A09LB,3.0,DECLARED_JOINT,chassis frame joint
+active,A09R,A09RT,3.0,DECLARED_JOINT,chassis frame joint
+active,A09R,A09RB,3.0,DECLARED_JOINT,chassis frame joint
+active,A10,A10T,3.0,DECLARED_JOINT,chassis frame joint
+active,A10,A10B,3.0,DECLARED_JOINT,chassis frame joint
+active,A10,SUPCL,3.0,DECLARED_JOINT,support bracket bolted joint (declared)
+active,A10,SUPCR,3.0,DECLARED_JOINT,support bracket bolted joint (declared)
+active,CAST1,CSK1,3.0,DECLARED_JOINT,"caster socket/plate/bracket, drive coupling/shaft, M3 step-up mount (declared)"
+active,CPL1,CENV1,3.0,ENVELOPE_CONTACT,envelope volume (not a solid) overlaps joint/keep-clear zone; screw/wire/caster clearance BLOCKED for manufacture
+active,CAST2,CSK2,3.0,DECLARED_JOINT,"caster socket/plate/bracket, drive coupling/shaft, M3 step-up mount (declared)"
+active,CPL2,CENV2,3.0,ENVELOPE_CONTACT,envelope volume (not a solid) overlaps joint/keep-clear zone; screw/wire/caster clearance BLOCKED for manufacture
+active,M3BR,M3SHBR,3.0,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+active,M3P48,M3BD1,3.0,DECLARED_JOINT,M3 step-up GT2 belt engaging pulley
+active,M3P48,M3BD2,3.0,DECLARED_JOINT,M3 step-up GT2 belt engaging pulley
+active,SUPBLLO,JBD2,3.0,DECLARED_JOINT,support bracket bolted joint (declared)
+active,JBD1,WIRE1,3.0,ENVELOPE_CONTACT,envelope volume (not a solid) overlaps joint/keep-clear zone; screw/wire/caster clearance BLOCKED for manufacture
+active,JBD2,WIRE1,3.0,ENVELOPE_CONTACT,envelope volume (not a solid) overlaps joint/keep-clear zone; screw/wire/caster clearance BLOCKED for manufacture
+active,F02,S2PAD1,3.0,DECLARED_JOINT,S2 jaw pad/pivot pin assembly inside clamp head (declared)
+active,FP2,FPBD1,3.0,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+active,FP2,FPBD2,3.0,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+active,M4,M4OUT,3.0,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+active,DRSH,DR2L,3.0,DECLARED_JOINT,roller/winch shaft gear belt engagement
+active,DRSH,DR2R,3.0,DECLARED_JOINT,roller/winch shaft gear belt engagement
+active,DR2L,PAW1,3.0,DECLARED_JOINT,"S5 cam/pawl/ratchet engagement, cable on guide pulley, S3 cam on servo shaft (declared)"
+active,WP2,WPBD1,3.0,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+active,WP2,WPBD2,3.0,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+active,S2JAW1,S2PAD1,3.0,DECLARED_JOINT,S2 jaw pad/pivot pin assembly inside clamp head (declared)
+active,S2JAW1,S2PIN,3.0,DECLARED_JOINT,S2 jaw pad/pivot pin assembly inside clamp head (declared)
+active,S2JAW2,S2PAD2,3.0,DECLARED_JOINT,S2 jaw pad/pivot pin assembly inside clamp head (declared)
+active,S2JAW2,S2PIN,3.0,DECLARED_JOINT,S2 jaw pad/pivot pin assembly inside clamp head (declared)
+active,S3FA,S3TIPA,3.0,DECLARED_JOINT,"S3 tip/spring, pawl pin/spring, S5 follower, cable wrap/slot assembly (declared)"
+active,S3FA,S3PINA,3.0,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+active,S3FB,S3TIPB,3.0,DECLARED_JOINT,"S3 tip/spring, pawl pin/spring, S5 follower, cable wrap/slot assembly (declared)"
+active,S3FB,S3PINB,3.0,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+active,S5LINK,S5LINK2,3.0,DECLARED_JOINT,link rod joint / finger arm through chute wall slot (declared cut)
+active,MPULBRL,MPULPIN,3.0,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+active,MPULBRR,MPULPIN,3.0,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+active,BRKPIV,BRKBR,3.0,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+active,BRKARM,BRKLINK,3.0,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+active,PAW1,RATCH1,2.787,DECLARED_JOINT,"S5 cam/pawl/ratchet engagement, cable on guide pulley, S3 cam on servo shaft (declared)"
+active,A01L,SH1,2.5,DECLARED_JOINT,cassette plate cutout for shaft/bearing/pulley/belt (declared)
+active,A01L,M1,2.5,DECLARED_JOINT,side frame bearing/shaft/coupling cutout (declared)
+active,A01L,CPL1,2.5,DECLARED_JOINT,caster pocket / bearing-seat boss / insert boss in side frame (declared cutout)
+active,A01L,INSL,2.5,DECLARED_JOINT,caster pocket / bearing-seat boss / insert boss in side frame (declared cutout)
+active,A01LF,CSK1,2.5,DECLARED_JOINT,caster gusset bolted to socket/plate/bracket
+active,A01LF,CPL1,2.5,DECLARED_JOINT,caster gusset bolted to socket/plate/bracket
+active,A01R,SH2,2.5,DECLARED_JOINT,cassette plate cutout for shaft/bearing/pulley/belt (declared)
+active,A01R,M2,2.5,DECLARED_JOINT,side frame bearing/shaft/coupling cutout (declared)
+active,A01R,CPL2,2.5,DECLARED_JOINT,caster pocket / bearing-seat boss / insert boss in side frame (declared cutout)
+active,A01R,INSR,2.5,DECLARED_JOINT,caster pocket / bearing-seat boss / insert boss in side frame (declared cutout)
+active,A01RF,CSK2,2.5,DECLARED_JOINT,caster gusset bolted to socket/plate/bracket
+active,A01RF,CPL2,2.5,DECLARED_JOINT,caster gusset bolted to socket/plate/bracket
+active,BR11,BOSSL,2.5,DECLARED_JOINT,coaxial drive shaft/bearing in seat boss
+active,BR21,BOSSR,2.5,DECLARED_JOINT,coaxial drive shaft/bearing in seat boss
+active,BSLO,WIRE1,2.5,ENVELOPE_CONTACT,envelope volume (not a solid) overlaps joint/keep-clear zone; screw/wire/caster clearance BLOCKED for manufacture
+active,C04,C07,2.5,DECLARED_JOINT,hook head crossbar/roller/lock-pin assembly
+active,S1P25,S1BD1,2.374,DECLARED_JOINT,S1 boost GT2 belt engaging pulley
+active,S1P25,S1BD2,2.374,DECLARED_JOINT,S1 boost GT2 belt engaging pulley
+active,A01L,CSK1,2.218,DECLARED_JOINT,caster pocket / bearing-seat boss / insert boss in side frame (declared cutout)
+active,A01R,CSK2,2.218,DECLARED_JOINT,caster pocket / bearing-seat boss / insert boss in side frame (declared cutout)
+active,SUPBLLO,BPLOJ,2.214,DECLARED_JOINT,support bracket bolted joint (declared)
+active,A01L,A08,2.0,DECLARED_JOINT,chassis frame joint
+active,A01LT,INSL,2.0,DECLARED_JOINT,insert boss mounted on side rail
+active,A01LT,WIRE3,2.0,ENVELOPE_CONTACT,envelope volume (not a solid) overlaps joint/keep-clear zone; screw/wire/caster clearance BLOCKED for manufacture
+active,A01LB,CENV1,2.0,ENVELOPE_CONTACT,envelope volume (not a solid) overlaps joint/keep-clear zone; screw/wire/caster clearance BLOCKED for manufacture
+active,A01R,A08,2.0,DECLARED_JOINT,chassis frame joint
+active,A01RT,INSR,2.0,DECLARED_JOINT,insert boss mounted on side rail
+active,A01RB,CENV2,2.0,ENVELOPE_CONTACT,envelope volume (not a solid) overlaps joint/keep-clear zone; screw/wire/caster clearance BLOCKED for manufacture
+active,BAT1W2,CELL1,2.0,DECLARED_JOINT,18650 cell inside battery box enclosure
+active,CELL1,CENV1,2.0,ENVELOPE_CONTACT,envelope volume (not a solid) overlaps joint/keep-clear zone; screw/wire/caster clearance BLOCKED for manufacture
+active,BAT2W2,CELL2,2.0,DECLARED_JOINT,18650 cell inside battery box enclosure
+active,CELL2,CENV2,2.0,ENVELOPE_CONTACT,envelope volume (not a solid) overlaps joint/keep-clear zone; screw/wire/caster clearance BLOCKED for manufacture
+active,SUPRX,ROLBR,2.0,DECLARED_JOINT,support bracket bolted joint (declared)
+active,BEL,BSLO,2.0,DECLARED_JOINT,elevator belt engaging pulley/paddle/shaft
+active,BEL,BPLOL,2.0,DECLARED_JOINT,elevator belt engaging pulley/paddle/shaft
+active,BEL,BSHI,2.0,DECLARED_JOINT,elevator belt engaging pulley/paddle/shaft
+active,BEL,BPHIL,2.0,DECLARED_JOINT,elevator belt engaging pulley/paddle/shaft
+active,BER,BSLO,2.0,DECLARED_JOINT,elevator belt engaging pulley/paddle/shaft
+active,BER,BPLOR,2.0,DECLARED_JOINT,elevator belt engaging pulley/paddle/shaft
+active,BER,BSHI,2.0,DECLARED_JOINT,elevator belt engaging pulley/paddle/shaft
+active,BER,BPHIR,2.0,DECLARED_JOINT,elevator belt engaging pulley/paddle/shaft
+active,JSH1,JBR,2.0,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+active,H01L,SUPHLA,2.0,DECLARED_JOINT,support bracket bolted joint (declared)
+active,H01L,SUPSHL,2.0,DECLARED_JOINT,support bracket bolted joint (declared)
+active,H01R,SUPHRA,2.0,DECLARED_JOINT,support bracket bolted joint (declared)
+active,H01R,SUPSHR,2.0,DECLARED_JOINT,support bracket bolted joint (declared)
+active,SUPHR,FLAG2,2.0,DECLARED_JOINT,support bracket bolted joint (declared)
+active,SUPHRA,FLAG2,2.0,DECLARED_JOINT,support bracket bolted joint (declared)
+active,H03,S1SHBR,2.0,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+active,S1SH,CH2L,2.0,DECLARED_JOINT,chute pivot shaft/servo mount at hopper front
+active,S1SH,CH2R,2.0,DECLARED_JOINT,chute pivot shaft/servo mount at hopper front
+active,F01,S4BR,2.0,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+active,F03,S2TIE,2.0,DECLARED_JOINT,"S2 spring clamp assembly inside clamp head, jaws tangent flag pole (declared)"
+active,F03,TIEPIN1,2.0,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+active,S2,S2PAD1,2.0,DECLARED_JOINT,S2 jaw pad/pivot pin assembly inside clamp head (declared)
+active,S2,S2PAD2,2.0,DECLARED_JOINT,S2 jaw pad/pivot pin assembly inside clamp head (declared)
+active,FLAG1,FLAG2,2.0,DECLARED_JOINT,flag arm/clamp/servo/pole joint
+active,C04,HOOKEARL,2.0,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+active,C04,HOOKEARR,2.0,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+active,PAW1,PAWEAR1,2.0,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+active,PAW1,PAWEAR2,2.0,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+active,S2LINK,S2PIN,2.0,DECLARED_JOINT,S2 jaw pad/pivot pin assembly inside clamp head (declared)
+active,S2TIE,TIEPIN1,2.0,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+active,S2TIE,TIEPIN2,2.0,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+active,S5CAM,S5LINK,2.0,DECLARED_JOINT,link rod joint / finger arm through chute wall slot (declared cut)
+active,S5LINK2,PAWEAR2,2.0,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+active,ANCH1,CAB2,2.0,DECLARED_JOINT,"S3 tip/spring, pawl pin/spring, S5 follower, cable wrap/slot assembly (declared)"
+active,GPUL1,CAB1D,2.0,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+active,PAWPIN,PAWEAR1,2.0,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+active,PAWPIN,PAWEAR2,2.0,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+active,CAB2,FANCHBR,2.0,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+active,CAB2B,CAB2C,2.0,DECLARED_JOINT,"S3 tip/spring, pawl pin/spring, S5 follower, cable wrap/slot assembly (declared)"
+active,WIRE4,ROLBR,2.0,ENVELOPE_CONTACT,envelope volume (not a solid) overlaps joint/keep-clear zone; screw/wire/caster clearance BLOCKED for manufacture
+active,PAWEAR1,BRKLINK,2.0,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+active,C06L,LOCKRETL,1.983,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+active,C06R,LOCKRETR,1.983,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+active,CAB1,CAB1B,1.91,DECLARED_JOINT,"S3 tip/spring, pawl pin/spring, S5 follower, cable wrap/slot assembly (declared)"
+active,ROL2,JBR,1.88,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+active,S4,FP1,1.85,DECLARED_JOINT,flag arm/clamp/servo/pole joint
+active,BPLOJ,JBD1,1.628,DECLARED_JOINT,roller/winch shaft gear belt engagement
+active,JP1,JBD2,1.525,DECLARED_JOINT,roller/winch shaft gear belt engagement
+active,A01L,BOSSL,1.5,DECLARED_JOINT,caster pocket / bearing-seat boss / insert boss in side frame (declared cutout)
+active,A01L,WIRE3,1.5,ENVELOPE_CONTACT,envelope volume (not a solid) overlaps joint/keep-clear zone; screw/wire/caster clearance BLOCKED for manufacture
+active,A01R,BOSSR,1.5,DECLARED_JOINT,caster pocket / bearing-seat boss / insert boss in side frame (declared cutout)
+active,A03R,F01,1.5,DECLARED_JOINT,wheel arch shell cutout around flag column (declared)
+active,BAT1W1,CELL1,1.5,DECLARED_JOINT,18650 cell inside battery box enclosure
+active,BAT2W1,CELL2,1.5,DECLARED_JOINT,18650 cell inside battery box enclosure
+active,SUPRX,SUPRX2,1.5,DECLARED_JOINT,support bracket bolted joint (declared)
+active,CP1,BR11,1.5,DECLARED_JOINT,"caster socket/plate/bracket, drive coupling/shaft, M3 step-up mount (declared)"
+active,CP2,BR21,1.5,DECLARED_JOINT,"caster socket/plate/bracket, drive coupling/shaft, M3 step-up mount (declared)"
+active,B05L,B05LLOB,1.5,DECLARED_JOINT,intake cheek bearing boss/shaft seat
+active,B05L,B05LHIB,1.5,DECLARED_JOINT,intake cheek bearing boss/shaft seat
+active,B05L,SUPBLLO,1.5,DECLARED_JOINT,support bracket bolted joint (declared)
+active,B05L,SUPBLHI,1.5,DECLARED_JOINT,support bracket bolted joint (declared)
+active,B05L,BSLO,1.5,DECLARED_JOINT,intake cheek bearing hole / mount to hopper back
+active,B05L,BSHI,1.5,DECLARED_JOINT,intake cheek bearing hole / mount to hopper back
+active,B05L,H02,1.5,DECLARED_JOINT,intake cheek bearing hole / mount to hopper back
+active,B05L,S5BR,1.5,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+active,B05R,B05RLOB,1.5,DECLARED_JOINT,intake cheek bearing boss/shaft seat
+active,B05R,B05RHIB,1.5,DECLARED_JOINT,intake cheek bearing boss/shaft seat
+active,B05R,SUPBRLO,1.5,DECLARED_JOINT,support bracket bolted joint (declared)
+active,B05R,SUPBRHI,1.5,DECLARED_JOINT,support bracket bolted joint (declared)
+active,B05R,BSLO,1.5,DECLARED_JOINT,intake cheek bearing hole / mount to hopper back
+active,B05R,BSHI,1.5,DECLARED_JOINT,intake cheek bearing hole / mount to hopper back
+active,B05R,H02,1.5,DECLARED_JOINT,intake cheek bearing hole / mount to hopper back
+active,PAD1,PADCL1,1.5,DECLARED_JOINT,paddle clamp bar screwed to its paddle/belts (declared)
+active,PAD2,PADCL2,1.5,DECLARED_JOINT,paddle clamp bar screwed to its paddle/belts (declared)
+active,PAD3,PADCL3,1.5,DECLARED_JOINT,paddle clamp bar screwed to its paddle/belts (declared)
+active,PAD4,PADCL4,1.5,DECLARED_JOINT,paddle clamp bar screwed to its paddle/belts (declared)
+active,PAD5,PADCL5,1.5,DECLARED_JOINT,paddle clamp bar screwed to its paddle/belts (declared)
+active,PAD6,PADCL6,1.5,DECLARED_JOINT,paddle clamp bar screwed to its paddle/belts (declared)
+active,PAD7,PADCL7,1.5,DECLARED_JOINT,paddle clamp bar screwed to its paddle/belts (declared)
+active,PAD8,PADCL8,1.5,DECLARED_JOINT,paddle clamp bar screwed to its paddle/belts (declared)
+active,H01L,S1SH,1.5,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+active,SUPHLA,H04,1.5,DECLARED_JOINT,support bracket bolted joint (declared)
+active,SUPHRA,H04,1.5,DECLARED_JOINT,support bracket bolted joint (declared)
+active,FUNL,H04,1.5,DECLARED_JOINT,hopper funnel wall joint
+active,FUNR,H04,1.5,DECLARED_JOINT,hopper funnel wall joint
+active,H04,S1SH,1.5,DECLARED_JOINT,chute pivot shaft/servo mount at hopper front
+active,H04,S1SHBR,1.5,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+active,S1SH,CH1,1.5,DECLARED_JOINT,chute pivot shaft/servo mount at hopper front
+active,CH3,GATEPIN3,1.5,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+active,CH0,GATEPIN0,1.5,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+active,C07,MPULBRL,1.5,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+active,C07,MPULBRR,1.5,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+active,DRSH,FAST5,1.5,ENVELOPE_CONTACT,envelope volume (not a solid) overlaps joint/keep-clear zone; screw/wire/caster clearance BLOCKED for manufacture
+active,H03,S1SH,1.487,DECLARED_JOINT,chute pivot shaft/servo mount at hopper front
+active,JP1,JBD1,1.476,DECLARED_JOINT,roller/winch shaft gear belt engagement
+active,BPLOJ,JBD2,1.371,DECLARED_JOINT,roller/winch shaft gear belt engagement
+active,SUPHLA,FUNL,1.046,DECLARED_JOINT,support bracket bolted joint (declared)
+active,SUPHRA,FUNR,1.046,DECLARED_JOINT,support bracket bolted joint (declared)
+active,A01LF,SUPHL,1.0,DECLARED_JOINT,support bracket bolted joint (declared)
+active,A01RF,SUPHR,1.0,DECLARED_JOINT,support bracket bolted joint (declared)
+active,A08,A08F,1.0,DECLARED_JOINT,chassis frame joint
+active,A08,A08M,1.0,DECLARED_JOINT,chassis frame joint
+active,A08,A08R,1.0,DECLARED_JOINT,chassis frame joint
+active,A08F,SUPTB3,1.0,DECLARED_JOINT,support bracket bolted joint (declared)
+active,A08F,SUPTB4,1.0,DECLARED_JOINT,support bracket bolted joint (declared)
+active,BAT1,BAT1W1,1.0,DECLARED_JOINT,18650 cell inside battery box enclosure
+active,BAT1,BAT1W2,1.0,DECLARED_JOINT,18650 cell inside battery box enclosure
+active,BAT2,BAT2W1,1.0,DECLARED_JOINT,18650 cell inside battery box enclosure
+active,BAT2,BAT2W2,1.0,DECLARED_JOINT,18650 cell inside battery box enclosure
+active,M1,BOSSL,1.0,DECLARED_JOINT,coaxial drive shaft/bearing in seat boss
+active,M2,BOSSR,1.0,DECLARED_JOINT,coaxial drive shaft/bearing in seat boss
+active,CSK1,CPL1,1.0,DECLARED_JOINT,"caster socket/plate/bracket, drive coupling/shaft, M3 step-up mount (declared)"
+active,CSK2,CPL2,1.0,DECLARED_JOINT,"caster socket/plate/bracket, drive coupling/shaft, M3 step-up mount (declared)"
+active,H01L,H02,1.0,DECLARED_JOINT,hopper wall corner joint
+active,H01L,H03,1.0,DECLARED_JOINT,hopper wall corner joint
+active,H01L,H03TL,1.0,DECLARED_JOINT,hopper wall corner joint
+active,H01R,H02,1.0,DECLARED_JOINT,hopper wall corner joint
+active,H01R,H03,1.0,DECLARED_JOINT,hopper wall corner joint
+active,H01R,H03TR,1.0,DECLARED_JOINT,hopper wall corner joint
+active,H03,CH2L,1.0,DECLARED_JOINT,chute pivot shaft/servo mount at hopper front
+active,H03,CH2R,1.0,DECLARED_JOINT,chute pivot shaft/servo mount at hopper front
+active,CH2L,S3BR,1.0,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+active,F01,FAST4,1.0,ENVELOPE_CONTACT,envelope volume (not a solid) overlaps joint/keep-clear zone; screw/wire/caster clearance BLOCKED for manufacture
+active,F01,F02BR,1.0,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+active,F02,S2,1.0,DECLARED_JOINT,flag arm/clamp/servo/pole joint
+active,S2,S2JAW1,1.0,DECLARED_JOINT,"S2 spring clamp assembly inside clamp head, jaws tangent flag pole (declared)"
+active,S2,S2JAW2,1.0,DECLARED_JOINT,"S2 spring clamp assembly inside clamp head, jaws tangent flag pole (declared)"
+active,C01L,SUPCL,1.0,DECLARED_JOINT,support bracket bolted joint (declared)
+active,C03L,SUPCL,1.0,DECLARED_JOINT,support bracket bolted joint (declared)
+active,C01R,SUPCR,1.0,DECLARED_JOINT,support bracket bolted joint (declared)
+active,C03R,SUPCR,1.0,DECLARED_JOINT,support bracket bolted joint (declared)
+active,M4,SUPW1L,1.0,DECLARED_JOINT,support bracket bolted joint (declared)
+active,SUPW1R,BRKBR,1.0,DECLARED_JOINT,support bracket bolted joint (declared)
+active,CAB1,CABWRAP,1.0,DECLARED_JOINT,"S3 tip/spring, pawl pin/spring, S5 follower, cable wrap/slot assembly (declared)"
+active,S2JAW2,S2LINK,1.0,DECLARED_JOINT,"S2 spring clamp assembly inside clamp head, jaws tangent flag pole (declared)"
+active,S2PAD1,S2PIN,1.0,DECLARED_JOINT,S2 jaw pad/pivot pin assembly inside clamp head (declared)
+active,S2PAD2,S2PIN,1.0,DECLARED_JOINT,S2 jaw pad/pivot pin assembly inside clamp head (declared)
+active,S3BR,S3OUT,1.0,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+active,F02SH,F02BR,1.0,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+active,HOOKAXL,HOOKEARL,1.0,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+active,HOOKAXR,HOOKEARR,1.0,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+active,FLAG1,FAST4,0.991,ENVELOPE_CONTACT,envelope volume (not a solid) overlaps joint/keep-clear zone; screw/wire/caster clearance BLOCKED for manufacture
+active,S5CAM,S5PIN1,0.991,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+active,CAB2,CAB2B,0.905,DECLARED_JOINT,"S3 tip/spring, pawl pin/spring, S5 follower, cable wrap/slot assembly (declared)"
+active,S1P20,S1BD1,0.865,DECLARED_JOINT,S1 boost GT2 belt engaging pulley
+active,S1P20,S1BD2,0.851,DECLARED_JOINT,S1 boost GT2 belt engaging pulley
+active,S1,S1OUT,0.85,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+active,S5,S5BR,0.85,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+active,CH1,CH2L,0.75,DECLARED_JOINT,chute wall joined to chute bottom
+active,CH1,CH2R,0.75,DECLARED_JOINT,chute wall joined to chute bottom
+active,A01L,CP1,0.5,DESIGN_CONTACT,penetration <=0.5mm
+active,A01R,CP2,0.5,DESIGN_CONTACT,penetration <=0.5mm
+active,BR12,BOSSL,0.5,DESIGN_CONTACT,penetration <=0.5mm
+active,BR22,BOSSR,0.5,DESIGN_CONTACT,penetration <=0.5mm
+active,SUPHL,S1BD2,0.5,DESIGN_CONTACT,penetration <=0.5mm
+active,PAWSPR,PAWEAR1,0.49,DESIGN_CONTACT,penetration <=0.5mm
+active,PAWSPR,PAWEAR2,0.49,DESIGN_CONTACT,penetration <=0.5mm
+active,H04,CH1,0.326,DESIGN_CONTACT,penetration <=0.5mm
+active,H04,CH2L,0.141,DESIGN_CONTACT,penetration <=0.5mm
+active,H04,CH2R,0.141,DESIGN_CONTACT,penetration <=0.5mm
+active,PAD1,BPLOL,-0.002,SEPARATED,AABB overlap only
+active,PAD1,BPLOR,-0.002,SEPARATED,AABB overlap only
+active,PAD5,BPHIL,-0.002,SEPARATED,AABB overlap only
+active,PAD5,BPHIR,-0.002,SEPARATED,AABB overlap only
+active,GR1,GR2,-0.173,SEPARATED,AABB overlap only
+active,SUPM3R,PAD5,-0.31,SEPARATED,AABB overlap only
+active,SUPSW,B05R,-0.418,SEPARATED,AABB overlap only
+active,S2,S2TIE,-0.5,SEPARATED,AABB overlap only
+active,S2,TIEPIN1,-0.5,SEPARATED,AABB overlap only
+active,CH1,CH3,-0.75,SEPARATED,AABB overlap only
+active,CH1,CH0,-0.75,SEPARATED,AABB overlap only
+active,S3CAM,S3LINK,-0.772,SEPARATED,AABB overlap only
+active,S2JAW1,TIEPIN1,-1.0,SEPARATED,AABB overlap only
+active,PAW1,BRKLINK,-1.041,SEPARATED,AABB overlap only
+active,B05L,H04,-1.372,SEPARATED,AABB overlap only
+active,B05R,H04,-1.372,SEPARATED,AABB overlap only
+active,F03,S2SPR,-2.0,SEPARATED,AABB overlap only
+active,F01,F02,-2.711,SEPARATED,AABB overlap only
+active,DR2R,BRKSPR,-2.971,SEPARATED,AABB overlap only
+active,BCK1,PAD2,-2.988,SEPARATED,AABB overlap only
+active,BCK1,PAD3,-2.992,SEPARATED,AABB overlap only
+active,ROL2,JBD2,-3.754,SEPARATED,AABB overlap only
+active,H02,FLAP1,-4.697,SEPARATED,AABB overlap only
+active,BEL,H02,-5.428,SEPARATED,AABB overlap only
+active,BER,H02,-5.428,SEPARATED,AABB overlap only
+active,BCK1,PADCL2,-5.989,SEPARATED,AABB overlap only
+active,BCK1,PADCL3,-5.993,SEPARATED,AABB overlap only
+active,F02,TIEPIN1,-6.0,SEPARATED,AABB overlap only
+active,JBD1,WIRE3,-6.475,SEPARATED,AABB overlap only
+active,BSHI,TOP1L,-6.928,SEPARATED,AABB overlap only
+active,BSHI,TOP1R,-6.928,SEPARATED,AABB overlap only
+active,FUNL,FAST3,-6.944,SEPARATED,AABB overlap only
+active,TOP1L,PADCL4,-7.274,SEPARATED,AABB overlap only
+active,TOP1R,PADCL4,-7.274,SEPARATED,AABB overlap only
+active,M3P20,M3BD1,-7.317,SEPARATED,AABB overlap only
+active,M3P20,M3BD2,-7.317,SEPARATED,AABB overlap only
+active,F02,F02BRG,-8.03,SEPARATED,AABB overlap only
+active,CH2L,S3ARMB,-9.0,SEPARATED,AABB overlap only
+active,PAD5,CAB1B,-9.367,SEPARATED,AABB overlap only
+active,JBD1,JBD2,-9.649,SEPARATED,AABB overlap only
+active,BEL,PAD2,-9.818,SEPARATED,AABB overlap only
+active,BEL,PAD6,-9.818,SEPARATED,AABB overlap only
+active,BER,PAD2,-9.818,SEPARATED,AABB overlap only
+active,BER,PAD6,-9.818,SEPARATED,AABB overlap only
+active,BEL,PAD3,-9.822,SEPARATED,AABB overlap only
+active,BEL,PAD7,-9.822,SEPARATED,AABB overlap only
+active,BER,PAD3,-9.822,SEPARATED,AABB overlap only
+active,BER,PAD7,-9.822,SEPARATED,AABB overlap only
+active,BEL,PAD4,-9.826,SEPARATED,AABB overlap only
+active,BEL,PAD8,-9.826,SEPARATED,AABB overlap only
+active,BER,PAD4,-9.826,SEPARATED,AABB overlap only
+active,BER,PAD8,-9.826,SEPARATED,AABB overlap only
+active,PAD4,TOP1L,-12.253,SEPARATED,AABB overlap only
+active,PAD4,TOP1R,-12.253,SEPARATED,AABB overlap only
+active,TOP1L,H02,-12.55,SEPARATED,AABB overlap only
+active,TOP1R,H02,-12.55,SEPARATED,AABB overlap only
+active,BEL,PADCL2,-12.818,SEPARATED,AABB overlap only
+active,BEL,PADCL6,-12.818,SEPARATED,AABB overlap only
+active,BER,PADCL2,-12.818,SEPARATED,AABB overlap only
+active,BER,PADCL6,-12.818,SEPARATED,AABB overlap only
+active,BEL,PADCL3,-12.822,SEPARATED,AABB overlap only
+active,BEL,PADCL7,-12.822,SEPARATED,AABB overlap only
+active,BER,PADCL3,-12.822,SEPARATED,AABB overlap only
+active,BER,PADCL7,-12.822,SEPARATED,AABB overlap only
+active,BEL,PADCL4,-12.826,SEPARATED,AABB overlap only
+active,BEL,PADCL8,-12.826,SEPARATED,AABB overlap only
+active,BER,PADCL4,-12.826,SEPARATED,AABB overlap only
+active,BER,PADCL8,-12.826,SEPARATED,AABB overlap only
+active,M3BR,SUPM3L,-13.277,SEPARATED,AABB overlap only
+active,PAD5,CAB2B,-14.029,SEPARATED,AABB overlap only
+active,BEL,FLAP1,-14.463,SEPARATED,AABB overlap only
+active,BER,FLAP1,-14.463,SEPARATED,AABB overlap only
+active,CH2L,GATEPIN3,-16.0,SEPARATED,AABB overlap only
+active,CH2R,GATEPIN3,-16.0,SEPARATED,AABB overlap only
+active,ROL2,JBD1,-16.403,SEPARATED,AABB overlap only
+active,BCK1,PAD7,-17.151,SEPARATED,AABB overlap only
+active,JBD2,WIRE3,-19.124,SEPARATED,AABB overlap only
+active,BAT1W1,JBD2,-19.209,SEPARATED,AABB overlap only
+active,CAB2B,PADCL5,-19.495,SEPARATED,AABB overlap only
+active,BCK1,PADCL7,-20.152,SEPARATED,AABB overlap only
+active,CELL1,JBD2,-20.316,SEPARATED,AABB overlap only
+active,JBD2,CENV1,-23.695,SEPARATED,AABB overlap only
+active,FUNR,S1SHBR,-23.968,SEPARATED,AABB overlap only
+active,CH1,GATEPIN3,-43.25,SEPARATED,AABB overlap only
+active,BEL,H04,-44.551,SEPARATED,AABB overlap only
+active,BER,H04,-44.551,SEPARATED,AABB overlap only
+active,F02,S4,-58.285,SEPARATED,AABB overlap only
+active,M1,BEL,-68.882,SEPARATED,AABB overlap only
+active,M2,BER,-68.882,SEPARATED,AABB overlap only
+stowed,CAST1,CENV1,24.486,ENVELOPE_CONTACT,envelope volume (not a solid) overlaps joint/keep-clear zone; screw/wire/caster clearance BLOCKED for manufacture
+stowed,CAST2,CENV2,24.486,ENVELOPE_CONTACT,envelope volume (not a solid) overlaps joint/keep-clear zone; screw/wire/caster clearance BLOCKED for manufacture
+stowed,DR1,CABWRAP,18.0,DECLARED_JOINT,"S3 tip/spring, pawl pin/spring, S5 follower, cable wrap/slot assembly (declared)"
+stowed,C05,C06L,16.0,DECLARED_JOINT,hook head crossbar/roller/lock-pin assembly
+stowed,C05,C06R,16.0,DECLARED_JOINT,hook head crossbar/roller/lock-pin assembly
+stowed,C01L,GUIDEL,14.0,DECLARED_JOINT,mast guide collar pads / spring pin through mast (declared)
+stowed,C01R,GUIDER,14.0,DECLARED_JOINT,mast guide collar pads / spring pin through mast (declared)
+stowed,F01,SUPF1,12.0,DECLARED_JOINT,support bracket bolted joint (declared)
+stowed,F02,F03,12.0,DECLARED_JOINT,flag arm/clamp/servo/pole joint
+stowed,C01L,C02L,12.0,DECLARED_JOINT,"telescoping mast nested tubes (380+380, overlap>=120)"
+stowed,C01L,GUIDE2L,12.0,DECLARED_JOINT,mast lower guide collar pads (declared)
+stowed,C02L,GUIDEL,12.0,DECLARED_JOINT,mast guide collar pads / spring pin through mast (declared)
+stowed,C02L,GUIDE2L,12.0,DECLARED_JOINT,mast lower guide collar pads (declared)
+stowed,C01R,C02R,12.0,DECLARED_JOINT,"telescoping mast nested tubes (380+380, overlap>=120)"
+stowed,C01R,GUIDE2R,12.0,DECLARED_JOINT,mast lower guide collar pads (declared)
+stowed,C02R,GUIDER,12.0,DECLARED_JOINT,mast guide collar pads / spring pin through mast (declared)
+stowed,C02R,GUIDE2R,12.0,DECLARED_JOINT,mast lower guide collar pads (declared)
+stowed,C04,C06L,11.0,DECLARED_JOINT,hook head crossbar/roller/lock-pin assembly
+stowed,C04,C06R,11.0,DECLARED_JOINT,hook head crossbar/roller/lock-pin assembly
+stowed,CSK1,CENV1,10.0,ENVELOPE_CONTACT,envelope volume (not a solid) overlaps joint/keep-clear zone; screw/wire/caster clearance BLOCKED for manufacture
+stowed,CSK2,CENV2,10.0,ENVELOPE_CONTACT,envelope volume (not a solid) overlaps joint/keep-clear zone; screw/wire/caster clearance BLOCKED for manufacture
+stowed,F03,S2JAW1,10.0,DECLARED_JOINT,"S2 spring clamp assembly inside clamp head, jaws tangent flag pole (declared)"
+stowed,C01L,C03L,10.0,DECLARED_JOINT,mast foot bracket mount
+stowed,C02L,C03L,10.0,DECLARED_JOINT,mast foot bracket mount
+stowed,C01R,C03R,10.0,DECLARED_JOINT,mast foot bracket mount
+stowed,C02R,C03R,10.0,DECLARED_JOINT,mast foot bracket mount
+stowed,S2,FLAG1,9.914,DECLARED_JOINT,flag arm/clamp/servo/pole joint
+stowed,F02,S2JAW1,9.0,DECLARED_JOINT,"S2 spring clamp assembly inside clamp head, jaws tangent flag pole (declared)"
+stowed,F03,S2,8.0,DECLARED_JOINT,flag arm/clamp/servo/pole joint
+stowed,DR1,FAST5,8.0,ENVELOPE_CONTACT,envelope volume (not a solid) overlaps joint/keep-clear zone; screw/wire/caster clearance BLOCKED for manufacture
+stowed,ANCH1,FANCHBR,8.0,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+stowed,CABWRAP,FAST5,8.0,ENVELOPE_CONTACT,envelope volume (not a solid) overlaps joint/keep-clear zone; screw/wire/caster clearance BLOCKED for manufacture
+stowed,F03,FLAG1,7.0,DECLARED_JOINT,flag arm/clamp/servo/pole joint
+stowed,BPLOJ,WIRE1,6.0,ENVELOPE_CONTACT,envelope volume (not a solid) overlaps joint/keep-clear zone; screw/wire/caster clearance BLOCKED for manufacture
+stowed,SUPHL,SUPHLA,6.0,DECLARED_JOINT,support bracket bolted joint (declared)
+stowed,SUPHR,SUPHRA,6.0,DECLARED_JOINT,support bracket bolted joint (declared)
+stowed,SUPM4,WIRE2,6.0,ENVELOPE_CONTACT,envelope volume (not a solid) overlaps joint/keep-clear zone; screw/wire/caster clearance BLOCKED for manufacture
+stowed,PAW1,S5LINK2,6.0,DECLARED_JOINT,link rod joint / finger arm through chute wall slot (declared cut)
+stowed,S5LINK,S5FOL,6.0,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+stowed,BRK1,BRKARM,6.0,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+stowed,S2,S2SPR,5.949,DECLARED_JOINT,"S2 spring clamp assembly inside clamp head, jaws tangent flag pole (declared)"
+stowed,A10T,SUPCL,5.0,DECLARED_JOINT,support bracket bolted joint (declared)
+stowed,A10T,SUPCR,5.0,DECLARED_JOINT,support bracket bolted joint (declared)
+stowed,CP1,BR12,5.0,DECLARED_JOINT,"caster socket/plate/bracket, drive coupling/shaft, M3 step-up mount (declared)"
+stowed,CP1,BOSSL,5.0,DECLARED_JOINT,coaxial drive shaft/bearing in seat boss
+stowed,CP2,BR22,5.0,DECLARED_JOINT,"caster socket/plate/bracket, drive coupling/shaft, M3 step-up mount (declared)"
+stowed,CP2,BOSSR,5.0,DECLARED_JOINT,coaxial drive shaft/bearing in seat boss
+stowed,F01,F02BRG,5.0,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+stowed,W1,SH1,4.957,DECLARED_JOINT,coaxial wheel shaft/bearing/pulley stack
+stowed,CP1,SH1,4.957,DECLARED_JOINT,"caster socket/plate/bracket, drive coupling/shaft, M3 step-up mount (declared)"
+stowed,SH1,BR11,4.957,DECLARED_JOINT,coaxial wheel shaft/bearing/pulley stack
+stowed,SH1,BR12,4.957,DECLARED_JOINT,coaxial wheel shaft/bearing/pulley stack
+stowed,SH1,M1,4.957,DECLARED_JOINT,wheel shaft into TT motor
+stowed,SH1,BOSSL,4.957,DECLARED_JOINT,coaxial drive shaft/bearing in seat boss
+stowed,W2,SH2,4.957,DECLARED_JOINT,coaxial wheel shaft/bearing/pulley stack
+stowed,CP2,SH2,4.957,DECLARED_JOINT,"caster socket/plate/bracket, drive coupling/shaft, M3 step-up mount (declared)"
+stowed,SH2,BR21,4.957,DECLARED_JOINT,coaxial wheel shaft/bearing/pulley stack
+stowed,SH2,BR22,4.957,DECLARED_JOINT,coaxial wheel shaft/bearing/pulley stack
+stowed,SH2,M2,4.957,DECLARED_JOINT,wheel shaft into TT motor
+stowed,SH2,BOSSR,4.957,DECLARED_JOINT,coaxial drive shaft/bearing in seat boss
+stowed,M3P48,M3OUT,4.957,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+stowed,M3P20,BSHI,4.957,DECLARED_JOINT,"caster socket/plate/bracket, drive coupling/shaft, M3 step-up mount (declared)"
+stowed,B05LLOB,BSLO,4.957,DECLARED_JOINT,intake cheek bearing boss/shaft seat
+stowed,B05LHIB,BSHI,4.957,DECLARED_JOINT,intake cheek bearing boss/shaft seat
+stowed,B05RLOB,BSLO,4.957,DECLARED_JOINT,intake cheek bearing boss/shaft seat
+stowed,B05RHIB,BSHI,4.957,DECLARED_JOINT,intake cheek bearing boss/shaft seat
+stowed,BSLO,BPLOL,4.957,DECLARED_JOINT,coaxial shaft/pulley/roller/gear
+stowed,BSLO,BPLOR,4.957,DECLARED_JOINT,coaxial shaft/pulley/roller/gear
+stowed,BSLO,BPLOJ,4.957,DECLARED_JOINT,roller/winch shaft gear belt engagement
+stowed,BSHI,BPHIL,4.957,DECLARED_JOINT,coaxial shaft/pulley/roller/gear
+stowed,BSHI,BPHIR,4.957,DECLARED_JOINT,coaxial shaft/pulley/roller/gear
+stowed,ROL1,ROL2,4.957,DECLARED_JOINT,coaxial shaft/pulley/roller/gear
+stowed,ROL2,GR2,4.957,DECLARED_JOINT,coaxial shaft/pulley/roller/gear
+stowed,GR1,JSH1,4.957,DECLARED_JOINT,roller/winch shaft gear belt engagement
+stowed,JSH1,JP1,4.957,DECLARED_JOINT,roller/winch shaft gear belt engagement
+stowed,S1P25,S1OUT,4.957,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+stowed,S1P20,S1SH,4.957,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+stowed,SUPS1,S1OUT,4.957,DECLARED_JOINT,support bracket bolted joint (declared)
+stowed,S1SH,S1SHBR,4.957,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+stowed,F01,F02SH,4.957,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+stowed,S4,S4OUT,4.957,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+stowed,FP1,S4OUT,4.957,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+stowed,FP2,F02SH,4.957,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+stowed,C01L,PINL,4.957,DECLARED_JOINT,mast guide collar pads / spring pin through mast (declared)
+stowed,C02L,PINL,4.957,DECLARED_JOINT,mast guide collar pads / spring pin through mast (declared)
+stowed,C01R,PINR,4.957,DECLARED_JOINT,mast guide collar pads / spring pin through mast (declared)
+stowed,C02R,PINR,4.957,DECLARED_JOINT,mast guide collar pads / spring pin through mast (declared)
+stowed,C06L,HOOKAXL,4.957,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+stowed,C06R,HOOKAXR,4.957,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+stowed,S5,S5OUT,4.957,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+stowed,DRSH,DR1,4.957,DECLARED_JOINT,roller/winch shaft gear belt engagement
+stowed,DRSH,RATCH1,4.957,DECLARED_JOINT,"S5 cam/pawl/ratchet engagement, cable on guide pulley, S3 cam on servo shaft (declared)"
+stowed,DRSH,CABWRAP,4.957,DECLARED_JOINT,"S3 tip/spring, pawl pin/spring, S5 follower, cable wrap/slot assembly (declared)"
+stowed,WP1,M4OUT,4.957,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+stowed,PAW1,PAWPIN,4.957,DECLARED_JOINT,"S3 tip/spring, pawl pin/spring, S5 follower, cable wrap/slot assembly (declared)"
+stowed,S5CAM,S5FOL,4.957,DECLARED_JOINT,"S3 tip/spring, pawl pin/spring, S5 follower, cable wrap/slot assembly (declared)"
+stowed,S5CAM,S5OUT,4.957,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+stowed,S5LINK2,PAWPIN,4.957,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+stowed,GPUL1,MPULPIN,4.957,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+stowed,S1OUT,S1BR,4.957,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+stowed,F02SH,F02BRG,4.957,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+stowed,C05,HOOKAXL,4.5,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+stowed,C05,HOOKAXR,4.5,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+stowed,M3,M3OUT,4.0,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+stowed,ROL2,ROLBR,4.0,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+stowed,S3,S3BR,4.0,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+stowed,F01,S4,4.0,DECLARED_JOINT,flag arm/clamp/servo/pole joint
+stowed,F02,S2SPR,4.0,DECLARED_JOINT,"S2 spring clamp assembly inside clamp head, jaws tangent flag pole (declared)"
+stowed,F03,S2PAD1,4.0,DECLARED_JOINT,S2 jaw pad/pivot pin assembly inside clamp head (declared)
+stowed,FLAG1,S2SPR,4.0,DECLARED_JOINT,"S2 spring clamp assembly inside clamp head, jaws tangent flag pole (declared)"
+stowed,C04,GUIDEL,4.0,DECLARED_JOINT,guide collar / cable anchor mounted at mast head
+stowed,C04,GUIDER,4.0,DECLARED_JOINT,guide collar / cable anchor mounted at mast head
+stowed,C04,LOCKRETL,4.0,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+stowed,C04,LOCKRETR,4.0,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+stowed,SUPW1L,DRSH,4.0,DECLARED_JOINT,support bracket bolted joint (declared)
+stowed,SUPW1L,M4OUT,4.0,DECLARED_JOINT,support bracket bolted joint (declared)
+stowed,SUPW1R,DRSH,4.0,DECLARED_JOINT,support bracket bolted joint (declared)
+stowed,SUPW1R,BRKSPR,4.0,DECLARED_JOINT,support bracket bolted joint (declared)
+stowed,GUIDEL,LOCKRETL,4.0,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+stowed,GUIDER,LOCKRETR,4.0,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+stowed,PAWPIN,BRKLINK,4.0,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+stowed,M3OUT,M3SHBR,4.0,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+stowed,S3,S3OUT,3.966,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+stowed,F02,S2PIN,3.966,DECLARED_JOINT,S2 jaw pad/pivot pin assembly inside clamp head (declared)
+stowed,F03,S2PIN,3.966,DECLARED_JOINT,S2 jaw pad/pivot pin assembly inside clamp head (declared)
+stowed,S2,S2PIN,3.966,DECLARED_JOINT,S2 jaw pad/pivot pin assembly inside clamp head (declared)
+stowed,S3CAM,S3OUT,3.966,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+stowed,S5LINK,S5PIN1,3.966,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+stowed,S5LINK,S5PIN2,3.966,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+stowed,S5LINK2,S5PIN2,3.966,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+stowed,S5FOL,S5PIN1,3.966,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+stowed,S5,S5PIN1,3.85,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+stowed,BR11,M1,3.5,DECLARED_JOINT,"caster socket/plate/bracket, drive coupling/shaft, M3 step-up mount (declared)"
+stowed,BR21,M2,3.5,DECLARED_JOINT,"caster socket/plate/bracket, drive coupling/shaft, M3 step-up mount (declared)"
+stowed,B05LLOB,SUPBLLO,3.5,DECLARED_JOINT,support bracket bolted joint (declared)
+stowed,B05LHIB,SUPBLHI,3.5,DECLARED_JOINT,support bracket bolted joint (declared)
+stowed,B05RLOB,SUPBRLO,3.5,DECLARED_JOINT,support bracket bolted joint (declared)
+stowed,B05RHIB,SUPBRHI,3.5,DECLARED_JOINT,support bracket bolted joint (declared)
+stowed,S3,S3SPR,3.5,DECLARED_JOINT,"S3 tip/spring, pawl pin/spring, S5 follower, cable wrap/slot assembly (declared)"
+stowed,SUPBLHI,BSHI,3.3,DECLARED_JOINT,support bracket bolted joint (declared)
+stowed,SUPBRHI,BSHI,3.3,DECLARED_JOINT,support bracket bolted joint (declared)
+stowed,A01L,A01LT,3.0,DECLARED_JOINT,side frame plate/rails/outrigger joint
+stowed,A01L,A01LB,3.0,DECLARED_JOINT,side frame plate/rails/outrigger joint
+stowed,A01L,A01LF,3.0,DECLARED_JOINT,side frame plate/rails/outrigger joint
+stowed,A01L,A08F,3.0,DECLARED_JOINT,chassis frame joint
+stowed,A01L,A08M,3.0,DECLARED_JOINT,chassis frame joint
+stowed,A01L,A08R,3.0,DECLARED_JOINT,chassis frame joint
+stowed,A01L,A10,3.0,DECLARED_JOINT,chassis frame joint
+stowed,A01L,A10T,3.0,DECLARED_JOINT,chassis frame joint
+stowed,A01L,A10B,3.0,DECLARED_JOINT,chassis frame joint
+stowed,A01L,BR11,3.0,DECLARED_JOINT,cassette plate cutout for shaft/bearing/pulley/belt (declared)
+stowed,A01L,CBR1,3.0,DECLARED_JOINT,"caster socket/plate/bracket, drive coupling/shaft, M3 step-up mount (declared)"
+stowed,A01L,SUPHL,3.0,DECLARED_JOINT,support bracket bolted joint (declared)
+stowed,A01L,CENV1,3.0,ENVELOPE_CONTACT,envelope volume (not a solid) overlaps joint/keep-clear zone; screw/wire/caster clearance BLOCKED for manufacture
+stowed,A01LF,CBR1,3.0,DECLARED_JOINT,caster gusset bolted to socket/plate/bracket
+stowed,A01LF,CENV1,3.0,ENVELOPE_CONTACT,envelope volume (not a solid) overlaps joint/keep-clear zone; screw/wire/caster clearance BLOCKED for manufacture
+stowed,A01R,A01RT,3.0,DECLARED_JOINT,side frame plate/rails/outrigger joint
+stowed,A01R,A01RB,3.0,DECLARED_JOINT,side frame plate/rails/outrigger joint
+stowed,A01R,A01RF,3.0,DECLARED_JOINT,side frame plate/rails/outrigger joint
+stowed,A01R,A08F,3.0,DECLARED_JOINT,chassis frame joint
+stowed,A01R,A08M,3.0,DECLARED_JOINT,chassis frame joint
+stowed,A01R,A08R,3.0,DECLARED_JOINT,chassis frame joint
+stowed,A01R,A10,3.0,DECLARED_JOINT,chassis frame joint
+stowed,A01R,A10T,3.0,DECLARED_JOINT,chassis frame joint
+stowed,A01R,A10B,3.0,DECLARED_JOINT,chassis frame joint
+stowed,A01R,BR21,3.0,DECLARED_JOINT,cassette plate cutout for shaft/bearing/pulley/belt (declared)
+stowed,A01R,CBR2,3.0,DECLARED_JOINT,"caster socket/plate/bracket, drive coupling/shaft, M3 step-up mount (declared)"
+stowed,A01R,SUPHR,3.0,DECLARED_JOINT,support bracket bolted joint (declared)
+stowed,A01R,SUPF1,3.0,DECLARED_JOINT,support bracket bolted joint (declared)
+stowed,A01R,CENV2,3.0,ENVELOPE_CONTACT,envelope volume (not a solid) overlaps joint/keep-clear zone; screw/wire/caster clearance BLOCKED for manufacture
+stowed,A01RF,CBR2,3.0,DECLARED_JOINT,caster gusset bolted to socket/plate/bracket
+stowed,A01RF,CENV2,3.0,ENVELOPE_CONTACT,envelope volume (not a solid) overlaps joint/keep-clear zone; screw/wire/caster clearance BLOCKED for manufacture
+stowed,A09L,A09LT,3.0,DECLARED_JOINT,chassis frame joint
+stowed,A09L,A09LB,3.0,DECLARED_JOINT,chassis frame joint
+stowed,A09R,A09RT,3.0,DECLARED_JOINT,chassis frame joint
+stowed,A09R,A09RB,3.0,DECLARED_JOINT,chassis frame joint
+stowed,A10,A10T,3.0,DECLARED_JOINT,chassis frame joint
+stowed,A10,A10B,3.0,DECLARED_JOINT,chassis frame joint
+stowed,A10,SUPCL,3.0,DECLARED_JOINT,support bracket bolted joint (declared)
+stowed,A10,SUPCR,3.0,DECLARED_JOINT,support bracket bolted joint (declared)
+stowed,CAST1,CSK1,3.0,DECLARED_JOINT,"caster socket/plate/bracket, drive coupling/shaft, M3 step-up mount (declared)"
+stowed,CPL1,CENV1,3.0,ENVELOPE_CONTACT,envelope volume (not a solid) overlaps joint/keep-clear zone; screw/wire/caster clearance BLOCKED for manufacture
+stowed,CAST2,CSK2,3.0,DECLARED_JOINT,"caster socket/plate/bracket, drive coupling/shaft, M3 step-up mount (declared)"
+stowed,CPL2,CENV2,3.0,ENVELOPE_CONTACT,envelope volume (not a solid) overlaps joint/keep-clear zone; screw/wire/caster clearance BLOCKED for manufacture
+stowed,M3BR,M3SHBR,3.0,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+stowed,M3P48,M3BD1,3.0,DECLARED_JOINT,M3 step-up GT2 belt engaging pulley
+stowed,M3P48,M3BD2,3.0,DECLARED_JOINT,M3 step-up GT2 belt engaging pulley
+stowed,SUPBLLO,JBD2,3.0,DECLARED_JOINT,support bracket bolted joint (declared)
+stowed,JBD1,WIRE1,3.0,ENVELOPE_CONTACT,envelope volume (not a solid) overlaps joint/keep-clear zone; screw/wire/caster clearance BLOCKED for manufacture
+stowed,JBD2,WIRE1,3.0,ENVELOPE_CONTACT,envelope volume (not a solid) overlaps joint/keep-clear zone; screw/wire/caster clearance BLOCKED for manufacture
+stowed,F02,S2PAD1,3.0,DECLARED_JOINT,S2 jaw pad/pivot pin assembly inside clamp head (declared)
+stowed,FP2,FPBD1,3.0,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+stowed,FP2,FPBD2,3.0,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+stowed,FLAG1,S2PIN,3.0,DECLARED_JOINT,S2 jaw pad/pivot pin assembly inside clamp head (declared)
+stowed,M4,M4OUT,3.0,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+stowed,DRSH,DR2L,3.0,DECLARED_JOINT,roller/winch shaft gear belt engagement
+stowed,DRSH,DR2R,3.0,DECLARED_JOINT,roller/winch shaft gear belt engagement
+stowed,DR2L,PAW1,3.0,DECLARED_JOINT,"S5 cam/pawl/ratchet engagement, cable on guide pulley, S3 cam on servo shaft (declared)"
+stowed,WP2,WPBD1,3.0,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+stowed,WP2,WPBD2,3.0,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+stowed,S2JAW1,S2PAD1,3.0,DECLARED_JOINT,S2 jaw pad/pivot pin assembly inside clamp head (declared)
+stowed,S2JAW1,S2PIN,3.0,DECLARED_JOINT,S2 jaw pad/pivot pin assembly inside clamp head (declared)
+stowed,S2JAW2,S2PAD2,3.0,DECLARED_JOINT,S2 jaw pad/pivot pin assembly inside clamp head (declared)
+stowed,S2JAW2,S2PIN,3.0,DECLARED_JOINT,S2 jaw pad/pivot pin assembly inside clamp head (declared)
+stowed,S3FA,S3TIPA,3.0,DECLARED_JOINT,"S3 tip/spring, pawl pin/spring, S5 follower, cable wrap/slot assembly (declared)"
+stowed,S3FA,S3PINA,3.0,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+stowed,S3FB,S3TIPB,3.0,DECLARED_JOINT,"S3 tip/spring, pawl pin/spring, S5 follower, cable wrap/slot assembly (declared)"
+stowed,S3FB,S3PINB,3.0,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+stowed,S5LINK,S5LINK2,3.0,DECLARED_JOINT,link rod joint / finger arm through chute wall slot (declared cut)
+stowed,MPULBRL,MPULPIN,3.0,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+stowed,MPULBRR,MPULPIN,3.0,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+stowed,BRKPIV,BRKBR,3.0,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+stowed,BRKARM,BRKLINK,3.0,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+stowed,PAW1,RATCH1,2.787,DECLARED_JOINT,"S5 cam/pawl/ratchet engagement, cable on guide pulley, S3 cam on servo shaft (declared)"
+stowed,A01L,SH1,2.5,DECLARED_JOINT,cassette plate cutout for shaft/bearing/pulley/belt (declared)
+stowed,A01L,M1,2.5,DECLARED_JOINT,side frame bearing/shaft/coupling cutout (declared)
+stowed,A01L,CPL1,2.5,DECLARED_JOINT,caster pocket / bearing-seat boss / insert boss in side frame (declared cutout)
+stowed,A01L,INSL,2.5,DECLARED_JOINT,caster pocket / bearing-seat boss / insert boss in side frame (declared cutout)
+stowed,A01LF,CSK1,2.5,DECLARED_JOINT,caster gusset bolted to socket/plate/bracket
+stowed,A01LF,CPL1,2.5,DECLARED_JOINT,caster gusset bolted to socket/plate/bracket
+stowed,A01R,SH2,2.5,DECLARED_JOINT,cassette plate cutout for shaft/bearing/pulley/belt (declared)
+stowed,A01R,M2,2.5,DECLARED_JOINT,side frame bearing/shaft/coupling cutout (declared)
+stowed,A01R,CPL2,2.5,DECLARED_JOINT,caster pocket / bearing-seat boss / insert boss in side frame (declared cutout)
+stowed,A01R,INSR,2.5,DECLARED_JOINT,caster pocket / bearing-seat boss / insert boss in side frame (declared cutout)
+stowed,A01RF,CSK2,2.5,DECLARED_JOINT,caster gusset bolted to socket/plate/bracket
+stowed,A01RF,CPL2,2.5,DECLARED_JOINT,caster gusset bolted to socket/plate/bracket
+stowed,BR11,BOSSL,2.5,DECLARED_JOINT,coaxial drive shaft/bearing in seat boss
+stowed,BR21,BOSSR,2.5,DECLARED_JOINT,coaxial drive shaft/bearing in seat boss
+stowed,BSLO,WIRE1,2.5,ENVELOPE_CONTACT,envelope volume (not a solid) overlaps joint/keep-clear zone; screw/wire/caster clearance BLOCKED for manufacture
+stowed,C04,C07,2.5,DECLARED_JOINT,hook head crossbar/roller/lock-pin assembly
+stowed,S1P25,S1BD1,2.374,DECLARED_JOINT,S1 boost GT2 belt engaging pulley
+stowed,S1P25,S1BD2,2.374,DECLARED_JOINT,S1 boost GT2 belt engaging pulley
+stowed,A01L,CSK1,2.218,DECLARED_JOINT,caster pocket / bearing-seat boss / insert boss in side frame (declared cutout)
+stowed,A01R,CSK2,2.218,DECLARED_JOINT,caster pocket / bearing-seat boss / insert boss in side frame (declared cutout)
+stowed,SUPBLLO,BPLOJ,2.214,DECLARED_JOINT,support bracket bolted joint (declared)
+stowed,A01L,A08,2.0,DECLARED_JOINT,chassis frame joint
+stowed,A01LT,INSL,2.0,DECLARED_JOINT,insert boss mounted on side rail
+stowed,A01LT,WIRE3,2.0,ENVELOPE_CONTACT,envelope volume (not a solid) overlaps joint/keep-clear zone; screw/wire/caster clearance BLOCKED for manufacture
+stowed,A01LB,CENV1,2.0,ENVELOPE_CONTACT,envelope volume (not a solid) overlaps joint/keep-clear zone; screw/wire/caster clearance BLOCKED for manufacture
+stowed,A01R,A08,2.0,DECLARED_JOINT,chassis frame joint
+stowed,A01RT,INSR,2.0,DECLARED_JOINT,insert boss mounted on side rail
+stowed,A01RB,CENV2,2.0,ENVELOPE_CONTACT,envelope volume (not a solid) overlaps joint/keep-clear zone; screw/wire/caster clearance BLOCKED for manufacture
+stowed,BAT1W2,CELL1,2.0,DECLARED_JOINT,18650 cell inside battery box enclosure
+stowed,CELL1,CENV1,2.0,ENVELOPE_CONTACT,envelope volume (not a solid) overlaps joint/keep-clear zone; screw/wire/caster clearance BLOCKED for manufacture
+stowed,BAT2W2,CELL2,2.0,DECLARED_JOINT,18650 cell inside battery box enclosure
+stowed,CELL2,CENV2,2.0,ENVELOPE_CONTACT,envelope volume (not a solid) overlaps joint/keep-clear zone; screw/wire/caster clearance BLOCKED for manufacture
+stowed,SUPRX,ROLBR,2.0,DECLARED_JOINT,support bracket bolted joint (declared)
+stowed,BEL,BSLO,2.0,DECLARED_JOINT,elevator belt engaging pulley/paddle/shaft
+stowed,BEL,BPLOL,2.0,DECLARED_JOINT,elevator belt engaging pulley/paddle/shaft
+stowed,BEL,BSHI,2.0,DECLARED_JOINT,elevator belt engaging pulley/paddle/shaft
+stowed,BEL,BPHIL,2.0,DECLARED_JOINT,elevator belt engaging pulley/paddle/shaft
+stowed,BER,BSLO,2.0,DECLARED_JOINT,elevator belt engaging pulley/paddle/shaft
+stowed,BER,BPLOR,2.0,DECLARED_JOINT,elevator belt engaging pulley/paddle/shaft
+stowed,BER,BSHI,2.0,DECLARED_JOINT,elevator belt engaging pulley/paddle/shaft
+stowed,BER,BPHIR,2.0,DECLARED_JOINT,elevator belt engaging pulley/paddle/shaft
+stowed,JSH1,JBR,2.0,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+stowed,H01L,SUPHLA,2.0,DECLARED_JOINT,support bracket bolted joint (declared)
+stowed,H01L,SUPSHL,2.0,DECLARED_JOINT,support bracket bolted joint (declared)
+stowed,H01R,SUPHRA,2.0,DECLARED_JOINT,support bracket bolted joint (declared)
+stowed,H01R,SUPSHR,2.0,DECLARED_JOINT,support bracket bolted joint (declared)
+stowed,SUPHR,FLAG2,2.0,DECLARED_JOINT,support bracket bolted joint (declared)
+stowed,SUPHRA,FLAG2,2.0,DECLARED_JOINT,support bracket bolted joint (declared)
+stowed,H03,S1SHBR,2.0,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+stowed,S1SH,CH2L,2.0,DECLARED_JOINT,chute pivot shaft/servo mount at hopper front
+stowed,S1SH,CH2R,2.0,DECLARED_JOINT,chute pivot shaft/servo mount at hopper front
+stowed,F01,S4BR,2.0,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+stowed,F02,FAST4,2.0,ENVELOPE_CONTACT,envelope volume (not a solid) overlaps joint/keep-clear zone; screw/wire/caster clearance BLOCKED for manufacture
+stowed,F03,S2TIE,2.0,DECLARED_JOINT,"S2 spring clamp assembly inside clamp head, jaws tangent flag pole (declared)"
+stowed,F03,TIEPIN1,2.0,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+stowed,S2,S2PAD1,2.0,DECLARED_JOINT,S2 jaw pad/pivot pin assembly inside clamp head (declared)
+stowed,S2,S2PAD2,2.0,DECLARED_JOINT,S2 jaw pad/pivot pin assembly inside clamp head (declared)
+stowed,FLAG1,FLAG2,2.0,DECLARED_JOINT,flag arm/clamp/servo/pole joint
+stowed,C04,HOOKEARL,2.0,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+stowed,C04,HOOKEARR,2.0,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+stowed,PAW1,PAWEAR1,2.0,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+stowed,PAW1,PAWEAR2,2.0,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+stowed,S2LINK,S2PIN,2.0,DECLARED_JOINT,S2 jaw pad/pivot pin assembly inside clamp head (declared)
+stowed,S2TIE,TIEPIN1,2.0,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+stowed,S2TIE,TIEPIN2,2.0,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+stowed,S5CAM,S5LINK,2.0,DECLARED_JOINT,link rod joint / finger arm through chute wall slot (declared cut)
+stowed,S5LINK2,PAWEAR2,2.0,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+stowed,ANCH1,CAB2,2.0,DECLARED_JOINT,"S3 tip/spring, pawl pin/spring, S5 follower, cable wrap/slot assembly (declared)"
+stowed,GPUL1,CAB1D,2.0,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+stowed,PAWPIN,PAWEAR1,2.0,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+stowed,PAWPIN,PAWEAR2,2.0,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+stowed,CAB2,FANCHBR,2.0,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+stowed,CAB2B,CAB2C,2.0,DECLARED_JOINT,"S3 tip/spring, pawl pin/spring, S5 follower, cable wrap/slot assembly (declared)"
+stowed,WIRE4,ROLBR,2.0,ENVELOPE_CONTACT,envelope volume (not a solid) overlaps joint/keep-clear zone; screw/wire/caster clearance BLOCKED for manufacture
+stowed,PAWEAR1,BRKLINK,2.0,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+stowed,C06L,LOCKRETL,1.983,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+stowed,C06R,LOCKRETR,1.983,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+stowed,CAB1,CAB1B,1.91,DECLARED_JOINT,"S3 tip/spring, pawl pin/spring, S5 follower, cable wrap/slot assembly (declared)"
+stowed,ROL2,JBR,1.88,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+stowed,S4,FP1,1.85,DECLARED_JOINT,flag arm/clamp/servo/pole joint
+stowed,BPLOJ,JBD1,1.628,DECLARED_JOINT,roller/winch shaft gear belt engagement
+stowed,JP1,JBD2,1.525,DECLARED_JOINT,roller/winch shaft gear belt engagement
+stowed,A01L,BOSSL,1.5,DECLARED_JOINT,caster pocket / bearing-seat boss / insert boss in side frame (declared cutout)
+stowed,A01L,WIRE3,1.5,ENVELOPE_CONTACT,envelope volume (not a solid) overlaps joint/keep-clear zone; screw/wire/caster clearance BLOCKED for manufacture
+stowed,A01R,BOSSR,1.5,DECLARED_JOINT,caster pocket / bearing-seat boss / insert boss in side frame (declared cutout)
+stowed,A03R,F01,1.5,DECLARED_JOINT,wheel arch shell cutout around flag column (declared)
+stowed,BAT1W1,CELL1,1.5,DECLARED_JOINT,18650 cell inside battery box enclosure
+stowed,BAT2W1,CELL2,1.5,DECLARED_JOINT,18650 cell inside battery box enclosure
+stowed,SUPRX,SUPRX2,1.5,DECLARED_JOINT,support bracket bolted joint (declared)
+stowed,CP1,BR11,1.5,DECLARED_JOINT,"caster socket/plate/bracket, drive coupling/shaft, M3 step-up mount (declared)"
+stowed,CP2,BR21,1.5,DECLARED_JOINT,"caster socket/plate/bracket, drive coupling/shaft, M3 step-up mount (declared)"
+stowed,B05L,B05LLOB,1.5,DECLARED_JOINT,intake cheek bearing boss/shaft seat
+stowed,B05L,B05LHIB,1.5,DECLARED_JOINT,intake cheek bearing boss/shaft seat
+stowed,B05L,SUPBLLO,1.5,DECLARED_JOINT,support bracket bolted joint (declared)
+stowed,B05L,SUPBLHI,1.5,DECLARED_JOINT,support bracket bolted joint (declared)
+stowed,B05L,BSLO,1.5,DECLARED_JOINT,intake cheek bearing hole / mount to hopper back
+stowed,B05L,BSHI,1.5,DECLARED_JOINT,intake cheek bearing hole / mount to hopper back
+stowed,B05L,H02,1.5,DECLARED_JOINT,intake cheek bearing hole / mount to hopper back
+stowed,B05L,S5BR,1.5,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+stowed,B05R,B05RLOB,1.5,DECLARED_JOINT,intake cheek bearing boss/shaft seat
+stowed,B05R,B05RHIB,1.5,DECLARED_JOINT,intake cheek bearing boss/shaft seat
+stowed,B05R,SUPBRLO,1.5,DECLARED_JOINT,support bracket bolted joint (declared)
+stowed,B05R,SUPBRHI,1.5,DECLARED_JOINT,support bracket bolted joint (declared)
+stowed,B05R,BSLO,1.5,DECLARED_JOINT,intake cheek bearing hole / mount to hopper back
+stowed,B05R,BSHI,1.5,DECLARED_JOINT,intake cheek bearing hole / mount to hopper back
+stowed,B05R,H02,1.5,DECLARED_JOINT,intake cheek bearing hole / mount to hopper back
+stowed,PAD1,PADCL1,1.5,DECLARED_JOINT,paddle clamp bar screwed to its paddle/belts (declared)
+stowed,PAD2,PADCL2,1.5,DECLARED_JOINT,paddle clamp bar screwed to its paddle/belts (declared)
+stowed,PAD3,PADCL3,1.5,DECLARED_JOINT,paddle clamp bar screwed to its paddle/belts (declared)
+stowed,PAD4,PADCL4,1.5,DECLARED_JOINT,paddle clamp bar screwed to its paddle/belts (declared)
+stowed,PAD5,PADCL5,1.5,DECLARED_JOINT,paddle clamp bar screwed to its paddle/belts (declared)
+stowed,PAD6,PADCL6,1.5,DECLARED_JOINT,paddle clamp bar screwed to its paddle/belts (declared)
+stowed,PAD7,PADCL7,1.5,DECLARED_JOINT,paddle clamp bar screwed to its paddle/belts (declared)
+stowed,PAD8,PADCL8,1.5,DECLARED_JOINT,paddle clamp bar screwed to its paddle/belts (declared)
+stowed,H01L,S1SH,1.5,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+stowed,SUPHLA,H04,1.5,DECLARED_JOINT,support bracket bolted joint (declared)
+stowed,SUPHRA,H04,1.5,DECLARED_JOINT,support bracket bolted joint (declared)
+stowed,FUNL,H04,1.5,DECLARED_JOINT,hopper funnel wall joint
+stowed,FUNR,H04,1.5,DECLARED_JOINT,hopper funnel wall joint
+stowed,H04,S1SH,1.5,DECLARED_JOINT,chute pivot shaft/servo mount at hopper front
+stowed,H04,S1SHBR,1.5,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+stowed,S1SH,CH1,1.5,DECLARED_JOINT,chute pivot shaft/servo mount at hopper front
+stowed,CH3,GATEPIN3,1.5,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+stowed,CH0,GATEPIN0,1.5,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+stowed,C07,MPULBRL,1.5,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+stowed,C07,MPULBRR,1.5,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+stowed,DRSH,FAST5,1.5,ENVELOPE_CONTACT,envelope volume (not a solid) overlaps joint/keep-clear zone; screw/wire/caster clearance BLOCKED for manufacture
+stowed,H03,S1SH,1.487,DECLARED_JOINT,chute pivot shaft/servo mount at hopper front
+stowed,JP1,JBD1,1.476,DECLARED_JOINT,roller/winch shaft gear belt engagement
+stowed,BPLOJ,JBD2,1.371,DECLARED_JOINT,roller/winch shaft gear belt engagement
+stowed,H04,CH2L,1.205,DECLARED_JOINT,chute pivot shaft/servo mount at hopper front
+stowed,H04,CH2R,1.205,DECLARED_JOINT,chute pivot shaft/servo mount at hopper front
+stowed,SUPHLA,FUNL,1.046,DECLARED_JOINT,support bracket bolted joint (declared)
+stowed,SUPHRA,FUNR,1.046,DECLARED_JOINT,support bracket bolted joint (declared)
+stowed,A01LF,SUPHL,1.0,DECLARED_JOINT,support bracket bolted joint (declared)
+stowed,A01RF,SUPHR,1.0,DECLARED_JOINT,support bracket bolted joint (declared)
+stowed,A08,A08F,1.0,DECLARED_JOINT,chassis frame joint
+stowed,A08,A08M,1.0,DECLARED_JOINT,chassis frame joint
+stowed,A08,A08R,1.0,DECLARED_JOINT,chassis frame joint
+stowed,A08F,SUPTB3,1.0,DECLARED_JOINT,support bracket bolted joint (declared)
+stowed,A08F,SUPTB4,1.0,DECLARED_JOINT,support bracket bolted joint (declared)
+stowed,BAT1,BAT1W1,1.0,DECLARED_JOINT,18650 cell inside battery box enclosure
+stowed,BAT1,BAT1W2,1.0,DECLARED_JOINT,18650 cell inside battery box enclosure
+stowed,BAT2,BAT2W1,1.0,DECLARED_JOINT,18650 cell inside battery box enclosure
+stowed,BAT2,BAT2W2,1.0,DECLARED_JOINT,18650 cell inside battery box enclosure
+stowed,M1,BOSSL,1.0,DECLARED_JOINT,coaxial drive shaft/bearing in seat boss
+stowed,M2,BOSSR,1.0,DECLARED_JOINT,coaxial drive shaft/bearing in seat boss
+stowed,CSK1,CPL1,1.0,DECLARED_JOINT,"caster socket/plate/bracket, drive coupling/shaft, M3 step-up mount (declared)"
+stowed,CSK2,CPL2,1.0,DECLARED_JOINT,"caster socket/plate/bracket, drive coupling/shaft, M3 step-up mount (declared)"
+stowed,H01L,H02,1.0,DECLARED_JOINT,hopper wall corner joint
+stowed,H01L,H03,1.0,DECLARED_JOINT,hopper wall corner joint
+stowed,H01L,H03TL,1.0,DECLARED_JOINT,hopper wall corner joint
+stowed,H01R,H02,1.0,DECLARED_JOINT,hopper wall corner joint
+stowed,H01R,H03,1.0,DECLARED_JOINT,hopper wall corner joint
+stowed,H01R,H03TR,1.0,DECLARED_JOINT,hopper wall corner joint
+stowed,H03,CH2L,1.0,DECLARED_JOINT,chute pivot shaft/servo mount at hopper front
+stowed,H03,CH2R,1.0,DECLARED_JOINT,chute pivot shaft/servo mount at hopper front
+stowed,CH2L,S3BR,1.0,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+stowed,F01,FAST4,1.0,ENVELOPE_CONTACT,envelope volume (not a solid) overlaps joint/keep-clear zone; screw/wire/caster clearance BLOCKED for manufacture
+stowed,F01,F02BR,1.0,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+stowed,F02,S2,1.0,DECLARED_JOINT,flag arm/clamp/servo/pole joint
+stowed,S2,S2JAW1,1.0,DECLARED_JOINT,"S2 spring clamp assembly inside clamp head, jaws tangent flag pole (declared)"
+stowed,S2,S2JAW2,1.0,DECLARED_JOINT,"S2 spring clamp assembly inside clamp head, jaws tangent flag pole (declared)"
+stowed,FLAG1,S2PAD1,1.0,DECLARED_JOINT,S2 jaw pad/pivot pin assembly inside clamp head (declared)
+stowed,FLAG1,S2PAD2,1.0,DECLARED_JOINT,S2 jaw pad/pivot pin assembly inside clamp head (declared)
+stowed,C01L,SUPCL,1.0,DECLARED_JOINT,support bracket bolted joint (declared)
+stowed,C02L,SUPCL,1.0,DECLARED_JOINT,support bracket bolted joint (declared)
+stowed,C03L,SUPCL,1.0,DECLARED_JOINT,support bracket bolted joint (declared)
+stowed,C01R,SUPCR,1.0,DECLARED_JOINT,support bracket bolted joint (declared)
+stowed,C02R,SUPCR,1.0,DECLARED_JOINT,support bracket bolted joint (declared)
+stowed,C03R,SUPCR,1.0,DECLARED_JOINT,support bracket bolted joint (declared)
+stowed,C06L,GUIDEL,1.0,DECLARED_JOINT,guide collar / cable anchor mounted at mast head
+stowed,C06R,GUIDER,1.0,DECLARED_JOINT,guide collar / cable anchor mounted at mast head
+stowed,M4,SUPW1L,1.0,DECLARED_JOINT,support bracket bolted joint (declared)
+stowed,SUPW1R,BRKBR,1.0,DECLARED_JOINT,support bracket bolted joint (declared)
+stowed,CAB1,CABWRAP,1.0,DECLARED_JOINT,"S3 tip/spring, pawl pin/spring, S5 follower, cable wrap/slot assembly (declared)"
+stowed,CAB1C,GPUL1,1.0,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+stowed,S2JAW2,S2LINK,1.0,DECLARED_JOINT,"S2 spring clamp assembly inside clamp head, jaws tangent flag pole (declared)"
+stowed,S2PAD1,S2PIN,1.0,DECLARED_JOINT,S2 jaw pad/pivot pin assembly inside clamp head (declared)
+stowed,S2PAD2,S2PIN,1.0,DECLARED_JOINT,S2 jaw pad/pivot pin assembly inside clamp head (declared)
+stowed,S3BR,S3OUT,1.0,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+stowed,F02SH,F02BR,1.0,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+stowed,HOOKAXL,HOOKEARL,1.0,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+stowed,HOOKAXR,HOOKEARR,1.0,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+stowed,FLAG1,FAST4,0.991,ENVELOPE_CONTACT,envelope volume (not a solid) overlaps joint/keep-clear zone; screw/wire/caster clearance BLOCKED for manufacture
+stowed,S5CAM,S5PIN1,0.991,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+stowed,GPUL1,CAB2C,0.991,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+stowed,CAB2,CAB2B,0.905,DECLARED_JOINT,"S3 tip/spring, pawl pin/spring, S5 follower, cable wrap/slot assembly (declared)"
+stowed,S1P20,S1BD1,0.858,DECLARED_JOINT,S1 boost GT2 belt engaging pulley
+stowed,S1P20,S1BD2,0.858,DECLARED_JOINT,S1 boost GT2 belt engaging pulley
+stowed,S1,S1OUT,0.85,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+stowed,S5,S5BR,0.85,DECLARED_JOINT,"partial-10 explicit shaft/bracket/pin/link joint (declared, bench BLOCKED)"
+stowed,H04,CH1,0.763,DECLARED_JOINT,chute pivot shaft/servo mount at hopper front
+stowed,CH1,CH2L,0.75,DECLARED_JOINT,chute wall joined to chute bottom
+stowed,CH1,CH2R,0.75,DECLARED_JOINT,chute wall joined to chute bottom
+stowed,A01L,CP1,0.5,DESIGN_CONTACT,penetration <=0.5mm
+stowed,A01R,CP2,0.5,DESIGN_CONTACT,penetration <=0.5mm
+stowed,BR12,BOSSL,0.5,DESIGN_CONTACT,penetration <=0.5mm
+stowed,BR22,BOSSR,0.5,DESIGN_CONTACT,penetration <=0.5mm
+stowed,SUPHL,S1BD2,0.5,DESIGN_CONTACT,penetration <=0.5mm
+stowed,PAWSPR,PAWEAR1,0.49,DESIGN_CONTACT,penetration <=0.5mm
+stowed,PAWSPR,PAWEAR2,0.49,DESIGN_CONTACT,penetration <=0.5mm
+stowed,PAD1,BPLOL,-0.002,SEPARATED,AABB overlap only
+stowed,PAD1,BPLOR,-0.002,SEPARATED,AABB overlap only
+stowed,PAD5,BPHIL,-0.002,SEPARATED,AABB overlap only
+stowed,PAD5,BPHIR,-0.002,SEPARATED,AABB overlap only
+stowed,GR1,GR2,-0.173,SEPARATED,AABB overlap only
+stowed,SUPM3R,PAD5,-0.31,SEPARATED,AABB overlap only
+stowed,SUPSW,B05R,-0.418,SEPARATED,AABB overlap only
+stowed,CH1,CH3,-0.75,SEPARATED,AABB overlap only
+stowed,CH1,CH0,-0.75,SEPARATED,AABB overlap only
+stowed,S3CAM,S3LINK,-0.772,SEPARATED,AABB overlap only
+stowed,PAW1,BRKLINK,-1.041,SEPARATED,AABB overlap only
+stowed,B05L,H04,-1.372,SEPARATED,AABB overlap only
+stowed,B05R,H04,-1.372,SEPARATED,AABB overlap only
+stowed,FUNL,S3ARMA,-2.763,SEPARATED,AABB overlap only
+stowed,DR2R,BRKSPR,-2.971,SEPARATED,AABB overlap only
+stowed,BCK1,PAD2,-2.988,SEPARATED,AABB overlap only
+stowed,BCK1,PAD3,-2.992,SEPARATED,AABB overlap only
+stowed,FUNL,S3FA,-3.397,SEPARATED,AABB overlap only
+stowed,FUNR,S3FA,-3.397,SEPARATED,AABB overlap only
+stowed,ROL2,JBD2,-3.754,SEPARATED,AABB overlap only
+stowed,H02,FLAP1,-4.697,SEPARATED,AABB overlap only
+stowed,BEL,H02,-5.428,SEPARATED,AABB overlap only
+stowed,BER,H02,-5.428,SEPARATED,AABB overlap only
+stowed,BCK1,PADCL2,-5.989,SEPARATED,AABB overlap only
+stowed,BCK1,PADCL3,-5.993,SEPARATED,AABB overlap only
+stowed,JBD1,WIRE3,-6.475,SEPARATED,AABB overlap only
+stowed,FUNL,GATEPIN0,-6.567,SEPARATED,AABB overlap only
+stowed,FUNR,GATEPIN0,-6.567,SEPARATED,AABB overlap only
+stowed,BSHI,TOP1L,-6.928,SEPARATED,AABB overlap only
+stowed,BSHI,TOP1R,-6.928,SEPARATED,AABB overlap only
+stowed,FUNL,FAST3,-6.944,SEPARATED,AABB overlap only
+stowed,TOP1L,PADCL4,-7.274,SEPARATED,AABB overlap only
+stowed,TOP1R,PADCL4,-7.274,SEPARATED,AABB overlap only
+stowed,M3P20,M3BD1,-7.317,SEPARATED,AABB overlap only
+stowed,M3P20,M3BD2,-7.317,SEPARATED,AABB overlap only
+stowed,FUNL,CH0,-8.879,SEPARATED,AABB overlap only
+stowed,FUNR,CH0,-8.879,SEPARATED,AABB overlap only
+stowed,CH2L,S3ARMB,-9.0,SEPARATED,AABB overlap only
+stowed,PAD5,CAB1B,-9.367,SEPARATED,AABB overlap only
+stowed,JBD1,JBD2,-9.649,SEPARATED,AABB overlap only
+stowed,H04,CH0,-9.743,SEPARATED,AABB overlap only
+stowed,BEL,PAD2,-9.818,SEPARATED,AABB overlap only
+stowed,BEL,PAD6,-9.818,SEPARATED,AABB overlap only
+stowed,BER,PAD2,-9.818,SEPARATED,AABB overlap only
+stowed,BER,PAD6,-9.818,SEPARATED,AABB overlap only
+stowed,BEL,PAD3,-9.822,SEPARATED,AABB overlap only
+stowed,BEL,PAD7,-9.822,SEPARATED,AABB overlap only
+stowed,BER,PAD3,-9.822,SEPARATED,AABB overlap only
+stowed,BER,PAD7,-9.822,SEPARATED,AABB overlap only
+stowed,BEL,PAD4,-9.826,SEPARATED,AABB overlap only
+stowed,BEL,PAD8,-9.826,SEPARATED,AABB overlap only
+stowed,BER,PAD4,-9.826,SEPARATED,AABB overlap only
+stowed,BER,PAD8,-9.826,SEPARATED,AABB overlap only
+stowed,FUNL,S3PINA,-9.835,SEPARATED,AABB overlap only
+stowed,FUNR,S3PINA,-9.835,SEPARATED,AABB overlap only
+stowed,PAD4,TOP1L,-12.253,SEPARATED,AABB overlap only
+stowed,PAD4,TOP1R,-12.253,SEPARATED,AABB overlap only
+stowed,TOP1L,H02,-12.55,SEPARATED,AABB overlap only
+stowed,TOP1R,H02,-12.55,SEPARATED,AABB overlap only
+stowed,BEL,PADCL2,-12.818,SEPARATED,AABB overlap only
+stowed,BEL,PADCL6,-12.818,SEPARATED,AABB overlap only
+stowed,BER,PADCL2,-12.818,SEPARATED,AABB overlap only
+stowed,BER,PADCL6,-12.818,SEPARATED,AABB overlap only
+stowed,BEL,PADCL3,-12.822,SEPARATED,AABB overlap only
+stowed,BEL,PADCL7,-12.822,SEPARATED,AABB overlap only
+stowed,BER,PADCL3,-12.822,SEPARATED,AABB overlap only
+stowed,BER,PADCL7,-12.822,SEPARATED,AABB overlap only
+stowed,BEL,PADCL4,-12.826,SEPARATED,AABB overlap only
+stowed,BEL,PADCL8,-12.826,SEPARATED,AABB overlap only
+stowed,BER,PADCL4,-12.826,SEPARATED,AABB overlap only
+stowed,BER,PADCL8,-12.826,SEPARATED,AABB overlap only
+stowed,M3BR,SUPM3L,-13.277,SEPARATED,AABB overlap only
+stowed,PAD5,CAB2B,-14.029,SEPARATED,AABB overlap only
+stowed,BEL,FLAP1,-14.463,SEPARATED,AABB overlap only
+stowed,BER,FLAP1,-14.463,SEPARATED,AABB overlap only
+stowed,ROL2,JBD1,-16.403,SEPARATED,AABB overlap only
+stowed,BCK1,PAD7,-17.151,SEPARATED,AABB overlap only
+stowed,JBD2,WIRE3,-19.124,SEPARATED,AABB overlap only
+stowed,BAT1W1,JBD2,-19.209,SEPARATED,AABB overlap only
+stowed,CAB2B,PADCL5,-19.495,SEPARATED,AABB overlap only
+stowed,BCK1,PADCL7,-20.152,SEPARATED,AABB overlap only
+stowed,CELL1,JBD2,-20.316,SEPARATED,AABB overlap only
+stowed,FUNL,CH2L,-20.432,SEPARATED,AABB overlap only
+stowed,FUNR,CH2R,-20.432,SEPARATED,AABB overlap only
+stowed,FUNL,S3TIPA,-21.813,SEPARATED,AABB overlap only
+stowed,FUNR,S3TIPA,-21.813,SEPARATED,AABB overlap only
+stowed,JBD2,CENV1,-23.695,SEPARATED,AABB overlap only
+stowed,FUNR,S1SHBR,-23.968,SEPARATED,AABB overlap only
+stowed,BEL,H04,-44.551,SEPARATED,AABB overlap only
+stowed,BER,H04,-44.551,SEPARATED,AABB overlap only
+stowed,M1,BEL,-68.882,SEPARATED,AABB overlap only
+stowed,M2,BER,-68.882,SEPARATED,AABB overlap only

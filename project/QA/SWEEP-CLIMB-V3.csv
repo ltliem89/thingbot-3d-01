@@ -1,0 +1,234 @@
+phase,a,b,pen_x,pen_y,pen_z,class_,reason
+stowed_locked,PINL,PIN_YOKE_L,3.0,6.0,6.0,JOINT_DECLARED_SPECIFIC,yoke on pin head
+stowed_locked,PINL,PIN_BOSS_L,16.0,6.0,6.0,JOINT_DECLARED_SPECIFIC,pin in boss bore
+stowed_locked,PINR,PIN_YOKE_R,3.0,6.0,6.0,JOINT_DECLARED_SPECIFIC,yoke on pin head
+stowed_locked,PINR,PIN_BOSS_R,16.0,6.0,6.0,JOINT_DECLARED_SPECIFIC,pin in boss bore
+stowed_locked,PIN_BOSS_L,PIN_YOKE_L,3.0,12.0,12.0,JOINT_DECLARED_SPECIFIC,yoke pull plate on boss face
+stowed_locked,PIN_BOSS_R,PIN_YOKE_R,3.0,12.0,12.0,JOINT_DECLARED_SPECIFIC,yoke pull plate on boss face
+stowed_locked,DEP_SPOOL,DRSH,14.0,5.0,5.0,JOINT_DECLARED_SPECIFIC,spool on shaft
+stowed_locked,DEP_SPOOL,DEP_CABLE2,2.0,12.13,5.46,JOINT_DECLARED_SPECIFIC,cable on spool tangent
+stowed_locked,DR1,DRSH,22.0,5.0,5.0,JOINT_DECLARED_SPECIFIC,drum on shaft
+stowed_locked,DR1,CAB1,2.0,14.5,2.0,JOINT_DECLARED_SPECIFIC,lift cable on drum tangent
+stowed_locked,DR1,CABWRAP,15.0,24.0,24.0,JOINT_DECLARED_SPECIFIC,dead wraps on drum
+stowed_locked,DR1,FAST5,14.0,8.0,15.0,JOINT_DECLARED_SPECIFIC,screw envelope at drum
+stowed_locked,DR2R,DRSH,3.0,5.0,5.0,JOINT_DECLARED_SPECIFIC,flange on shaft
+stowed_locked,DR2R,CABWRAP,3.0,24.0,24.0,JOINT_DECLARED_SPECIFIC,wraps beside flange
+stowed_locked,DR2R,FAST5,2.0,8.0,16.0,JOINT_DECLARED_SPECIFIC,screw envelope
+stowed_locked,DR2R,BRKARM,2.0,1.0,6.0,JOINT_DECLARED_SPECIFIC,brake arm beside flange
+stowed_locked,BRK1,DR2R,1.5,4.0,20.0,JOINT_DECLARED_SPECIFIC,brake shoe on flange
+stowed_locked,BRK1,BRKPIV,5.0,3.0,4.0,JOINT_DECLARED_SPECIFIC,brake shoe/arm on pivot pin
+stowed_locked,BRK1,BRKARM,5.0,11.0,6.0,JOINT_DECLARED_SPECIFIC,shoe on arm
+stowed_locked,DEP_GUIDE,DEP_CABLE,2.0,8.0,4.0,JOINT_DECLARED_SPECIFIC,cable on guide pulley
+stowed_locked,DEP_GUIDE,DEP_CABLE2,2.0,8.13,0.96,JOINT_DECLARED_SPECIFIC,cable on guide pulley
+stowed_locked,UP_TIE,UP_TIE_STUB_L,10.0,10.0,4.0,JOINT_DECLARED_SPECIFIC,bridge bolted to stub
+stowed_locked,UP_TIE,UP_TIE_STUB_R,10.0,10.0,4.0,JOINT_DECLARED_SPECIFIC,bridge bolted to stub
+stowed_locked,DEP_ANCHOR,DEP_CABLE,2.0,7.0,3.0,JOINT_DECLARED_SPECIFIC,cable in anchor
+stowed_locked,DEP_ANCHOR,UP_TIE,10.0,10.0,6.0,JOINT_DECLARED_SPECIFIC,anchor on tie
+stowed_locked,S5_PINDRUM,S5OUT,1.0,5.0,5.0,JOINT_DECLARED_SPECIFIC,drum on S5 shaft
+stowed_locked,S5_PINDRUM,S5PIN1,5.0,4.0,4.0,JOINT_DECLARED_SPECIFIC,follower pin beside drum stack
+stowed_locked,C07,C04,6.0,7.0,14.0,JOINT_DECLARED_SPECIFIC,latch under crossbar
+stowed_locked,C07R,C04,6.0,7.0,14.0,JOINT_DECLARED_SPECIFIC,latch under crossbar
+stowed_locked,C01L,C02L,12.0,320.0,12.0,JOINT_DECLARED_SPECIFIC,telescoping tubes
+stowed_locked,C01L,C03L,15.0,10.0,15.0,JOINT_DECLARED_SPECIFIC,mast in foot
+stowed_locked,C01L,GUIDEL,15.0,14.0,15.0,JOINT_DECLARED_SPECIFIC,guide collar on lower tube
+stowed_locked,C01L,PINL,3.5,6.0,6.0,JOINT_DECLARED_SPECIFIC,pin through lower tube wall hole
+stowed_locked,C01L,GUIDE2L,15.0,12.0,15.0,JOINT_DECLARED_SPECIFIC,lower guide collar
+stowed_locked,C01L,SHELL1,15.0,1.5,15.0,JOINT_DECLARED_SPECIFIC,mast through shell slot
+stowed_locked,C01L,SUPCL,15.0,1.0,15.0,JOINT_DECLARED_SPECIFIC,mast foot support
+stowed_locked,C01R,C02R,12.0,320.0,12.0,JOINT_DECLARED_SPECIFIC,telescoping tubes
+stowed_locked,C01R,C03R,15.0,10.0,15.0,JOINT_DECLARED_SPECIFIC,mast in foot
+stowed_locked,C01R,GUIDER,15.0,14.0,15.0,JOINT_DECLARED_SPECIFIC,guide collar on lower tube
+stowed_locked,C01R,PINR,3.5,6.0,6.0,JOINT_DECLARED_SPECIFIC,pin through lower tube wall hole
+stowed_locked,C01R,GUIDE2R,15.0,12.0,15.0,JOINT_DECLARED_SPECIFIC,lower guide collar
+stowed_locked,C01R,SHELL1,15.0,1.5,15.0,JOINT_DECLARED_SPECIFIC,mast through shell slot
+stowed_locked,C01R,SUPCR,15.0,1.0,15.0,JOINT_DECLARED_SPECIFIC,mast foot support
+stowed_locked,C02L,GUIDEL,12.0,18.0,12.0,JOINT_DECLARED_SPECIFIC,upper tube sliding in guide
+stowed_locked,C02L,PINL,2.0,6.0,6.0,JOINT_DECLARED_SPECIFIC,pin engages upper tube wall hole when locked
+stowed_locked,C02L,SHELL1,12.0,1.5,12.0,JOINT_DECLARED_SPECIFIC,upper tube through shell slot
+stowed_locked,C02R,GUIDER,12.0,18.0,12.0,JOINT_DECLARED_SPECIFIC,upper tube sliding in guide
+stowed_locked,C02R,PINR,2.0,6.0,6.0,JOINT_DECLARED_SPECIFIC,pin engages upper tube wall hole when locked
+stowed_locked,C02R,SHELL1,12.0,1.5,12.0,JOINT_DECLARED_SPECIFIC,upper tube through shell slot
+deploy_mid_pin_out,PINL,PIN_YOKE_L,3.0,6.0,6.0,JOINT_DECLARED_SPECIFIC,yoke on pin head
+deploy_mid_pin_out,PINL,PIN_BOSS_L,14.0,6.0,6.0,JOINT_DECLARED_SPECIFIC,pin in boss bore
+deploy_mid_pin_out,PINR,PIN_YOKE_R,3.0,6.0,6.0,JOINT_DECLARED_SPECIFIC,yoke on pin head
+deploy_mid_pin_out,PINR,PIN_BOSS_R,14.0,6.0,6.0,JOINT_DECLARED_SPECIFIC,pin in boss bore
+deploy_mid_pin_out,DEP_SPOOL,DRSH,14.0,5.0,5.0,JOINT_DECLARED_SPECIFIC,spool on shaft
+deploy_mid_pin_out,DEP_SPOOL,DEP_CABLE2,2.0,12.13,5.46,JOINT_DECLARED_SPECIFIC,cable on spool tangent
+deploy_mid_pin_out,DR1,DRSH,22.0,5.0,5.0,JOINT_DECLARED_SPECIFIC,drum on shaft
+deploy_mid_pin_out,DR1,CAB1,2.0,14.5,2.0,JOINT_DECLARED_SPECIFIC,lift cable on drum tangent
+deploy_mid_pin_out,DR1,CABWRAP,15.0,24.0,24.0,JOINT_DECLARED_SPECIFIC,dead wraps on drum
+deploy_mid_pin_out,DR1,FAST5,14.0,8.0,15.0,JOINT_DECLARED_SPECIFIC,screw envelope at drum
+deploy_mid_pin_out,DR2R,DRSH,3.0,5.0,5.0,JOINT_DECLARED_SPECIFIC,flange on shaft
+deploy_mid_pin_out,DR2R,CABWRAP,3.0,24.0,24.0,JOINT_DECLARED_SPECIFIC,wraps beside flange
+deploy_mid_pin_out,DR2R,FAST5,2.0,8.0,16.0,JOINT_DECLARED_SPECIFIC,screw envelope
+deploy_mid_pin_out,DR2R,BRKARM,2.0,1.0,6.0,JOINT_DECLARED_SPECIFIC,brake arm beside flange
+deploy_mid_pin_out,BRK1,DR2R,1.5,4.0,20.0,JOINT_DECLARED_SPECIFIC,brake shoe on flange
+deploy_mid_pin_out,BRK1,BRKPIV,5.0,3.0,4.0,JOINT_DECLARED_SPECIFIC,brake shoe/arm on pivot pin
+deploy_mid_pin_out,BRK1,BRKARM,5.0,11.0,6.0,JOINT_DECLARED_SPECIFIC,shoe on arm
+deploy_mid_pin_out,DEP_GUIDE,DEP_CABLE,2.0,8.0,4.0,JOINT_DECLARED_SPECIFIC,cable on guide pulley
+deploy_mid_pin_out,DEP_GUIDE,DEP_CABLE2,2.0,8.13,0.96,JOINT_DECLARED_SPECIFIC,cable on guide pulley
+deploy_mid_pin_out,UP_TIE,SUPM3R,8.0,10.0,1.43,REVIEW,
+deploy_mid_pin_out,UP_TIE,UP_TIE_STUB_L,10.0,10.0,4.0,JOINT_DECLARED_SPECIFIC,bridge bolted to stub
+deploy_mid_pin_out,UP_TIE,UP_TIE_STUB_R,10.0,10.0,4.0,JOINT_DECLARED_SPECIFIC,bridge bolted to stub
+deploy_mid_pin_out,DEP_ANCHOR,DEP_CABLE,2.0,14.0,3.0,JOINT_DECLARED_SPECIFIC,cable in anchor
+deploy_mid_pin_out,DEP_ANCHOR,UP_TIE,10.0,10.0,6.0,JOINT_DECLARED_SPECIFIC,anchor on tie
+deploy_mid_pin_out,S5_PINDRUM,S5OUT,1.0,5.0,5.0,JOINT_DECLARED_SPECIFIC,drum on S5 shaft
+deploy_mid_pin_out,S5_PINDRUM,S5PIN1,5.0,4.0,4.0,JOINT_DECLARED_SPECIFIC,follower pin beside drum stack
+deploy_mid_pin_out,C07,C04,6.0,7.0,14.0,JOINT_DECLARED_SPECIFIC,latch under crossbar
+deploy_mid_pin_out,C07R,C04,6.0,7.0,14.0,JOINT_DECLARED_SPECIFIC,latch under crossbar
+deploy_mid_pin_out,C01L,C02L,12.0,190.0,12.0,JOINT_DECLARED_SPECIFIC,telescoping tubes
+deploy_mid_pin_out,C01L,C03L,15.0,10.0,15.0,JOINT_DECLARED_SPECIFIC,mast in foot
+deploy_mid_pin_out,C01L,GUIDEL,15.0,14.0,15.0,JOINT_DECLARED_SPECIFIC,guide collar on lower tube
+deploy_mid_pin_out,C01L,GUIDE2L,15.0,12.0,15.0,JOINT_DECLARED_SPECIFIC,lower guide collar
+deploy_mid_pin_out,C01L,SHELL1,15.0,1.5,15.0,JOINT_DECLARED_SPECIFIC,mast through shell slot
+deploy_mid_pin_out,C01L,SUPCL,15.0,1.0,15.0,JOINT_DECLARED_SPECIFIC,mast foot support
+deploy_mid_pin_out,C01R,C02R,12.0,190.0,12.0,JOINT_DECLARED_SPECIFIC,telescoping tubes
+deploy_mid_pin_out,C01R,C03R,15.0,10.0,15.0,JOINT_DECLARED_SPECIFIC,mast in foot
+deploy_mid_pin_out,C01R,GUIDER,15.0,14.0,15.0,JOINT_DECLARED_SPECIFIC,guide collar on lower tube
+deploy_mid_pin_out,C01R,GUIDE2R,15.0,12.0,15.0,JOINT_DECLARED_SPECIFIC,lower guide collar
+deploy_mid_pin_out,C01R,SHELL1,15.0,1.5,15.0,JOINT_DECLARED_SPECIFIC,mast through shell slot
+deploy_mid_pin_out,C01R,SUPCR,15.0,1.0,15.0,JOINT_DECLARED_SPECIFIC,mast foot support
+deploy_mid_pin_out,C02L,GUIDEL,12.0,18.0,12.0,JOINT_DECLARED_SPECIFIC,upper tube sliding in guide
+deploy_mid_pin_out,C02L,SHELL1,12.0,1.5,12.0,JOINT_DECLARED_SPECIFIC,upper tube through shell slot
+deploy_mid_pin_out,C02R,GUIDER,12.0,18.0,12.0,JOINT_DECLARED_SPECIFIC,upper tube sliding in guide
+deploy_mid_pin_out,C02R,SHELL1,12.0,1.5,12.0,JOINT_DECLARED_SPECIFIC,upper tube through shell slot
+extended_locked,PINL,PIN_YOKE_L,3.0,6.0,6.0,JOINT_DECLARED_SPECIFIC,yoke on pin head
+extended_locked,PINL,PIN_BOSS_L,16.0,6.0,6.0,JOINT_DECLARED_SPECIFIC,pin in boss bore
+extended_locked,PINR,PIN_YOKE_R,3.0,6.0,6.0,JOINT_DECLARED_SPECIFIC,yoke on pin head
+extended_locked,PINR,PIN_BOSS_R,16.0,6.0,6.0,JOINT_DECLARED_SPECIFIC,pin in boss bore
+extended_locked,PIN_BOSS_L,PIN_YOKE_L,3.0,12.0,12.0,JOINT_DECLARED_SPECIFIC,yoke pull plate on boss face
+extended_locked,PIN_BOSS_R,PIN_YOKE_R,3.0,12.0,12.0,JOINT_DECLARED_SPECIFIC,yoke pull plate on boss face
+extended_locked,DEP_SPOOL,DRSH,14.0,5.0,5.0,JOINT_DECLARED_SPECIFIC,spool on shaft
+extended_locked,DEP_SPOOL,DEP_CABLE2,2.0,12.13,5.46,JOINT_DECLARED_SPECIFIC,cable on spool tangent
+extended_locked,DR1,DRSH,22.0,5.0,5.0,JOINT_DECLARED_SPECIFIC,drum on shaft
+extended_locked,DR1,CAB1,2.0,14.5,2.0,JOINT_DECLARED_SPECIFIC,lift cable on drum tangent
+extended_locked,DR1,CABWRAP,15.0,24.0,24.0,JOINT_DECLARED_SPECIFIC,dead wraps on drum
+extended_locked,DR1,FAST5,14.0,8.0,15.0,JOINT_DECLARED_SPECIFIC,screw envelope at drum
+extended_locked,DR2R,DRSH,3.0,5.0,5.0,JOINT_DECLARED_SPECIFIC,flange on shaft
+extended_locked,DR2R,CABWRAP,3.0,24.0,24.0,JOINT_DECLARED_SPECIFIC,wraps beside flange
+extended_locked,DR2R,FAST5,2.0,8.0,16.0,JOINT_DECLARED_SPECIFIC,screw envelope
+extended_locked,DR2R,BRKARM,2.0,1.0,6.0,JOINT_DECLARED_SPECIFIC,brake arm beside flange
+extended_locked,BRK1,DR2R,1.5,4.0,20.0,JOINT_DECLARED_SPECIFIC,brake shoe on flange
+extended_locked,BRK1,BRKPIV,5.0,3.0,4.0,JOINT_DECLARED_SPECIFIC,brake shoe/arm on pivot pin
+extended_locked,BRK1,BRKARM,5.0,11.0,6.0,JOINT_DECLARED_SPECIFIC,shoe on arm
+extended_locked,DEP_GUIDE,DEP_CABLE,2.0,8.0,4.0,JOINT_DECLARED_SPECIFIC,cable on guide pulley
+extended_locked,DEP_GUIDE,DEP_CABLE2,2.0,8.13,0.96,JOINT_DECLARED_SPECIFIC,cable on guide pulley
+extended_locked,UP_TIE,UP_TIE_STUB_L,10.0,10.0,4.0,JOINT_DECLARED_SPECIFIC,bridge bolted to stub
+extended_locked,UP_TIE,UP_TIE_STUB_R,10.0,10.0,4.0,JOINT_DECLARED_SPECIFIC,bridge bolted to stub
+extended_locked,DEP_ANCHOR,DEP_CABLE,2.0,14.0,3.0,JOINT_DECLARED_SPECIFIC,cable in anchor
+extended_locked,DEP_ANCHOR,UP_TIE,10.0,10.0,6.0,JOINT_DECLARED_SPECIFIC,anchor on tie
+extended_locked,S5_PINDRUM,S5OUT,1.0,5.0,5.0,JOINT_DECLARED_SPECIFIC,drum on S5 shaft
+extended_locked,S5_PINDRUM,S5PIN1,5.0,4.0,4.0,JOINT_DECLARED_SPECIFIC,follower pin beside drum stack
+extended_locked,C07,C04,6.0,7.0,14.0,JOINT_DECLARED_SPECIFIC,latch under crossbar
+extended_locked,C07R,C04,6.0,7.0,14.0,JOINT_DECLARED_SPECIFIC,latch under crossbar
+extended_locked,C01L,C02L,12.0,60.0,12.0,JOINT_DECLARED_SPECIFIC,telescoping tubes
+extended_locked,C01L,C03L,15.0,10.0,15.0,JOINT_DECLARED_SPECIFIC,mast in foot
+extended_locked,C01L,GUIDEL,15.0,14.0,15.0,JOINT_DECLARED_SPECIFIC,guide collar on lower tube
+extended_locked,C01L,PINL,3.5,6.0,6.0,JOINT_DECLARED_SPECIFIC,pin through lower tube wall hole
+extended_locked,C01L,GUIDE2L,15.0,12.0,15.0,JOINT_DECLARED_SPECIFIC,lower guide collar
+extended_locked,C01L,SHELL1,15.0,1.5,15.0,JOINT_DECLARED_SPECIFIC,mast through shell slot
+extended_locked,C01L,SUPCL,15.0,1.0,15.0,JOINT_DECLARED_SPECIFIC,mast foot support
+extended_locked,C01R,C02R,12.0,60.0,12.0,JOINT_DECLARED_SPECIFIC,telescoping tubes
+extended_locked,C01R,C03R,15.0,10.0,15.0,JOINT_DECLARED_SPECIFIC,mast in foot
+extended_locked,C01R,GUIDER,15.0,14.0,15.0,JOINT_DECLARED_SPECIFIC,guide collar on lower tube
+extended_locked,C01R,PINR,3.5,6.0,6.0,JOINT_DECLARED_SPECIFIC,pin through lower tube wall hole
+extended_locked,C01R,GUIDE2R,15.0,12.0,15.0,JOINT_DECLARED_SPECIFIC,lower guide collar
+extended_locked,C01R,SHELL1,15.0,1.5,15.0,JOINT_DECLARED_SPECIFIC,mast through shell slot
+extended_locked,C01R,SUPCR,15.0,1.0,15.0,JOINT_DECLARED_SPECIFIC,mast foot support
+extended_locked,C02L,GUIDEL,12.0,18.0,12.0,JOINT_DECLARED_SPECIFIC,upper tube sliding in guide
+extended_locked,C02L,PINL,2.0,6.0,6.0,JOINT_DECLARED_SPECIFIC,pin engages upper tube wall hole when locked
+extended_locked,C02R,GUIDER,12.0,18.0,12.0,JOINT_DECLARED_SPECIFIC,upper tube sliding in guide
+extended_locked,C02R,PINR,2.0,6.0,6.0,JOINT_DECLARED_SPECIFIC,pin engages upper tube wall hole when locked
+lift_frame_plus80_pin_out,PINL,PIN_YOKE_L,3.0,6.0,6.0,JOINT_DECLARED_SPECIFIC,yoke on pin head
+lift_frame_plus80_pin_out,PINL,PIN_BOSS_L,14.0,6.0,6.0,JOINT_DECLARED_SPECIFIC,pin in boss bore
+lift_frame_plus80_pin_out,PINR,PIN_YOKE_R,3.0,6.0,6.0,JOINT_DECLARED_SPECIFIC,yoke on pin head
+lift_frame_plus80_pin_out,PINR,PIN_BOSS_R,14.0,6.0,6.0,JOINT_DECLARED_SPECIFIC,pin in boss bore
+lift_frame_plus80_pin_out,DEP_SPOOL,DRSH,14.0,5.0,5.0,JOINT_DECLARED_SPECIFIC,spool on shaft
+lift_frame_plus80_pin_out,DEP_SPOOL,DEP_CABLE2,2.0,12.13,5.46,JOINT_DECLARED_SPECIFIC,cable on spool tangent
+lift_frame_plus80_pin_out,DR1,DRSH,22.0,5.0,5.0,JOINT_DECLARED_SPECIFIC,drum on shaft
+lift_frame_plus80_pin_out,DR1,CAB1,2.0,14.5,2.0,JOINT_DECLARED_SPECIFIC,lift cable on drum tangent
+lift_frame_plus80_pin_out,DR1,CABWRAP,15.0,24.0,24.0,JOINT_DECLARED_SPECIFIC,dead wraps on drum
+lift_frame_plus80_pin_out,DR1,FAST5,14.0,8.0,15.0,JOINT_DECLARED_SPECIFIC,screw envelope at drum
+lift_frame_plus80_pin_out,DR2R,DRSH,3.0,5.0,5.0,JOINT_DECLARED_SPECIFIC,flange on shaft
+lift_frame_plus80_pin_out,DR2R,CABWRAP,3.0,24.0,24.0,JOINT_DECLARED_SPECIFIC,wraps beside flange
+lift_frame_plus80_pin_out,DR2R,FAST5,2.0,8.0,16.0,JOINT_DECLARED_SPECIFIC,screw envelope
+lift_frame_plus80_pin_out,DR2R,BRKARM,2.0,1.0,6.0,JOINT_DECLARED_SPECIFIC,brake arm beside flange
+lift_frame_plus80_pin_out,BRK1,DR2R,1.5,4.0,20.0,JOINT_DECLARED_SPECIFIC,brake shoe on flange
+lift_frame_plus80_pin_out,BRK1,BRKPIV,5.0,3.0,4.0,JOINT_DECLARED_SPECIFIC,brake shoe/arm on pivot pin
+lift_frame_plus80_pin_out,BRK1,BRKARM,5.0,11.0,6.0,JOINT_DECLARED_SPECIFIC,shoe on arm
+lift_frame_plus80_pin_out,DEP_GUIDE,DEP_CABLE,2.0,8.0,4.0,JOINT_DECLARED_SPECIFIC,cable on guide pulley
+lift_frame_plus80_pin_out,DEP_GUIDE,DEP_CABLE2,2.0,8.13,0.96,JOINT_DECLARED_SPECIFIC,cable on guide pulley
+lift_frame_plus80_pin_out,UP_TIE,UP_TIE_STUB_L,10.0,10.0,4.0,JOINT_DECLARED_SPECIFIC,bridge bolted to stub
+lift_frame_plus80_pin_out,UP_TIE,UP_TIE_STUB_R,10.0,10.0,4.0,JOINT_DECLARED_SPECIFIC,bridge bolted to stub
+lift_frame_plus80_pin_out,DEP_ANCHOR,DEP_CABLE,2.0,14.0,3.0,JOINT_DECLARED_SPECIFIC,cable in anchor
+lift_frame_plus80_pin_out,DEP_ANCHOR,UP_TIE,10.0,10.0,6.0,JOINT_DECLARED_SPECIFIC,anchor on tie
+lift_frame_plus80_pin_out,S5_PINDRUM,S5OUT,1.0,5.0,5.0,JOINT_DECLARED_SPECIFIC,drum on S5 shaft
+lift_frame_plus80_pin_out,S5_PINDRUM,S5PIN1,5.0,4.0,4.0,JOINT_DECLARED_SPECIFIC,follower pin beside drum stack
+lift_frame_plus80_pin_out,C07,C04,6.0,7.0,14.0,JOINT_DECLARED_SPECIFIC,latch under crossbar
+lift_frame_plus80_pin_out,C07R,C04,6.0,7.0,14.0,JOINT_DECLARED_SPECIFIC,latch under crossbar
+lift_frame_plus80_pin_out,C01L,C02L,12.0,140.0,12.0,JOINT_DECLARED_SPECIFIC,telescoping tubes
+lift_frame_plus80_pin_out,C01L,C03L,15.0,10.0,15.0,JOINT_DECLARED_SPECIFIC,mast in foot
+lift_frame_plus80_pin_out,C01L,GUIDEL,15.0,14.0,15.0,JOINT_DECLARED_SPECIFIC,guide collar on lower tube
+lift_frame_plus80_pin_out,C01L,GUIDE2L,15.0,12.0,15.0,JOINT_DECLARED_SPECIFIC,lower guide collar
+lift_frame_plus80_pin_out,C01L,SHELL1,15.0,1.5,15.0,JOINT_DECLARED_SPECIFIC,mast through shell slot
+lift_frame_plus80_pin_out,C01L,SUPCL,15.0,1.0,15.0,JOINT_DECLARED_SPECIFIC,mast foot support
+lift_frame_plus80_pin_out,C01R,C02R,12.0,140.0,12.0,JOINT_DECLARED_SPECIFIC,telescoping tubes
+lift_frame_plus80_pin_out,C01R,C03R,15.0,10.0,15.0,JOINT_DECLARED_SPECIFIC,mast in foot
+lift_frame_plus80_pin_out,C01R,GUIDER,15.0,14.0,15.0,JOINT_DECLARED_SPECIFIC,guide collar on lower tube
+lift_frame_plus80_pin_out,C01R,GUIDE2R,15.0,12.0,15.0,JOINT_DECLARED_SPECIFIC,lower guide collar
+lift_frame_plus80_pin_out,C01R,SHELL1,15.0,1.5,15.0,JOINT_DECLARED_SPECIFIC,mast through shell slot
+lift_frame_plus80_pin_out,C01R,SUPCR,15.0,1.0,15.0,JOINT_DECLARED_SPECIFIC,mast foot support
+lift_frame_plus80_pin_out,C02L,GUIDEL,12.0,18.0,12.0,JOINT_DECLARED_SPECIFIC,upper tube sliding in guide
+lift_frame_plus80_pin_out,C02L,SHELL1,12.0,1.5,12.0,JOINT_DECLARED_SPECIFIC,upper tube through shell slot
+lift_frame_plus80_pin_out,C02R,GUIDER,12.0,18.0,12.0,JOINT_DECLARED_SPECIFIC,upper tube sliding in guide
+lift_frame_plus80_pin_out,C02R,SHELL1,12.0,1.5,12.0,JOINT_DECLARED_SPECIFIC,upper tube through shell slot
+lowered_extended_locked,PINL,PIN_YOKE_L,3.0,6.0,6.0,JOINT_DECLARED_SPECIFIC,yoke on pin head
+lowered_extended_locked,PINL,PIN_BOSS_L,16.0,6.0,6.0,JOINT_DECLARED_SPECIFIC,pin in boss bore
+lowered_extended_locked,PINR,PIN_YOKE_R,3.0,6.0,6.0,JOINT_DECLARED_SPECIFIC,yoke on pin head
+lowered_extended_locked,PINR,PIN_BOSS_R,16.0,6.0,6.0,JOINT_DECLARED_SPECIFIC,pin in boss bore
+lowered_extended_locked,PIN_BOSS_L,PIN_YOKE_L,3.0,12.0,12.0,JOINT_DECLARED_SPECIFIC,yoke pull plate on boss face
+lowered_extended_locked,PIN_BOSS_R,PIN_YOKE_R,3.0,12.0,12.0,JOINT_DECLARED_SPECIFIC,yoke pull plate on boss face
+lowered_extended_locked,DEP_SPOOL,DRSH,14.0,5.0,5.0,JOINT_DECLARED_SPECIFIC,spool on shaft
+lowered_extended_locked,DEP_SPOOL,DEP_CABLE2,2.0,12.13,5.46,JOINT_DECLARED_SPECIFIC,cable on spool tangent
+lowered_extended_locked,DR1,DRSH,22.0,5.0,5.0,JOINT_DECLARED_SPECIFIC,drum on shaft
+lowered_extended_locked,DR1,CAB1,2.0,14.5,2.0,JOINT_DECLARED_SPECIFIC,lift cable on drum tangent
+lowered_extended_locked,DR1,CABWRAP,15.0,24.0,24.0,JOINT_DECLARED_SPECIFIC,dead wraps on drum
+lowered_extended_locked,DR1,FAST5,14.0,8.0,15.0,JOINT_DECLARED_SPECIFIC,screw envelope at drum
+lowered_extended_locked,DR2R,DRSH,3.0,5.0,5.0,JOINT_DECLARED_SPECIFIC,flange on shaft
+lowered_extended_locked,DR2R,CABWRAP,3.0,24.0,24.0,JOINT_DECLARED_SPECIFIC,wraps beside flange
+lowered_extended_locked,DR2R,FAST5,2.0,8.0,16.0,JOINT_DECLARED_SPECIFIC,screw envelope
+lowered_extended_locked,DR2R,BRKARM,2.0,1.0,6.0,JOINT_DECLARED_SPECIFIC,brake arm beside flange
+lowered_extended_locked,BRK1,DR2R,1.5,4.0,20.0,JOINT_DECLARED_SPECIFIC,brake shoe on flange
+lowered_extended_locked,BRK1,BRKPIV,5.0,3.0,4.0,JOINT_DECLARED_SPECIFIC,brake shoe/arm on pivot pin
+lowered_extended_locked,BRK1,BRKARM,5.0,11.0,6.0,JOINT_DECLARED_SPECIFIC,shoe on arm
+lowered_extended_locked,DEP_GUIDE,DEP_CABLE,2.0,8.0,4.0,JOINT_DECLARED_SPECIFIC,cable on guide pulley
+lowered_extended_locked,DEP_GUIDE,DEP_CABLE2,2.0,8.13,0.96,JOINT_DECLARED_SPECIFIC,cable on guide pulley
+lowered_extended_locked,UP_TIE,UP_TIE_STUB_L,10.0,10.0,4.0,JOINT_DECLARED_SPECIFIC,bridge bolted to stub
+lowered_extended_locked,UP_TIE,UP_TIE_STUB_R,10.0,10.0,4.0,JOINT_DECLARED_SPECIFIC,bridge bolted to stub
+lowered_extended_locked,DEP_ANCHOR,DEP_CABLE,2.0,14.0,3.0,JOINT_DECLARED_SPECIFIC,cable in anchor
+lowered_extended_locked,DEP_ANCHOR,UP_TIE,10.0,10.0,6.0,JOINT_DECLARED_SPECIFIC,anchor on tie
+lowered_extended_locked,S5_PINDRUM,S5OUT,1.0,5.0,5.0,JOINT_DECLARED_SPECIFIC,drum on S5 shaft
+lowered_extended_locked,S5_PINDRUM,S5PIN1,5.0,4.0,4.0,JOINT_DECLARED_SPECIFIC,follower pin beside drum stack
+lowered_extended_locked,C07,C04,6.0,7.0,14.0,JOINT_DECLARED_SPECIFIC,latch under crossbar
+lowered_extended_locked,C07R,C04,6.0,7.0,14.0,JOINT_DECLARED_SPECIFIC,latch under crossbar
+lowered_extended_locked,C01L,C02L,12.0,60.0,12.0,JOINT_DECLARED_SPECIFIC,telescoping tubes
+lowered_extended_locked,C01L,C03L,15.0,10.0,15.0,JOINT_DECLARED_SPECIFIC,mast in foot
+lowered_extended_locked,C01L,GUIDEL,15.0,14.0,15.0,JOINT_DECLARED_SPECIFIC,guide collar on lower tube
+lowered_extended_locked,C01L,PINL,3.5,6.0,6.0,JOINT_DECLARED_SPECIFIC,pin through lower tube wall hole
+lowered_extended_locked,C01L,GUIDE2L,15.0,12.0,15.0,JOINT_DECLARED_SPECIFIC,lower guide collar
+lowered_extended_locked,C01L,SHELL1,15.0,1.5,15.0,JOINT_DECLARED_SPECIFIC,mast through shell slot
+lowered_extended_locked,C01L,SUPCL,15.0,1.0,15.0,JOINT_DECLARED_SPECIFIC,mast foot support
+lowered_extended_locked,C01R,C02R,12.0,60.0,12.0,JOINT_DECLARED_SPECIFIC,telescoping tubes
+lowered_extended_locked,C01R,C03R,15.0,10.0,15.0,JOINT_DECLARED_SPECIFIC,mast in foot
+lowered_extended_locked,C01R,GUIDER,15.0,14.0,15.0,JOINT_DECLARED_SPECIFIC,guide collar on lower tube
+lowered_extended_locked,C01R,PINR,3.5,6.0,6.0,JOINT_DECLARED_SPECIFIC,pin through lower tube wall hole
+lowered_extended_locked,C01R,GUIDE2R,15.0,12.0,15.0,JOINT_DECLARED_SPECIFIC,lower guide collar
+lowered_extended_locked,C01R,SHELL1,15.0,1.5,15.0,JOINT_DECLARED_SPECIFIC,mast through shell slot
+lowered_extended_locked,C01R,SUPCR,15.0,1.0,15.0,JOINT_DECLARED_SPECIFIC,mast foot support
+lowered_extended_locked,C02L,GUIDEL,12.0,18.0,12.0,JOINT_DECLARED_SPECIFIC,upper tube sliding in guide
+lowered_extended_locked,C02L,PINL,2.0,6.0,6.0,JOINT_DECLARED_SPECIFIC,pin engages upper tube wall hole when locked
+lowered_extended_locked,C02R,GUIDER,12.0,18.0,12.0,JOINT_DECLARED_SPECIFIC,upper tube sliding in guide
+lowered_extended_locked,C02R,PINR,2.0,6.0,6.0,JOINT_DECLARED_SPECIFIC,pin engages upper tube wall hole when locked
+stowed_locked,DEP_CABLE_DIAG,SHELL1,,,,JOINT_DECLARED_SPECIFIC,deploy cable through SHELL1 slot x-16 z-124 grommet (AABB ignores holes)
+extended_locked,DEP_CABLE_DIAG,SHELL1,,,,JOINT_DECLARED_SPECIFIC,deploy cable through SHELL1 slot x-16 z-124 grommet (AABB ignores holes)
+lift_frame_plus80_pin_out,DEP_CABLE_DIAG,SHELL1,,,,JOINT_DECLARED_SPECIFIC,deploy cable through SHELL1 slot x-16 z-124 grommet (AABB ignores holes)

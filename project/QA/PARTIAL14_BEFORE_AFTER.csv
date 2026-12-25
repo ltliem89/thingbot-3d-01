@@ -1,0 +1,16 @@
+metric,unit,partial13,partial14,delta,source_partial13,source_partial14,status,note
+version,-,R4-partial-13-climb-v3-candidate,R4-partial-14-mass-caster-composite-climb-candidate,,staging partial13,merge-partial14,PARTIAL/DRAFT,Mot ban ung vien hien hanh; partial-10/12/13 khong ghi de
+parts,count,307,307,0,part_map partial13,model mass-caster-v2,PASS-SO,21 chi tiet thay doi trong delta
+mass tray0 estimate,g,2414.73 FAIL chua offset,2364.73 coupon-gated,-50.0,spec partial13,model mass-caster-v2 QA wave7,BLOCKED,Chua coupon/can; chua dat offset van FAIL
+mass +8 balls,g,2436.33,2386.33,-50.0,spec partial13,mass-caster-v2,BLOCKED,Gia dinh bong 2.7g; dinh nghia BTC BLOCKED
+CG estimate,mm,-4.61/140.35/-25.82,-4.24/138.83/-24.40,,spec partial13,model partial14,BLOCKED,Chua can 4 diem
+caster tray0,%,28.14,29.04,+0.90,spec partial13,QA wave7 tinh lai,BLOCKED,PASS giay coupon-gated
+caster tray8,%,28.28,29.17,+0.89,spec partial13,QA wave7,BLOCKED,Gia dinh bong
+print STL bodies,count,165 (40 tierB envelope),174 (49 composite/climb than in),+9,PRINT/STL partial13,composite-climb-stl,BLOCKED,"Insert chua ban ve, mating provisional"
+MAKE reference STL,count,0,8,+8,-,composite-climb-stl,BLOCKED,POM tien/thep cat tham chieu
+climb coupons,count,0 STL,7 STL 1 mat,+7,-,composite-climb-stl,BLOCKED,CP-LATCH-01 gia dinh
+bed layout print-only,pos/plates,103/9,152/9,+49,BED_LAYOUT partial13,layout dot7 + mass moi,BLOCKED,0 overlap/outside; chua slicer
+filament/hours estimate,g/h,~924/27.7 stale,913.6/27.39,,composite report,tinh lai QA wave7,BLOCKED,"Uoc tren gom insert, chua slicer"
+spec rows,count,419,423,+4,spec partial13,spec partial14,BLOCKED,"{'PARTIAL/DRAFT': 1, 'PASS-SO': 157, 'BLOCKED': 264, 'FAIL': 1}"
+STEP solids,count,307x2,307x2,0,STEP partial13,STEP partial14,PASS-SO,Faceted
+TRAVERSE/Nuoc,-,locked,"locked hard, Dat only",,control,climb-v3.1,FAIL,FAIL truyen dong doc xa

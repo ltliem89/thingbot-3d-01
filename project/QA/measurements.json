@@ -1,0 +1,689 @@
+{
+  "_meta": {
+    "provenance": "Tom tat tu DATA/measurements.json + DATA/test_matrix.csv; khong bi a so do",
+    "status_overall": "BLOCKED",
+    "rule_snapshot": "2026-12-08",
+    "generated": "2026-12-24/25 HG1 R4 G0/QA"
+  },
+  "counts": {
+    "measurement_groups": 34,
+    "null_leaf_fields_in_source": 222,
+    "total_leaf_fields_in_source": 229,
+    "groups_fully_null": 34
+  },
+  "measurement_groups": {
+    "BTC_latest_rule_confirmation": {
+      "status": "BLOCKED",
+      "fields": [
+        "date",
+        "evidence",
+        "instrument",
+        "uncertainty",
+        "unit",
+        "value"
+      ],
+      "null_fields": [
+        "date",
+        "evidence",
+        "instrument",
+        "uncertainty",
+        "unit",
+        "value"
+      ]
+    },
+    "GT2_actual_profile_belt_rating_tension": {
+      "status": "BLOCKED",
+      "fields": [
+        "date",
+        "evidence",
+        "instrument",
+        "uncertainty",
+        "unit",
+        "value"
+      ],
+      "null_fields": [
+        "date",
+        "evidence",
+        "instrument",
+        "uncertainty",
+        "unit",
+        "value"
+      ]
+    },
+    "PETG_TPU_material_strength_print_direction": {
+      "status": "BLOCKED",
+      "fields": [
+        "date",
+        "evidence",
+        "instrument",
+        "uncertainty",
+        "unit",
+        "value"
+      ],
+      "null_fields": [
+        "date",
+        "evidence",
+        "instrument",
+        "uncertainty",
+        "unit",
+        "value"
+      ]
+    },
+    "PS2_latency_timeout_ms": {
+      "status": "BLOCKED",
+      "fields": [
+        "date",
+        "evidence",
+        "instrument",
+        "uncertainty",
+        "unit",
+        "value"
+      ],
+      "null_fields": [
+        "date",
+        "evidence",
+        "instrument",
+        "uncertainty",
+        "unit",
+        "value"
+      ]
+    },
+    "TT_gear_ratio_each": {
+      "status": "BLOCKED",
+      "fields": [
+        "date",
+        "evidence",
+        "instrument",
+        "uncertainty",
+        "unit",
+        "value"
+      ],
+      "null_fields": [
+        "date",
+        "evidence",
+        "instrument",
+        "uncertainty",
+        "unit",
+        "value"
+      ]
+    },
+    "TT_loaded_torque_rpm_current_each": {
+      "status": "BLOCKED",
+      "fields": [
+        "date",
+        "evidence",
+        "instrument",
+        "uncertainty",
+        "unit",
+        "value"
+      ],
+      "null_fields": [
+        "date",
+        "evidence",
+        "instrument",
+        "uncertainty",
+        "unit",
+        "value"
+      ]
+    },
+    "TT_model_M1_M2_M3_M4": {
+      "status": "BLOCKED",
+      "fields": [
+        "date",
+        "evidence",
+        "instrument",
+        "uncertainty",
+        "unit",
+        "value"
+      ],
+      "null_fields": [
+        "date",
+        "evidence",
+        "instrument",
+        "uncertainty",
+        "unit",
+        "value"
+      ]
+    },
+    "TT_rated_voltage": {
+      "status": "BLOCKED",
+      "fields": [
+        "date",
+        "evidence",
+        "instrument",
+        "uncertainty",
+        "unit",
+        "value"
+      ],
+      "null_fields": [
+        "date",
+        "evidence",
+        "instrument",
+        "uncertainty",
+        "unit",
+        "value"
+      ]
+    },
+    "ThingBot_version_pinout_rail_voltage_current_limit": {
+      "status": "BLOCKED",
+      "fields": [
+        "date",
+        "evidence",
+        "instrument",
+        "uncertainty",
+        "unit",
+        "value"
+      ],
+      "null_fields": [
+        "date",
+        "evidence",
+        "instrument",
+        "uncertainty",
+        "unit",
+        "value"
+      ]
+    },
+    "ball_diameter_mass_compression_restitution": {
+      "status": "BLOCKED",
+      "fields": [
+        "date",
+        "evidence",
+        "instrument",
+        "uncertainty",
+        "unit",
+        "value"
+      ],
+      "null_fields": [
+        "date",
+        "evidence",
+        "instrument",
+        "uncertainty",
+        "unit",
+        "value"
+      ]
+    },
+    "bar_diameter_profile_height": {
+      "status": "BLOCKED",
+      "fields": [
+        "date",
+        "evidence",
+        "instrument",
+        "uncertainty",
+        "unit",
+        "value"
+      ],
+      "null_fields": [
+        "date",
+        "evidence",
+        "instrument",
+        "uncertainty",
+        "unit",
+        "value"
+      ]
+    },
+    "bar_rolling_resistance": {
+      "status": "BLOCKED",
+      "fields": [
+        "date",
+        "evidence",
+        "instrument",
+        "uncertainty",
+        "unit",
+        "value"
+      ],
+      "null_fields": [
+        "date",
+        "evidence",
+        "instrument",
+        "uncertainty",
+        "unit",
+        "value"
+      ]
+    },
+    "board_bbox_connector_clearance": {
+      "status": "BLOCKED",
+      "fields": [
+        "date",
+        "evidence",
+        "instrument",
+        "uncertainty",
+        "unit",
+        "value"
+      ],
+      "null_fields": [
+        "date",
+        "evidence",
+        "instrument",
+        "uncertainty",
+        "unit",
+        "value"
+      ]
+    },
+    "cell_model_capacity_current_limit_internal_resistance": {
+      "status": "BLOCKED",
+      "fields": [
+        "date",
+        "evidence",
+        "instrument",
+        "uncertainty",
+        "unit",
+        "value"
+      ],
+      "null_fields": [
+        "date",
+        "evidence",
+        "instrument",
+        "uncertainty",
+        "unit",
+        "value"
+      ]
+    },
+    "fastener_grade_and_thread_engagement": {
+      "status": "BLOCKED",
+      "fields": [
+        "date",
+        "evidence",
+        "instrument",
+        "uncertainty",
+        "unit",
+        "value"
+      ],
+      "null_fields": [
+        "date",
+        "evidence",
+        "instrument",
+        "uncertainty",
+        "unit",
+        "value"
+      ]
+    },
+    "flag_hole_actual_mm": {
+      "status": "BLOCKED",
+      "fields": [
+        "date",
+        "evidence",
+        "instrument",
+        "uncertainty",
+        "unit",
+        "value"
+      ],
+      "null_fields": [
+        "date",
+        "evidence",
+        "instrument",
+        "uncertainty",
+        "unit",
+        "value"
+      ]
+    },
+    "foam_force_vs_compression": {
+      "status": "BLOCKED",
+      "fields": [
+        "date",
+        "evidence",
+        "instrument",
+        "uncertainty",
+        "unit",
+        "value"
+      ],
+      "null_fields": [
+        "date",
+        "evidence",
+        "instrument",
+        "uncertainty",
+        "unit",
+        "value"
+      ]
+    },
+    "full_mass_CG_inertia": {
+      "status": "BLOCKED",
+      "fields": [
+        "date",
+        "evidence",
+        "instrument",
+        "uncertainty",
+        "unit",
+        "value"
+      ],
+      "null_fields": [
+        "date",
+        "evidence",
+        "instrument",
+        "uncertainty",
+        "unit",
+        "value"
+      ]
+    },
+    "gear_backlash_mm": {
+      "status": "BLOCKED",
+      "fields": [
+        "date",
+        "evidence",
+        "instrument",
+        "uncertainty",
+        "unit",
+        "value"
+      ],
+      "null_fields": [
+        "date",
+        "evidence",
+        "instrument",
+        "uncertainty",
+        "unit",
+        "value"
+      ]
+    },
+    "holder_bbox_and_mount": {
+      "status": "BLOCKED",
+      "fields": [
+        "date",
+        "evidence",
+        "instrument",
+        "uncertainty",
+        "unit",
+        "value"
+      ],
+      "null_fields": [
+        "date",
+        "evidence",
+        "instrument",
+        "uncertainty",
+        "unit",
+        "value"
+      ]
+    },
+    "mountain_groove_exact_geometry_and_position": {
+      "status": "BLOCKED",
+      "fields": [
+        "date",
+        "evidence",
+        "instrument",
+        "uncertainty",
+        "unit",
+        "value"
+      ],
+      "null_fields": [
+        "date",
+        "evidence",
+        "instrument",
+        "uncertainty",
+        "unit",
+        "value"
+      ]
+    },
+    "mounting_print_coupon_fit": {
+      "status": "BLOCKED",
+      "fields": [
+        "date",
+        "evidence",
+        "instrument",
+        "uncertainty",
+        "unit",
+        "value"
+      ],
+      "null_fields": [
+        "date",
+        "evidence",
+        "instrument",
+        "uncertainty",
+        "unit",
+        "value"
+      ]
+    },
+    "mu_ball_PET_foam": {
+      "status": "BLOCKED",
+      "fields": [
+        "date",
+        "evidence",
+        "instrument",
+        "uncertainty",
+        "unit",
+        "value"
+      ],
+      "null_fields": [
+        "date",
+        "evidence",
+        "instrument",
+        "uncertainty",
+        "unit",
+        "value"
+      ]
+    },
+    "mu_floor_long_lat_rolling": {
+      "status": "BLOCKED",
+      "fields": [
+        "date",
+        "evidence",
+        "instrument",
+        "uncertainty",
+        "unit",
+        "value"
+      ],
+      "null_fields": [
+        "date",
+        "evidence",
+        "instrument",
+        "uncertainty",
+        "unit",
+        "value"
+      ]
+    },
+    "receiver_bbox": {
+      "status": "BLOCKED",
+      "fields": [
+        "date",
+        "evidence",
+        "instrument",
+        "uncertainty",
+        "unit",
+        "value"
+      ],
+      "null_fields": [
+        "date",
+        "evidence",
+        "instrument",
+        "uncertainty",
+        "unit",
+        "value"
+      ]
+    },
+    "rope_WLL_and_pulley_rating": {
+      "status": "BLOCKED",
+      "fields": [
+        "date",
+        "evidence",
+        "instrument",
+        "uncertainty",
+        "unit",
+        "value"
+      ],
+      "null_fields": [
+        "date",
+        "evidence",
+        "instrument",
+        "uncertainty",
+        "unit",
+        "value"
+      ]
+    },
+    "servo_SG90_MG996R_dimensions_ear_pitch": {
+      "status": "BLOCKED",
+      "fields": [
+        "date",
+        "evidence",
+        "instrument",
+        "uncertainty",
+        "unit",
+        "value"
+      ],
+      "null_fields": [
+        "date",
+        "evidence",
+        "instrument",
+        "uncertainty",
+        "unit",
+        "value"
+      ]
+    },
+    "servo_loaded_angle_torque_current": {
+      "status": "BLOCKED",
+      "fields": [
+        "date",
+        "evidence",
+        "instrument",
+        "uncertainty",
+        "unit",
+        "value"
+      ],
+      "null_fields": [
+        "date",
+        "evidence",
+        "instrument",
+        "uncertainty",
+        "unit",
+        "value"
+      ]
+    },
+    "shaft_material_grade": {
+      "status": "BLOCKED",
+      "fields": [
+        "date",
+        "evidence",
+        "instrument",
+        "uncertainty",
+        "unit",
+        "value"
+      ],
+      "null_fields": [
+        "date",
+        "evidence",
+        "instrument",
+        "uncertainty",
+        "unit",
+        "value"
+      ]
+    },
+    "wheel_loaded_rolling_radius_mm": {
+      "status": "BLOCKED",
+      "fields": [
+        "date",
+        "evidence",
+        "instrument",
+        "uncertainty",
+        "unit",
+        "value"
+      ],
+      "null_fields": [
+        "date",
+        "evidence",
+        "instrument",
+        "uncertainty",
+        "unit",
+        "value"
+      ]
+    },
+    "wheel_mass_each_g": {
+      "status": "BLOCKED",
+      "fields": [
+        "date",
+        "evidence",
+        "instrument",
+        "uncertainty",
+        "unit",
+        "value"
+      ],
+      "null_fields": [
+        "date",
+        "evidence",
+        "instrument",
+        "uncertainty",
+        "unit",
+        "value"
+      ]
+    },
+    "wheel_roller_angle_deg": {
+      "status": "BLOCKED",
+      "fields": [
+        "date",
+        "evidence",
+        "instrument",
+        "uncertainty",
+        "unit",
+        "value"
+      ],
+      "null_fields": [
+        "date",
+        "evidence",
+        "instrument",
+        "uncertainty",
+        "unit",
+        "value"
+      ]
+    },
+    "wheel_runout_mm": {
+      "status": "BLOCKED",
+      "fields": [
+        "date",
+        "evidence",
+        "instrument",
+        "uncertainty",
+        "unit",
+        "value"
+      ],
+      "null_fields": [
+        "date",
+        "evidence",
+        "instrument",
+        "uncertainty",
+        "unit",
+        "value"
+      ]
+    },
+    "wheel_socket_profile_depth_left_right": {
+      "status": "BLOCKED",
+      "fields": [
+        "date",
+        "evidence",
+        "instrument",
+        "uncertainty",
+        "unit",
+        "value"
+      ],
+      "null_fields": [
+        "date",
+        "evidence",
+        "instrument",
+        "uncertainty",
+        "unit",
+        "value"
+      ]
+    }
+  },
+  "baseline_hub_fields": {
+    "status": "BLOCKED",
+    "null_leaf_fields": 18,
+    "non_null_design_or_baseline": {
+      "internal_shaft_design_mm": 5,
+      "wheel_envelope": {
+        "count": 4,
+        "diameter_mm": 60,
+        "width_mm": 31
+      },
+      "units": "mm"
+    },
+    "note": "Truc 5mm la lua chon thiet ke noi bo, khong phai lo banh that; bao banh 60x31 la baseline, chua do socket/hub/mass/radius tai"
+  },
+  "blocked_themes": [
+    "BTC latest rule confirmation",
+    "ThingBot pinout/rail/current + board/receiver bbox",
+    "TT model/gear ratio/loaded torque-rpm-current/rated voltage + hub/socket profile",
+    "servo dimensions/ear pitch + loaded angle/torque/current",
+    "cell model/capacity/current/IR + holder",
+    "field: bar diameter/profile/height/rolling, mountain groove geometry, flag hole",
+    "ball diameter/mass/compression/restitution, foam force, mu floor/ball",
+    "GT2 profile/rating/tension, gear backlash, rope WLL/pulley rating, shaft/fastener grade",
+    "full mass/CG/inertia, wheel mass/runout/roller angle/loaded radius",
+    "PS2 latency/timeout, material strength/print direction, print coupon fit"
+  ],
+  "requirement": "null means unmeasured; fill value/unit/instrument/date/uncertainty/evidence; no production adapter until measured"
+}

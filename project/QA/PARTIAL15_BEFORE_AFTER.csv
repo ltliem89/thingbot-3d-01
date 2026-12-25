@@ -1,0 +1,14 @@
+metric,unit,partial14,partial15,delta,source_partial14,source_partial15,status,note
+version,-,R4-partial-14-mass-caster-composite-climb-candidate,R4-partial-15-insert-offset-candidate,,staging partial14,merge-partial15,PARTIAL/DRAFT,Mot ban ung vien; partial-10/12/13/14 khong ghi de
+parts/mass/caster,count/g/%,307 / 2364.73 coupon-gated / 29.04-29.17,307 / 2364.73 coupon-gated / 29.04-29.17,0,spec partial14,model partial15,BLOCKED,Chua coupon/can; chua offset 2414.73 FAIL
+insert drawings,rows,missing,"62/62 parent, 101 rows/136 pcs, 33 DXF, 81 STL ref",+101,QA partial14,insert-drawings QA wave9,BLOCKED,"101/101 provisional, mating chua do"
+offset STL,parts,envelope,11 real STL + 9 coupons,+11,QA partial14,offset-stl QA wave9,BLOCKED,5 FAIL goc chi dong khi coupon dat
+box STL PRINT/STL,count,19,0,-19,QA partial14,audit merge15,PASS-SO,"TB1 offset, SUPTB gusset hole"
+C03 verdict,-,PASS-SO mass,BLOCKED-cau-thanh 6.38+3.02=9.40 uoc,,offset manifest,QA wave9,BLOCKED,Can insert + CP-C03
+mass_est definition,g,C05 16.90+2.9 ambiguous,C05 total16.90=14+2.9; WP2 total9.63=8.83+0.8,,offset report,QA wave9,PASS-SO,Cam cong trung
+RATCH1 steel,g,~29 manifest,26.7,-2.3 correction,offset manifest,QA wave9,FAIL,"Thep FAIL mass, dung alu"
+PADCL mapping,ids,grouped key,PADCL1..8 -> 8 part IDs,,insert register,QA wave9,PASS-SO,PADCL1_8_MAPPING.csv
+bed layout,pos/plates,152/9,160/10,+8/+1,layout partial14,layout partial15,BLOCKED,F01/WP2/C03 plate10; chua slicer
+filament/hours,g/h,913.6/27.39,970.5/29.18,,merge14,merge15,BLOCKED,Uoc chua slicer
+spec rows,count,423,427,+4,spec partial14,spec partial15,BLOCKED,"{'PARTIAL/DRAFT': 1, 'PASS-SO': 158, 'BLOCKED': 267, 'FAIL': 1}"
+TRAVERSE/Nuoc,-,locked FAIL,locked FAIL Dat only,,control,climb-v3.1,FAIL,FAIL truyen dong doc xa

@@ -1,0 +1,9 @@
+yeu_cau_liem,trang_thai,bang_chung_qa_tu_kiem,viec_go_chan
+Ban in 3D hoan thanh dung tuong tac thuc te,FAIL,"671 file/ZIP sach; 302 STL mesh 0/0/0; 0 hop 12 tam giac PRINT/STL; layout 160/10 0 overlap khe 4.0mm; nhung lo mating provisional + CP-LATCH gia dinh + chua slicer/coupon that","Do kit/xa + in coupon giao dien theo gate"
+Dung luat choi,BLOCKED,"So luong 4TT/5servo/2x18650/1 ThingBot/1 PS2 trong model; spec 427 PASS-SO158 FAIL1 BLOCKED267; chua Luat V4/phieu 24/BTC","Luat V4 goc + phieu 24 muc + BTC xac nhan"
+Cong suat thu bong va tha bong cao nhat,BLOCKED,"M3 48:20 giay 0.226 m/s; S3 pocket 45mm tren giay; SIM 52/52 SIM_UNCALIBRATED; chua bench tai/pin thap/dong/ket","Bench M3 48:20 + S3 mot bong tren kit that"
+Chien thuat thuc hien tot,BLOCKED,"Ke hoach 2 vong + co + leo Dat; TRAVERSE/Nuoc FAIL khoa cung; chua nguyen mau/tran tap","Nguyen mau + tran tap do thoi gian"
+Uu the thu bong toc do di chuyen,BLOCKED,"Chua bench/do san; ARENA cu FAIL-SIM khong phai diem that","Bench + san that"
+Trong luong robot,PASS-SO uoc/BLOCKED that,"Tu cong 2364.73g coupon-gated chua can; chua offset 2414.73 FAIL; 150 provisional 759.0g 32.1%; caster uoc 29.04/29.17%","Coupon + can tung muc + can 4 diem"
+Tinh nang hoat dong tot de dieu khien,PASS-SO logic/BLOCKED bench,"Control 18/18 + SIM 52/52 chay lai ban sao; chua PS2/rail/dong that","Bench dien/PS2 tren kit that"
+Bao cao chi tiet + mot ban hien hanh,FAIL tai lieu sua nhanh,"README/STATUS con banner partial-11 khong ghi lich su; CHANGELOG partial-15 dong 55 khong o dau; manifest 670/ZIP 671 hash khop","Danh dau lich su partial-11 + dua changelog partial-15 len dau + dong bang lai hash"

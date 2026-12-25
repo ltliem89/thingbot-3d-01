@@ -1,0 +1,23 @@
+metric,unit,partial10,partial11,delta,source_partial10,source_partial11,status,note
+version,,R4-partial-10-co-khi-sua-fail,R4-partial-11-staging-sprint5h-25-12-2026,,MANIFEST.json,staging manifest,PASS-SO,Mot ban staging hien hanh; release partial-10 khong ghi de
+label,,PARTIAL/DRAFT SIM_UNCALIBRATED,PARTIAL/DRAFT SIM_UNCALIBRATED,0,STATUS.md,STATUS.md,BLOCKED,Khong nang nhan khi chua bang chung that
+M3 transmission,ratio,36:20=1.80,48:20=2.40,+0.60,model partial-10,candidate mechanical,PASS-SO,Dai 190 tam 60.34 slot 58.9-61.9
+M3 belt speed paper 5V,m/s,0.169,0.226,+0.057,spec partial-10,candidate mechanical,BLOCKED,Giay dat ~0.22; tai/pin thap/dong/ket bench BLOCKED
+caster tray0 estimate,%,28.27,28.92,+0.65,spec partial-10,candidate mechanical,BLOCKED,Uoc; can 4 diem BLOCKED
+caster tray8 estimate,%,28.40,29.05,+0.65,spec partial-10,candidate mechanical,BLOCKED,Uoc bong 2.7g; can that BLOCKED
+mass estimate tray0,g,2373.65,2375.15,+1.50,part_map partial-10,part_map partial-11,BLOCKED,Du 24.85g toi 2400; chua can
+mass estimate +8 balls,g,2395.25,2396.75,+1.50,gia dinh bong 2.7g,gia dinh bong 2.7g,BLOCKED,Neu gioi han tinh ca bong chi du 3.25g
+CG estimate,mm,-4.94/138.34/-25.62,-5.10/138.42/-24.60,z +1.02,spec partial-10,candidate mechanical,BLOCKED,Chua can 4 diem
+envelope stowed,mm,290.0x454.0x290.5,290.0x454.0x290.8,z +0.3,STEP partial-10,STEP candidate,PASS-SO,X ngang Y cao Z sau; BTC cach do BLOCKED
+envelope active,mm,290.0x714.0x425.6,290.0x714.0x426.0,z +0.4,STEP partial-10,STEP candidate,BLOCKED,Bao mo/BTC BLOCKED
+parts,count,288,288,0,part_map,part_map,PASS-SO,M3P36 -> M3P48; 19 chi tiet revise
+STL,count,170,170 (67 STL che tao dot2 thay hop dac),0,PRINT/STL,PRINT/STL,BLOCKED,34 hop dac composite tier B + 21 tu che/envelope; lo mating PROVISIONAL
+spec rows,count,381: PASS-SO190 FAIL2 BLOCKED188 PARTIAL1,381: PASS-SO190 BLOCKED190 PARTIAL1,FAIL -2,spec partial-10,spec candidate,BLOCKED,"2 FAIL M3 -> BLOCKED bench, khong PASS that"
+bed layout 256,plates,chua lam,10 mat / 143 vi tri,,print agent,BED_LAYOUT_256.csv,BLOCKED,143/143 10 mat 0 overlap; tier B composite chua tach; chua slicer/coupon in that
+print filament estimate,g,,856.7,,print agent,BED_LAYOUT_256.md,BLOCKED,Gom +12%%; chua in hong/profile that
+print time estimate,h,,24.19,,print agent,BED_LAYOUT_256.md,BLOCKED,"Mot may, gia dinh ghi trong BED_LAYOUT_256.md"
+long parts >256,count,5,5,0,STL audit,LONG_PARTS_SELF_MAKE.csv,BLOCKED,C01L/R C02L/R 380; F01 300 tu che/tach noi
+Node tests,count,52/52,52/52 (chay lai staging),,SIM tests,SIM tests staging,PASS-SO,Kinematics SIM_UNCALIBRATED
+render 6 faces,images,partial10 12+2,partial11 12+2,,VIEW partial10,VIEW partial11,PASS-SO,"Painter truc giao, khong chung minh khe/tai"
+coupon STL,count,0,10 coupon / 2 mat,+10,-,PRINT/COUPONS,BLOCKED,CHUA_IN; CP-CAS BLOCKED do de caster
+control logic tests,count,SIM 52/52,logic 15/15 + SIM 52/52 = 67/67,+15,SIM tests,CONTROL/tests,PASS-SO,TRAVERSE khoa cung; bench PS2 BLOCKED

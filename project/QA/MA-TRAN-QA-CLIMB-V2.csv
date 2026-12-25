@@ -1,0 +1,18 @@
+hang_muc,ket_qua,so_qa_tu_tinh,ghi_chu,sua_truoc_merge
+dong_bo_cap_ly_tuong,PASS-SO,"duoi260->nang_tra520/vuon_cuon260; nang80->nang_cuon160/vuon_tra80",ti_le ban kinh 2:1,-
+pitch_radius_cap,FAIL,"15.75/8.25=1.909 neu r la day ranh; lech -23.6mm/duoi",vong kin cang-chong/chung,Chot pitch radius 15.0/7.5 + duong kinh cap + dan hoi/chinh neo
+fleet_angle,FAIL,"4.57 do (lech x24mm/300mm)",cap leo flange/cheo,Can cung mat phang cap
+mo_men_M4_24_72,PASS-SO so hoc,"0.659 kgcm; 21.73mm/s khong tai; dai210.2mm om147.7do 9.85 rang",chua duong cong TT,Bench TT truoc khi chot ti so
+mo_men_M4_20_80,PASS-SO so hoc,"0.494 kgcm; 16.30mm/s; dai216.6mm om139.4do 7.74 rang",doi dai khi chuyen du phong,Ghi dai tuong ung trong BOM
+mo_men_M4_6_1,FAIL toc do,"0.329 kgcm; duoi23.93s khong tai",qua cham cua so moc,-
+cua_so_co_moc_18s,FAIL/BLOCKED,"duoi khong tai11.97s con ~6s khoa/can/bat/preload",toc do co tai chua do,Chot thoi diem duoi hoac ghi cuu ho139s
+hanh_trinh_chot_PIN,FAIL,"can >=23mm (dau x25 ra khoi ong tren x48); S5 keo 6.54mm@-25do 13.09mm@-50do",bao cao khai >=8mm van thieu,Thiet ke lai chot ngan/detent hoac don bay >=2:1
+trinh_tu_trang_thai_leo,PASS-SO,duoi-khoa-bat-preload-nha-nang-ha-chot-thu,cam lo trung gian/bat do,-
+latch_C07,BLOCKED,"ngon 6x14x36 x=+-24; chua truc/lo xo/hong/chi thi; C07 provisional=False sai",co xanh gia chua loai tru,Ve co cau + ma tran xa bench
+envelope_chi_tiet_moi,PASS-SO,"x_max117 z_min-152 y_stowed<=427 y_ext<=687",hop le bao BLOCKED BTC,-
+sweep,FAIL,"64 dong giong nhau 4 dy; loi cap lexicographic; BOWDEN_R chong M3 pen_y22 tu khai bao",0 REVIEW gia tao,Sweep lai dung cap/envelope theo pha/pha nang80
+mass_300,PASS-SO so hoc / FAIL muc tieu,"2372.25g co muc tieu giam; khong dat muc tieu 2421.15g; chi F01/SHELL/A08 khong dat 2392.15g",tong muc tieu giam48.9g,Ghi mass muc tieu + coupon do cung
+cg_caster,PASS-SO giay / BLOCKED that,"CG -4.62/138.29/-25.18; caster28.55% bien duoi0.86mm CGz; khay8 28.47-28.93%",chua can 4 diem,Can that khay0/8
+mat_dien_PS2,BLOCKED,"S5 cam backdrive/receiver behavior chua do",lo xo ve khoa chua chung minh,Bench cat dien/PS2 tung pha
+dong_bo_control_v2,FAIL,"control-v2 van ghi cot vuon truoc tran/FAIL vuon",hai tai lieu mau thuan,Cap nhat logic/test theo climb-v2
+traverse_nuoc,FAIL khoa cung,traverseEnabled=false,ke hoach chinh leo Dat,-

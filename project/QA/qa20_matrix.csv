@@ -1,0 +1,22 @@
+id,check,status,evidence
+QA-CAD-01,full assembly 9 actuators,PASS,STEP validate / Node tests / model.json; see release_report
+QA-CAD-02,"stowed envelope 290x454x290.5, D65 wheels + D25 caster balls tangent floor y=0",PASS,QA/sweep_pairs.csv + QA/dynamic_sweep.csv + CAD-05/06/07/08 Node tests + model.json
+QA-CAD-03,active envelope 290x714x413,PASS,STEP validate / Node tests / model.json; see release_report
+QA-CAD-04,STEP stowed/active re-open 288 solids closed; 170 custom part STEP,PASS,QA/sweep_pairs.csv + QA/dynamic_sweep.csv + CAD-05/06/07/08 Node tests + model.json
+QA-CAD-05,"interference sweep static+dynamic 200 poses 6 demos, 0 real >0.5mm",PASS,QA/sweep_pairs.csv + QA/dynamic_sweep.csv + CAD-05/06/07/08 Node tests + model.json
+QA-CAD-06,"CG x-4.9 y138.3 z-25.6 estimate; mass2373.65g margin26.35g; caster28.27% tray0 / 28.40% tray8 PASS-SO thin lower margin, chua can that",BLOCKED,QA/sweep_pairs.csv + QA/dynamic_sweep.csv + CAD-05/06/07/08 Node tests + model.json
+QA-KIN-01,drive no strafe,PASS,STEP validate / Node tests / model.json; see release_report
+QA-KIN-02,intake 8 continuous no overlap,PASS,STEP validate / Node tests / model.json; see release_report
+QA-KIN-03,discharge presets + gate,PASS,STEP validate / Node tests / model.json; see release_report
+QA-KIN-04,flag/mast/lift/traverse kinematics,PASS,STEP validate / Node tests / model.json; see release_report
+QA-SIM-01,6 demos interactive,PASS,STEP validate / Node tests / model.json; see release_report
+QA-SIM-02,ball no teleport/overlap,PASS,STEP validate / Node tests / model.json; see release_report
+QA-SIM-03,penetration <=0.5mm solver,BLOCKED,STEP validate / Node tests / model.json; see release_report
+QA-SIM-04,timestep 1/2/4ms <5%,BLOCKED,STEP validate / Node tests / model.json; see release_report
+QA-SIM-05,PS2 loss stop <=200ms (sim 150ms),PASS,STEP validate / Node tests / model.json; see release_report
+QA-SIM-06,scoring highest-per-robot,PASS,STEP validate / Node tests / model.json; see release_report
+QA-REAL-01,ThingBot rail/current/pinout,BLOCKED,STEP validate / Node tests / model.json; see release_report
+QA-REAL-02,bar/groove/flag hole measured,BLOCKED,STEP validate / Node tests / model.json; see release_report
+QA-REAL-03,M3 TT rpm/torque real (212 needed),BLOCKED,STEP validate / Node tests / model.json; see release_report
+QA-REAL-04,climb fixture/FEA/load,BLOCKED,STEP validate / Node tests / model.json; see release_report
+QA-HW-01,ThingBlock0.6+ M1/M2/M3/M4 S1-S5; TT<=6V; MG996R120 S1/S4/S5 angles,PASS,TRA-CUU-LINH-KIEN-THAT + HW-01/HW-02 tests; rail current BLOCKED

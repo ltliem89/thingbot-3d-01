@@ -1,0 +1,86 @@
+{
+ "label": "PARTIAL/DRAFT - SIM_UNCALIBRATED",
+ "pin_travel_mm": 6.0,
+ "margin_req_mm": 1.0,
+ "bowden_loss_allowance_mm": 1.5,
+ "options": [
+  {
+   "option": "v3 r20 -25",
+   "drum_pitch_r_mm": 20,
+   "lift_release_deg": -25,
+   "gross_pull_mm": 8.73,
+   "net_pull_mm": 7.23,
+   "margin_over_req_mm": 0.23,
+   "max_bowden_loss_tolerated_mm": 1.73,
+   "s5_force_total_4v8_N": 46.1,
+   "s5_force_total_6v0_N": 53.9
+  },
+  {
+   "option": "r20 -30",
+   "drum_pitch_r_mm": 20,
+   "lift_release_deg": -30,
+   "gross_pull_mm": 10.47,
+   "net_pull_mm": 8.97,
+   "margin_over_req_mm": 1.97,
+   "max_bowden_loss_tolerated_mm": 3.47,
+   "s5_force_total_4v8_N": 46.1,
+   "s5_force_total_6v0_N": 53.9
+  },
+  {
+   "option": "CHOSEN r20 -35",
+   "drum_pitch_r_mm": 20,
+   "lift_release_deg": -35,
+   "gross_pull_mm": 12.22,
+   "net_pull_mm": 10.72,
+   "margin_over_req_mm": 3.72,
+   "max_bowden_loss_tolerated_mm": 5.22,
+   "s5_force_total_4v8_N": 46.1,
+   "s5_force_total_6v0_N": 53.9
+  },
+  {
+   "option": "r22 -25",
+   "drum_pitch_r_mm": 22,
+   "lift_release_deg": -25,
+   "gross_pull_mm": 9.6,
+   "net_pull_mm": 8.1,
+   "margin_over_req_mm": 1.1,
+   "max_bowden_loss_tolerated_mm": 2.6,
+   "s5_force_total_4v8_N": 41.9,
+   "s5_force_total_6v0_N": 49.0
+  },
+  {
+   "option": "r22 -30",
+   "drum_pitch_r_mm": 22,
+   "lift_release_deg": -30,
+   "gross_pull_mm": 11.52,
+   "net_pull_mm": 10.02,
+   "margin_over_req_mm": 3.02,
+   "max_bowden_loss_tolerated_mm": 4.52,
+   "s5_force_total_4v8_N": 41.9,
+   "s5_force_total_6v0_N": 49.0
+  }
+ ],
+ "chosen": {
+  "option": "CHOSEN r20 -35",
+  "drum_pitch_r_mm": 20,
+  "lift_release_deg": -35,
+  "gross_pull_mm": 12.22,
+  "net_pull_mm": 10.72,
+  "margin_over_req_mm": 3.72,
+  "max_bowden_loss_tolerated_mm": 5.22,
+  "s5_force_total_4v8_N": 46.1,
+  "s5_force_total_6v0_N": 53.9
+ },
+ "excess_pull_past_hard_stop_mm": 4.72,
+ "parts": 307,
+ "notes_fixed": [
+  "PINL",
+  "PINR",
+  "S5_PINDRUM",
+  "PIN_YOKE_L",
+  "PIN_YOKE_R"
+ ],
+ "stale_8mm_notes_remaining": 0,
+ "control_tests": "18/18 PASS (tests/control-logic.log)",
+ "sim_tests": "52/52 PASS (tests/sim.log, baseline partial-10 model)"
+}
