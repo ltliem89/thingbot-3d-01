@@ -1,0 +1,226 @@
+solid SUPBRHI
+ facet normal 0 1 0
+  outer loop
+   vertex -7.0000 4.0000 -15.0000
+   vertex -3.0000 4.0000 8.0000
+   vertex -3.0000 4.0000 -8.0000
+  endloop
+ endfacet
+ facet normal 0 -1 0
+  outer loop
+   vertex -7.0000 -4.0000 -15.0000
+   vertex -3.0000 -4.0000 -8.0000
+   vertex -3.0000 -4.0000 8.0000
+  endloop
+ endfacet
+ facet normal 0 1 0
+  outer loop
+   vertex 3.0000 4.0000 -8.0000
+   vertex -7.0000 4.0000 -15.0000
+   vertex -3.0000 4.0000 -8.0000
+  endloop
+ endfacet
+ facet normal -0 -1 0
+  outer loop
+   vertex 3.0000 -4.0000 -8.0000
+   vertex -3.0000 -4.0000 -8.0000
+   vertex -7.0000 -4.0000 -15.0000
+  endloop
+ endfacet
+ facet normal 0 1 0
+  outer loop
+   vertex 3.0000 4.0000 -8.0000
+   vertex 7.0000 4.0000 -15.0000
+   vertex -7.0000 4.0000 -15.0000
+  endloop
+ endfacet
+ facet normal 0 -1 -0
+  outer loop
+   vertex 3.0000 -4.0000 -8.0000
+   vertex -7.0000 -4.0000 -15.0000
+   vertex 7.0000 -4.0000 -15.0000
+  endloop
+ endfacet
+ facet normal -0 1 0
+  outer loop
+   vertex 3.0000 4.0000 -8.0000
+   vertex 7.0000 4.0000 15.0000
+   vertex 7.0000 4.0000 -15.0000
+  endloop
+ endfacet
+ facet normal 0 -1 0
+  outer loop
+   vertex 3.0000 -4.0000 -8.0000
+   vertex 7.0000 -4.0000 -15.0000
+   vertex 7.0000 -4.0000 15.0000
+  endloop
+ endfacet
+ facet normal 0 1 0
+  outer loop
+   vertex -7.0000 4.0000 15.0000
+   vertex -3.0000 4.0000 8.0000
+   vertex -7.0000 4.0000 -15.0000
+  endloop
+ endfacet
+ facet normal 0 -1 0
+  outer loop
+   vertex -7.0000 -4.0000 15.0000
+   vertex -7.0000 -4.0000 -15.0000
+   vertex -3.0000 -4.0000 8.0000
+  endloop
+ endfacet
+ facet normal 0 1 0
+  outer loop
+   vertex -7.0000 4.0000 15.0000
+   vertex 3.0000 4.0000 8.0000
+   vertex -3.0000 4.0000 8.0000
+  endloop
+ endfacet
+ facet normal 0 -1 0
+  outer loop
+   vertex -7.0000 -4.0000 15.0000
+   vertex -3.0000 -4.0000 8.0000
+   vertex 3.0000 -4.0000 8.0000
+  endloop
+ endfacet
+ facet normal -0 1 0
+  outer loop
+   vertex 3.0000 4.0000 8.0000
+   vertex 7.0000 4.0000 15.0000
+   vertex 3.0000 4.0000 -8.0000
+  endloop
+ endfacet
+ facet normal 0 -1 0
+  outer loop
+   vertex 3.0000 -4.0000 8.0000
+   vertex 3.0000 -4.0000 -8.0000
+   vertex 7.0000 -4.0000 15.0000
+  endloop
+ endfacet
+ facet normal 0 1 -0
+  outer loop
+   vertex 3.0000 4.0000 8.0000
+   vertex -7.0000 4.0000 15.0000
+   vertex 7.0000 4.0000 15.0000
+  endloop
+ endfacet
+ facet normal 0 -1 0
+  outer loop
+   vertex 3.0000 -4.0000 8.0000
+   vertex 7.0000 -4.0000 15.0000
+   vertex -7.0000 -4.0000 15.0000
+  endloop
+ endfacet
+ facet normal 0 0 -1
+  outer loop
+   vertex -7.0000 -4.0000 -15.0000
+   vertex 7.0000 4.0000 -15.0000
+   vertex 7.0000 -4.0000 -15.0000
+  endloop
+ endfacet
+ facet normal 0 0 -1
+  outer loop
+   vertex -7.0000 -4.0000 -15.0000
+   vertex -7.0000 4.0000 -15.0000
+   vertex 7.0000 4.0000 -15.0000
+  endloop
+ endfacet
+ facet normal 1 0 0
+  outer loop
+   vertex 7.0000 -4.0000 -15.0000
+   vertex 7.0000 4.0000 15.0000
+   vertex 7.0000 -4.0000 15.0000
+  endloop
+ endfacet
+ facet normal 1 0 0
+  outer loop
+   vertex 7.0000 -4.0000 -15.0000
+   vertex 7.0000 4.0000 -15.0000
+   vertex 7.0000 4.0000 15.0000
+  endloop
+ endfacet
+ facet normal 0 0 1
+  outer loop
+   vertex 7.0000 -4.0000 15.0000
+   vertex -7.0000 4.0000 15.0000
+   vertex -7.0000 -4.0000 15.0000
+  endloop
+ endfacet
+ facet normal 0 -0 1
+  outer loop
+   vertex 7.0000 -4.0000 15.0000
+   vertex 7.0000 4.0000 15.0000
+   vertex -7.0000 4.0000 15.0000
+  endloop
+ endfacet
+ facet normal -1 0 0
+  outer loop
+   vertex -7.0000 -4.0000 15.0000
+   vertex -7.0000 4.0000 -15.0000
+   vertex -7.0000 -4.0000 -15.0000
+  endloop
+ endfacet
+ facet normal -1 0 0
+  outer loop
+   vertex -7.0000 -4.0000 15.0000
+   vertex -7.0000 4.0000 15.0000
+   vertex -7.0000 4.0000 -15.0000
+  endloop
+ endfacet
+ facet normal 0 0 -1
+  outer loop
+   vertex -3.0000 -4.0000 8.0000
+   vertex 3.0000 4.0000 8.0000
+   vertex 3.0000 -4.0000 8.0000
+  endloop
+ endfacet
+ facet normal 0 0 -1
+  outer loop
+   vertex -3.0000 -4.0000 8.0000
+   vertex -3.0000 4.0000 8.0000
+   vertex 3.0000 4.0000 8.0000
+  endloop
+ endfacet
+ facet normal -1 0 0
+  outer loop
+   vertex 3.0000 -4.0000 8.0000
+   vertex 3.0000 4.0000 -8.0000
+   vertex 3.0000 -4.0000 -8.0000
+  endloop
+ endfacet
+ facet normal -1 0 0
+  outer loop
+   vertex 3.0000 -4.0000 8.0000
+   vertex 3.0000 4.0000 8.0000
+   vertex 3.0000 4.0000 -8.0000
+  endloop
+ endfacet
+ facet normal 0 0 1
+  outer loop
+   vertex 3.0000 -4.0000 -8.0000
+   vertex -3.0000 4.0000 -8.0000
+   vertex -3.0000 -4.0000 -8.0000
+  endloop
+ endfacet
+ facet normal 0 -0 1
+  outer loop
+   vertex 3.0000 -4.0000 -8.0000
+   vertex 3.0000 4.0000 -8.0000
+   vertex -3.0000 4.0000 -8.0000
+  endloop
+ endfacet
+ facet normal 1 0 0
+  outer loop
+   vertex -3.0000 -4.0000 -8.0000
+   vertex -3.0000 4.0000 8.0000
+   vertex -3.0000 -4.0000 8.0000
+  endloop
+ endfacet
+ facet normal 1 0 0
+  outer loop
+   vertex -3.0000 -4.0000 -8.0000
+   vertex -3.0000 4.0000 -8.0000
+   vertex -3.0000 4.0000 8.0000
+  endloop
+ endfacet
+endsolid SUPBRHI
