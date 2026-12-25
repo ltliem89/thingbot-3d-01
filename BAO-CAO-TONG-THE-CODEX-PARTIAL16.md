@@ -77,7 +77,7 @@ Dây điện: máng U dọc khung, tai luồn dây rút/móc C mỗi 80–100 mm
 
 ## 7. Linh kiện thật
 
-Bảng 45 linh kiện DOCX đã lập tên/công dụng/hình ảnh/thông số/nguồn; Liêm duyệt từng món, món cần đổi tìm tiếp. File: `SAN-PHAM-MUA-THAT-25-12-2026.md`.
+Bảng 45 linh kiện DOCX đã lập tên/công dụng/hình ảnh/thông số/nguồn; Liêm duyệt từng món, món cần đổi tìm tiếp. File đối chiếu: `DANH-SACH-THIET-BI-CODEX-PARTIAL16.md` (45 dòng) và `SAN-PHAM-MUA-THAT-25-12-2026.md`.
 Kết luận: hầu hết linh kiện có bán tại Việt Nam; không một cửa hàng đủ toàn bộ; phương án ThingEdges + Hshop + Shopee/Lazada. Cụm chính tạm tính 1.864.000 đ, toàn giỏ ước 2,5–3,2 triệu đ chưa giao hàng. Chưa mua/đặt hàng/gửi RFQ.
 Puly GT2 có sẵn răng phổ biến 16/20/25/30/36/40/48/60/80T đai 6 lỗ 5; không giữ cứng răng hiếm.
 
