@@ -1,0 +1,29 @@
+id,nhom,bai_kiem,dieu_kien,so_lieu_bat_buoc,tieu_chi_dat,trang_thai,ghi_chu
+ELEC-01,ho_so,Ghi revision ThingBot/ThingBlock va tai lieu chinh thuc,Kit that truoc khi cap nguon,revision;port M1-M4/S1-S5/PS2;rail cong bo;dinh muc neu co,Khong con port/gioi han suy doan,BLOCKED,Khong bia GPIO/pulse
+ELEC-02,rail,Do dien ap khong tai,Pin day va pin thap theo nguong that/BTC,Vpin;Vservo;Vmotor;Vlogic3.3;thoi gian,Servo rail dung nhan 5V;TT khong vuot thiet ke <=6V;logic on dinh,BLOCKED,Khong tu dat pin thap
+ELEC-03,dong,Do dong tong va tung rail neu tiep can duoc,Thiet bi bench thao ra sau do,Itong;Iservo;Imotor;Vpin;Vrail;reset flag,Khong reset/rot PS2;duoi dinh muc tai lieu khi co,BLOCKED,Chua co dinh muc thi khong chot ampere toi da
+ELEC-04,actuator,M1/M2 lai tren mat dat,Khong tai;co tai;quay tai cho;dao chieu,V/I tung ben;toc do;do tre;nhiet,Khong reset;khong troi khi neutral;dao chieu qua 0+dwell,BLOCKED,Do ca khay 0 va 8 bong
+ELEC-05,actuator,M3 khong bong/co bong/khet mo phong,Pin day va pin thap;20 chu trinh,timestamp 8 bong;vtai trung vi/P10;V/I;nhiet;ket,vtai trung vi>=0.22;toi thieu>=0.20;P10>=0.19;khong ket/can thiep/reset,BLOCKED,Phuong an A chi dat khi qua bai nay
+ELEC-06,actuator,S1 du hanh trinh co mang,Preset cam/R1/R2/R3;khay 0/8 bong,goc/pulse;thoi gian settle;V/I;do rung, Dung nac;khong ghihard-stop;khong reset,BLOCKED,Hieu chuan tren ranh that
+ELEC-07,actuator,S3 macro dung mot bong,100 lan;khay day;pin thap,so bong moi lan;thoi gian mo/dong;V/I;ket,>=95/100 dung 1;0 double-feed day chuyen;khong ket cong,BLOCKED,Giu nut khong tu lap
+ELEC-08,actuator,S4/S2 co,20 chu trinh kep-nang-cam-rut,goc/pulse;V/I giu;luc kep/keo;thoi gian,>=19/20 dung;khong tu mo;khong nong/reset,BLOCKED,S4 va S2 tuan tu
+ELEC-09,actuator,S5 gat cam/coc,Fixture an toan;khong treo tren nguoi,goc/pulse;V/I;timeout;trang thai coc,Chi gat cam;khong giu tai;khong ghi ket,BLOCKED,Mo coc khi treo chi khi co support
+ELEC-10,actuator,M4 nang tai tuong duong,Fixture tang cap;pin thap,V/I;toc do nang;nhiet;slip;thoi gian,Khong reset;slip<=2mm khi giu;mat dien khong tut,BLOCKED,Khong ghi truc stall keo dai
+ELEC-11,mode,Lai+M3 thu dong thoi,8 bong;pin thap;duong thang+quay,thu 8 trung vi/P90;V/I;reset;ket,Thu trung vi<=13s;P90<=18s;0 ket can thiep;0 reset,BLOCKED,Mode nang thuong xuyen nhat
+ELEC-12,mode,Lai+M3+S1 preset,Token servo bat;pin thap,V/I dinh;reset;thoi gian preset,Khong reset;M3 tam dung/ha tai dung logic,BLOCKED,Khong S1+S4 dong thoi
+ELEC-13,mode,Lai+M3+S4 tay co,Token servo bat;pin thap,V/I dinh;reset;dang giu co,Khong reset;khong tu mo kep,BLOCKED,Kiem dong giu S4
+ELEC-14,mode,R2 chong ket M3,Ket mo phong ngan co giam sat,dwell;thoi gian xung;duty;V/I;so xung,1 xung<=0.3s;co dwell truoc/sau;co cooldown;khong reset,BLOCKED,Khong dao truc tiep tu dang chay
+ELEC-15,mode,LIFT toan tai,Pin thap;fixture an toan,V/I;toc do;nhiet;reset;PS2 link,Khong reset/rot link;co khoa giu khi nha nut,BLOCKED,M1-M3 khoa
+CTRL-01,ps2,Boot/arm,Can lech va can neutral,trang thai;chuyen dong servo/TT,Khong quet servo;chi arm khi neutral+Start,BLOCKED,PS2-01/02/03
+CTRL-02,ps2,Mat PS2 khi RUN,Tat tay cam/che song,latency dung;V/I;trang thai,Neutral 4 TT<=200ms;servo khong tha mu,BLOCKED,Do receiver behavior
+CTRL-03,ps2,Noi lai PS2,Can dang lech roi ve neutral,lenh bi bo;arm lai,Khong tu chay;chi chay sau neutral+Start,BLOCKED,Khong xep hang lenh
+CTRL-04,ps2,Mat PS2/mat dien khi treo,Fixture an toan,slip;trang thai coc/moc;reset,Khong tut;khong tu nha;cap lai can neutral+arm,BLOCKED,Khong treo tren nguoi
+CTRL-05,ps2,Het 180s va END_HOLD,Macro/climb dang chay,thoi diem dung;chuyen dong sau het gio,Dung ngay;giu 5s;khong lenh moi,BLOCKED,Moc tinh gio cho BTC
+CTRL-06,interlock,S1/S3,S1 dang chuyen;S3 dang mo;R2 dang dao,lenh bi khoa;so bong,Khong mo S3 sai trang thai;khong double-feed,BLOCKED,Macro chi khi xe dung+S1 settle
+CTRL-07,interlock,S5/M4,Chua khoa moc/coc;chua support,trang thai M4;slip,Khong nang/ha sai dieu kien,BLOCKED,S5 khong giu tai
+STRAT-01,chien_thuat,Thu 8 bong lap lai,It nhat 20 lan hop le,timestamp tung bong;ket;can thiep,trung vi<=13s;P90<=18s;ket/can thiep lap=FAIL,BLOCKED,Khong xoa lan can thiep khoi mau
+STRAT-02,chien_thuat,Vong day A,Khoi xac nhan rieng 20 lan,lap time;collect;va cham;can thiep,P90<=60;trung vi<=55;hoan thanh>=18/20;can thiep0/20,BLOCKED,61-62s la B tam cam Nuoc
+STRAT-03,chien_thuat,B vong 2 rut gon,20 lan cung cau hinh dong bang,lap2 time;hoan thanh;can thiep,>=19/20 khong can thiep;P90<=50; tong<=165,BLOCKED,Khong cong don interim/A
+STRAT-04,chien_thuat,Co+leo Dat,20 lan;pin thap xen ke,flag time;hook time;lap lai;slip,Co<=115;Moc<=133;groove/flag/climb>=18/20,BLOCKED,Ke hoach chinh
+STRAT-05,chien_thuat,Mo Nuoc,Chi sau khi Dat dat va co co cau kiem chung,flag;hook;tong;lap lai Nuoc,Co<=102;Moc<=120;tong<=165;lap>=17/20 toi thieu uu tien>=18/20,BLOCKED,Thieu mot dieu kien la cam Nuoc
+STRAT-06,chien_thuat,20 tran tap,180s+5s;video hai goc;log 6.2,reset;va cham trung/nang;can thiep;nhiet,0 loi an toan;0 reset sut ap;du log/video,BLOCKED,Khong goi sim la diem that

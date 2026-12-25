@@ -1,0 +1,17 @@
+PASS CTRLV2-01 arm requires neutral+Start and 10s wait
+PASS CTRLV2-02 creep L3 caps drive and brake R3 requires neutral rearm
+PASS CTRLV2-03 collect profile allows M1+M2+M3, servo token pauses M3
+PASS CTRLV2-04 S3 macro locks drive/R1/R2/S1/flag and hold does not repeat
+PASS CTRLV2-05 S3 macro denied while moving or S1 unsettled
+PASS CTRLV2-06 R2 stop-dwell, pulse cap, cooldown and lockout
+PASS CTRLV2-07 flag sequence clamp-raise-insert-release-retract, open denied early
+PASS CTRLV2-08 deploy creep only, abort before latch, latch guards
+PASS CTRLV2-09 lift M4 only after S5 cam settle, release returns HOLD
+PASS CTRLV2-10 lower denied without lower-path confirm, traverse locked out
+PASS CTRLV2-11 controlled lower then grounded returns LATCH
+PASS CTRLV2-12 link loss mid-macro cancels, recovery neutral+Start, no motion tick
+PASS CTRLV2-13 link loss suspended holds cam, resumes LIFT without auto M4
+PASS CTRLV2-14 abort hold denied while suspended
+PASS CTRLV2-15 match clock continues in recovery and END_HOLD locks motion
+
+TOTAL pass=15 fail=0

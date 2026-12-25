@@ -1,0 +1,20 @@
+id,nhom,bai_kiem,dieu_kien,so_lieu_bat_buoc,tieu_chi_dat,trang_thai
+CV2-01,co_cau,Vuon cot trong tran,Fixture cot day du hanh trinh,nguon chuyen dong;thoi gian;chot cuoi hanh trinh;lech dinh;so lan ket,100/100 duoi het va chot an;khong ket;lech dinh trong gioi han co khi chot,BLOCKED_FAIL_CHUA_CO_CO_CAU
+CV2-02,co_cau,Nha chot cot truoc nang,Hook treo tai tuong duong co giam sat,trang thai PINL/PINR;luc nha;hanh trinh truot;slip,100/100 nha dung luc;khong tu nha khi treo;khong sut tai,BLOCKED_FAIL_CHUA_CO_LIEN_KET
+CV2-03,co_cau,Moc saddle va chot C07,Xa that hoac fixture dung tiet dien,vi tri ngoi;trang thai chot;luc keo;slip,20/20 ngoi dung;chot khong tu mo;slip<=2mm khi giu,BLOCKED_FAIL_CHUA_CO_LIEN_KET_CAM_BIEN
+CV2-04,co_cau,Cam S5 ba nac HOLD LIFT LOWER,Fixture tang ratchet phanh,tai,trang thai coc;trang thai phanh;goc S5;thoi gian settle;dung,Thu tu dung 100/100;HOLD coc+phanh dong;LIFT coc dong phanh nha;LOWER phanh kiem soat coc nhac,BLOCKED
+CV2-05,ps2,Boot arm neutral Start,Can lech va can neutral,trang thai;chuyen dong TT servo,Khong quet servo;chi arm khi neutral+Start;khong start truoc 10s/trong tai,BLOCKED
+CV2-06,ps2,Creep L3 va phanh R3,Mat san that khay 0/8 bong,toc do;quang dung;do tre;huong,Creep on dinh;phanh dung trong quang chot bench;tha phanh can lech khong vot,BLOCKED
+CV2-07,thu,Lai+M3 collect profile,8 bong pin thap,thu 8 timestamp;V/I;reset;ket,Trung vi<=13s;P90<=18s;0 ket can thiep;0 reset,BLOCKED
+CV2-08,servo,Token mot servo va M3 tam dung,S1/S4/S2 lenh dong thoi co chu dich,servo dang chay;M3;V/I dinh;reset,Chi mot servo di chuyen;M3 dung khi servo chay;khong reset,BLOCKED
+CV2-09,s3,Macro dung mot bong,100 lan khay day pin thap,so bong moi lan;thoi gian mo dong;V/I;ket,>=95/100 dung 1;0 double-feed day chuyen;giu nut khong lap,BLOCKED
+CV2-10,s3,Mat PS2 giua macro,Tat tay cam dung luc cong mo,latency;trang thai cong;so bong;recovery,TT neutral<=200ms;cong dong;macro huy;recovery neutral+Start,BLOCKED
+CV2-11,r2,Chong ket M3 dwell pulse cooldown,Ket mo phong co giam sat,dwell;xung;duty;V/I;nhiet;so xung,Khong dao truc tiep;xung<=300ms;co cooldown/lockout;khong reset,BLOCKED
+CV2-12,co,Trinh tu S2 S4 cam nang cam rut,20 chu trinh co that,goc;luc kep;thoi gian;V/I giu,>=19/20 dung;khong mo giua hanh trinh;khong tu mo kep,BLOCKED
+CV2-13,leo,Deploy creep can xa va abort truoc latch,Xa/fixture that,toc do creep;va cham;trang thai abort,Can dung vi tri;abort ve RUN truoc treo;M3 servo khoa,BLOCKED
+CV2-14,leo,Lift deadman va nha nut,Tai tuong duong pin thap,V/I;toc do nang;slip;nhiet;reset,Cam settle truoc M4;nha nut M4 zero va khoa giu;slip<=2mm,BLOCKED
+CV2-15,leo,Ha co kiem soat va abort treo,Fixture support/landing,V/I;toc do ha;slip;trang thai cam,Chi ha khi duong ha xac nhan;Select giu khong abort treo;cham dat ve LATCH,BLOCKED
+CV2-16,ps2,Mat PS2 khi treo,Fixture an toan khong treo tren nguoi,latency;slip;trang thai coc phanh;recovery,Khong tut;M4 zero;recovery ve LIFT_HOLD;khong tu nang lai,BLOCKED
+CV2-17,ps2,Mat dien khi treo va cap lai,Fixture an toan,slip;trang thai khoa;trang thai boot,Khong tut;khong tu nha;cap lai BOOT_NEUTRAL khong auto resume,BLOCKED
+CV2-18,tran,Het 180s va END_HOLD,Macro va leo dang chay,thoi diem dung;chuyen dong sau het gio;giu 5s,Dung ngay;khong lenh moi;giu khoa co 5s,BLOCKED
+CV2-19,traverse,Truyen dong doc xa,Chi mo khi co co cau that,quang duong;slip;lap lai;V/I,Chua co co cau thi khoa cung;dat cong lap lai moi mo Nuoc,FAIL_KHOA_CUNG

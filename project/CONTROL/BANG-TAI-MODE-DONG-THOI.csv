@@ -1,0 +1,12 @@
+mode,actuator_dong_thoi,nguon_so,rui_ro_dong_sut_ap_reset,khoa_giam_dinh,phan_quyet
+BOOT_ARMED,"Logic+RX;TT neutral;servo giu",PUBLISHED+MODEL,"Dinh cap nguon;pulse ban dau chua biet","Khong quet servo;arm khi neutral",BLOCKED
+DRIVE,"M1+M2;servo giu",PUBLISHED+MODEL,"Khoi dong/quay/dao chieu","Ramp a<=0.75;jerk<=5;dwell dao chieu 50ms;bao hoa chung",BLOCKED
+COLLECT,"M1+M2+M3;servo giu",MODEL,"Mode nang thuong xuyen;M3 ket keo rail/reset","Ramp lech pha;collect profile;token servo",BLOCKED_RUI_RO_CAO
+M3_REVERSE,"M3 dao xung;co the con lai",MODEL,"Plugging;chua dwell/gioi han xung","Dung-dwell-dao<=0.3s-dwell;cooldown",FAIL_BAO_VE
+S1_PRESET,"S1 MG996R;co the cung lai/thu",PUBLISHED+MODEL,"Servo lon tren rail 5V chua dinh muc","Token servo;tam dung M3/ha tran lai;rate-limit",BLOCKED_RUI_RO_CAO
+S3_MACRO,"S3 SG90;M3 khoa;xe dung",MODEL,"Sai thoi gian mo gay 0/2 bong","Xe dung;S1 settle;1 nhan 1 chu trinh;lockout",PASS_SO_INTERLOCK_BLOCKED_BENCH
+FLAG,"S4 MG996R+S2 SG90",MODEL,"Dong giu tay co;S1+S4 cung khoi dong","S4/S2 tuan tu;khong S1 dong thoi;timeout ghi",BLOCKED_RUI_RO_CAO
+CLIMB_PREP_DEPLOY_LATCH,"S5;M1-M3 khoa;M4 chua nang",MODEL,"S5 ghi cam/coc ket","Chi S5;timeout;xac nhan moc+coc",PASS_SO_CACH_LY_BLOCKED_DONG
+LIFT,"M4;M1-M3 neutral;servo giu",MODEL,"Tai don le nang/dai;sut ap/reset/rot PS2","M4 rieng;ramp/duty/time cap bench;co khoa giu",BLOCKED_RUI_RO_CAO
+LOWER,"M4 dao co khoa/support",MODEL,"Ha tai treo;nhiet/dong","Chi khi support/khoa xac nhan;ramp/duty rieng",BLOCKED
+FAILSAFE,"TT neutral;servo giu lenh cuoi;khoa co giu",MODEL,"Servo ghi nong;reset mat dieu khien","Neutral;huy macro;noi lai neutral+Start",PASS_SO_LOGIC_BLOCKED_PHAN_CUNG

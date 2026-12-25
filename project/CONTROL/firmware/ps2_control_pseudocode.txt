@@ -1,0 +1,203 @@
+HG1 R4 - GIA MA FIRMWARE DIEU KHIEN PS2 (PSEUDOCODE)
+=====================================================
+TRANG THAI: CHUA NAP PHAN CUNG. Pinmap ThingBot chua do (pinmap_verified.json
+toan null, BLOCKED). Khong bia GPIO/pulse. Moi ham hw_* de trong co chu dich,
+chi dien khi co tai lieu board + so do that (G6).
+Nguon logic: ../ps2_mapping.md, ../state_machine.md, handoff 08_PHYSICS_FIRMWARE.
+Moi con so duoi day la MUC TIEU THIET KE CHUA DO, khong phai so do.
+
+1. HANG SO GIOI HAN (muc tieu, chua hieu chinh)
+----------------------------------------------
+V_FWD_MAX      = 0.28    m/s   // tien
+V_REV_MAX      = 0.2    m/s   // lui
+V_INTAKE_HI    = 0.226 (giay)  m/s   // M3 48:20 dat duoc (tinh toan), dat GIAY muc
+                              // tieu 0.20 m/s; bench can/ket BAT BUOC, chua do
+V_INTAKE_LO    = 0.1    m/s   // thu be mat, tai nang (chon sau hieu chinh)
+A_MAX          = 0.75   m/s^2
+JERK_MAX       = 5      m/s^3 // ramp quintic ~1s cho 0 -> 0.28
+ALPHA_MAX      = 3      rad/s^2
+K_TURN         = 0.128 m     // vL = v - K*w, vR = v + K*w (ly tuong)
+DEADZONE       = 0.12         // chuan hoa -1..1, TUNING chua do can that
+REVERSE_PAUSE  = 50     ms    // doi chieu qua 0, nghi 50ms
+R2_PULSE_MAX   = 300    ms    // xung dao M3 chong ket, tu cat
+PS2_TIMEOUT    = 150    ms    // mat link >150ms -> neutral ngay; muc tieu
+                              // dung an toan <= 200 ms (E03), chua do that
+ARM_WAIT       = 10     s
+MATCH_TIME     = 180    s
+END_HOLD_TIME  = 5      s     // giu khoa co truoc cham
+CONTROL_PERIOD = 10..20 ms    // de xuat, chua do tren ThingBot
+S3_MACRO_OPEN  = TBD          // thoi gian mo cong nha dung 1 bong: CHUA DO
+SERVO_ANGLES   = TBD          // goc/pulse S1..S5 theo preset: CHUA DO
+DUTY_MAP_TT    = TBD          // duty map M1..M4; PID chi neu co encoder hop le
+
+2. TRANG THAI
+-------------
+state in {BOOT_NEUTRAL, ARMED_WAIT, RUN, CLIMB_PREP, DEPLOY, LATCH,
+          LIFT, TRAVERSE, END_HOLD}
+Khong bo qua trang thai. TRAVERSE chi khi khoa co + truyen doc xa da kiem;
+neu assisted phai khai nhan assisted, khong coi la tu di chuyen.
+
+3. HAM PHAN CUNG TRUU TUONG (DE TRONG - BLOCKED PINMAP)
+-------------------------------------------------------
+hw_read_ps2()        -> {ly, lx, buttons, link_ok, timestamp}   // TBD
+hw_set_tt(id, duty)  // M1..M4, duty -1..1 -> port/pulse TBD (null)
+hw_set_servo(id, pos)// S1..S5, pos logic -> goc/pulse TBD (null)
+hw_now_ms()          -> thoi gian don dieu
+// Khong viet so chan/GPIO/pulse o day. Khong suy tu board khac.
+
+4. VONG LAP CHINH
+-----------------
+state = BOOT_NEUTRAL
+neutral_all_tt()              // M1..M4 = 0; KHONG quet servo
+match_clock = chua chay
+
+loop moi CONTROL_PERIOD:
+    pad = hw_read_ps2()
+    if pad.link_ok: last_link_time = hw_now_ms()
+
+    // --- FAILSAFE MAT PS2 (uu tien cao nhat, tru END_HOLD) ---
+    if state != END_HOLD and hw_now_ms() - last_link_time > PS2_TIMEOUT:
+        neutral_all_tt()      // neutral ca 4 TT, khong ap ramp
+        cancel_macro()        // S3 khong mo them
+        // khoa co giu tai thu dong; servo KHONG tha mu (giu lenh cuoi)
+        state = BOOT_NEUTRAL  // co song lai cung KHONG tu chay lai
+        match_clock = dung    // cho arm lai bang Start
+        continue
+
+    // --- HET GIO TRAN ---
+    if match_clock dang chay and elapsed >= MATCH_TIME:
+        neutral_all_tt()      // dung ngay, khong hoan thanh macro bang
+                              // chuyen dong moi
+        state = END_HOLD      // giu khoa co, cham sau END_HOLD_TIME
+        continue
+
+    switch state:
+
+    case BOOT_NEUTRAL:
+        neutral_all_tt()      // khong quet servo
+        if pad.link_ok and rising_edge(Start) and sticks_in_deadzone(pad):
+            state = ARMED_WAIT; arm_timer = 0
+
+    case ARMED_WAIT:
+        neutral_all_tt()      // moi motor zero, nut lai khoa
+        arm_timer += dt
+        if (arm_timer >= ARM_WAIT or referee_signal) and xac_nhan_arm:
+            state = RUN; match_clock = bat dau  // moc tinh gio doi chieu BTC
+
+    case RUN:
+        // Lai: LY tien/lui, LX quay. RX/RY bo qua -> KHONG strafe.
+        v_cmd = scale_deadzone(pad.ly) * (ly>0 ? V_FWD_MAX : V_REV_MAX)
+        w_cmd = scale_deadzone(pad.lx) * W_MAX_FROM_ALPHA  // alpha <= ALPHA_MAX
+        (v, w) = ramp_limit(v_cmd, w_cmd, A_MAX, JERK_MAX, ALPHA_MAX,
+                            REVERSE_PAUSE)  // doi chieu qua 0 + nghi 50ms
+        vL = v - K_TURN * w;  vR = v + K_TURN * w
+        saturate_common(vL, vR)   // bao hoa CHUNG hai ben, khong doc lap
+        hw_set_tt(M1, duty_map(vL)); hw_set_tt(M2, duty_map(vR))
+
+        // Thu bong
+        if held(R1) and not macro_running:
+            hw_set_tt(M3, intake_duty(V_INTAKE_HI hoac V_INTAKE_LO))
+        else if r2_pulse_active:
+            hw_set_tt(M3, -intake_duty(...))   // dao chong ket
+            if pulse_elapsed >= R2_PULSE_MAX: r2_pulse_active = false
+        else:
+            hw_set_tt(M3, 0)
+        if rising_edge(R2) and not macro_running and s3_closed:
+            r2_pulse_active = true; pulse_start = now
+            // giu R2 khong keo dai xung; nha roi nhan lai moi dao tiep
+
+        // Preset mang S1: D-pad Len/Xuong, moi nhan 1 nac, khong lap khi giu.
+        // Diem dung rieng tung dich (tam ngang dau mang ~, chua do bench):
+        // cam/R1 ~96mm, R2 ~165mm, R3 ~176mm (chenh ~80mm) - khong dung chung
+        // mot diem dung; nguoi lai dung xa hon cho R2/R3 theo preset.
+        if rising_edge(DpadUp):   s1_preset = next_preset(s1_preset)
+        if rising_edge(DpadDown): s1_preset = prev_preset(s1_preset)
+        hw_set_servo(S1, SERVO_ANGLES[S1][s1_preset])   // TBD chua do
+
+        // Macro nha dung 1 bong: nut O
+        if rising_edge(Circle) and s1_at_preset and not macro_running
+           and not r2_pulse_active and speed <= SAFE_RELEASE_SPEED_TBD:
+            macro_running = true; macro_phase = OPEN; macro_start = now
+        if macro_running:
+            if macro_phase == OPEN:
+                hw_set_servo(S3, SERVO_ANGLES[S3].open)   // TBD
+                if now - macro_start >= S3_MACRO_OPEN:    // TBD chua do
+                    macro_phase = CLOSE
+            else: // CLOSE
+                hw_set_servo(S3, SERVO_ANGLES[S3].closed) // TBD
+                macro_running = false   // 1 nhan = dung 1 chu trinh
+
+        // Tay co S4 + kep S2
+        if held(L1): move_servo_toward(S4, deployed, rate_limit)
+        if held(L2): move_servo_toward(S4, stow, rate_limit)
+        if rising_edge(Square): s2_clamped = not s2_clamped  // toggle
+        hw_set_servo(S2, s2_clamped ? clamped : open)        // TBD
+
+        // Khoa cung ngoai trang thai: D-pad Trai/Phai (S5), Triangle/Cross
+        // (M4) bi bo qua trong RUN, khong xep hang lenh.
+        hw_set_tt(M4, 0)
+
+        if rising_edge(Select) and climb_interlock_ok():
+            // M1..M3 zero, S1 stow, S3 dong, S4/S2 an toan, dung vi tri xa
+            state = CLIMB_PREP
+
+    case CLIMB_PREP:
+        neutral_tt(M1, M2, M3); hw_set_tt(M4, 0)
+        dua S1 ve stow, S3 dong, S4/S2 tu the an toan
+        if rising_edge(Select) and xac_nhan_dung_xa: state = DEPLOY
+
+    case DEPLOY:
+        neutral_tt(M1, M2, M3); hw_set_tt(M4, 0)
+        if held(DpadLeft):  move_servo_toward(S5, ...)  // S5 chi trong climb
+        if held(DpadRight): move_servo_toward(S5, ...)
+        if rising_edge(Select) and moc_da_tiep_can_xa: state = LATCH
+
+    case LATCH:
+        neutral_tt(M1, M2, M3); hw_set_tt(M4, 0)
+        dong/khoa moc + S5 gat cam dong COC khoa truc tiep tang/banh 96
+        // S5 KHONG giu tai: duong tai qua coc/tang, servo chi gat cam
+        if khoa_co_xac_nhan_an_khop:   // quan sat/cam bien hop le neu co
+            state = LIFT
+        // chua xac nhan thi Triangle/Cross van khoa
+
+    case LIFT:
+        neutral_tt(M1, M2, M3)
+        if held(Triangle): hw_set_tt(M4, lift_duty)       // nang
+        else if held(Cross) and khoa_co_support_xac_nhan:
+            hw_set_tt(M4, -lower_duty)                    // ha CO KHOA
+        else:
+            hw_set_tt(M4, 0)   // nha nut = dung, COC khoa tang/96 giu tai
+        // Nang chi khi hookLocked VA pawlLocked; mo coc khi dang treo tai
+        // chi khi co support xac nhan, khong thi chan (khong tha tai tu do)
+        // Cross khi chua co support: chan, khong ha tai treo tu do
+        if dat_dieu_kien_traverse_da_kiem: state = TRAVERSE
+        // chua kiem traverse thi o lai LIFT toi het gio -> END_HOLD
+
+    case TRAVERSE:
+        neutral_tt(M1, M2, M3)
+        di chuyen doc xa theo co cau da kiem; giu khoa co suot hanh trinh
+        // het gio -> END_HOLD o nhanh failsafe phia tren
+
+    case END_HOLD:
+        neutral_all_tt()      // dung moi chuyen dong, giu khoa co thu dong
+        // khong nhan lenh lai; chi ra bang tat nguon/reset co giam sat
+        // cham sau END_HOLD_TIME giu
+
+5. NGUYEN TAC KHONG DUOC PHA
+----------------------------
+- Khong tu chay lai sau mat PS2/cap nguon/reset: phai Start arm lai,
+  can LY/LX ve vung chet truoc khi arm.
+- Khong quet servo khi boot; khong tha servo mu khi mat song.
+- Khong strafe: RX/RY khong dieu khien chuyen dong ngang.
+- Len ngoai trang thai bi bo, khong xep hang thuc thi bu.
+- Mat song/het gio: cat lenh ngay, khong ap ramp giam toc.
+- Khoa co giu tai, khong dua M4/servo giu tai treo. S5 chi gat cam coc
+  khoa truc tiep tang/banh 96; mat dien/mat PS2 coc giu nguyen, khong tu nha.
+- Noi lai PS2: phai nhan frame neutral (can ve vung chet, khong nut chay)
+  moi duoc chay lai; lenh khac neutral bi bo, khong tu chay lai/xep hang.
+- Khong Pause thi dau (bo dot 4): dung khan R3/mat link/cong tac nguon; khong tha bong/
+  co/tai, khong mo cong them; resume tiep tuc dung cho dang do.
+- Caster se doi z=+105 -> +90, wheelbase 175 -> 160 (CAD chua doi);
+  K half-track 0.128 m giu nguyen.
+- Encoder/PID chi khai khi co encoder hop le + BTC cho phep; khong co
+  thi duty map + kiem sai so, khong khai PID dong vong.

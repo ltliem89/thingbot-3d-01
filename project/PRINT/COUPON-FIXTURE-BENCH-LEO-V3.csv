@@ -1,0 +1,9 @@
+id,item,measure,pass_gate,status
+CP-PIN-01,Short pin+boss+doubler coupon,retract travel both sides; snap-in; indicator false-green,pull net>=7.0mm retract>=6.0 tip clear>=3mm no false green,BLOCKED
+CP-PIN-02,Pin column load coupon,axial/shear load to 150N per column,no slip>1mm no tube tear,BLOCKED
+CP-CABLE-01,Dual spool pitch r15/r7.5 single layer,sync error over deploy260+lift80; spooling; fleet,sync error<=3mm no layer climb no flange rub,BLOCKED
+CP-CABLE-02,Anchor adjust+series spring,preload; length adjust +-6mm,preload 5+-2N adjust holds,BLOCKED
+CP-MAST-01,Overlap60 guide coupon,deploy force; stick-slip; lateral play,peak<=20N stick-slip<=5mm,BLOCKED
+CP-LATCH-01,C07 latch+indicator matrix bar sections,capture/release/false-green,>=27/30 capture no false green,BLOCKED
+CP-OFFSET-01,Rear mass offsets F01/SHELL1/A08/C05/C06/WP2,weigh each; stiffness,total saving>=38.9g stiffness gate per part,BLOCKED
+FX-CLIMB-01,Integrated mast-winch-hook fixture,deploy-lock-hook-release-lift-powerloss-lower-retract; M4 current/speed 24:72 vs 20:80,full cycle no jam hold slip<=2mm 60s,BLOCKED

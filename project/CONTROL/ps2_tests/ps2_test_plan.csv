@@ -1,0 +1,31 @@
+id,condition,acceptance,status
+PS2-01,"Cap nguon, chua nhan Start","BOOT_NEUTRAL: 4 TT neutral, servo khong quet, xe khong chuyen dong",BLOCKED
+PS2-02,"Nhan Start khi can LY/LX lech ngoai vung chet","Khong arm duoc; chi arm khi can ve vung chet",BLOCKED
+PS2-03,"Arm dung trinh tu, cho ARMED_WAIT","Motor zero suot 10s hoac toi tin hieu trong tai; khong vao RUN som",BLOCKED
+PS2-04,"RUN: day LY het tien/lui","Toc do tien <=0.28 m/s khong tai5V, lui <=0.18 m/s (muc tieu, do that); a<=0.75 m/s2",BLOCKED
+PS2-05,"RUN: LX quay tai cho va quay khi tien","Quay dung chieu, bao hoa chung hai ben; khong strafe ngang khi day RX/RY",BLOCKED
+PS2-06,"RUN: doi chieu tien sang lui dot ngot","Qua 0, nghi 50ms, khong dao chieu tuc thoi",BLOCKED
+PS2-07,"RUN: can trong vung chet 0.12 (tuning)","Xe dung yen, khong troi; ngoai vung chet dap ung muot",BLOCKED
+PS2-08,"RUN: giu R1 hut bong","M3 thu 0.2/0.1 m/s be mat theo tai (muc tieu); nha R1 dung M3",BLOCKED
+PS2-09,"RUN: nhan va giu R2","Dao M3 dung 1 xung <=0.3s roi tu dung du con giu; nha-nhan lai moi dao tiep",BLOCKED
+PS2-10,"RUN: D-pad Len/Xuong chon preset S1, giu nut","Moi nhan 1 nac preset; giu khong quet lien tuc; S1 dung nac dich",BLOCKED
+PS2-11,"RUN: nhan O macro nha bong, lap 100 lan","Moi nhan nha dung 1 bong >=95/100 (H02); khong nha 2, khong ket cong",BLOCKED
+PS2-12,"RUN: nhan O khi S1 dang chuyen preset hoac R2 dang dao","Macro bi khoa, S3 khong mo",BLOCKED
+PS2-13,"RUN: L1/L2 tay co S4, Square kep/mo S2","S4 dung hard-stop mem, S2 toggle dung trang thai, khong tu mo khi mang co",BLOCKED
+PS2-14,"RUN: nhan D-pad Trai/Phai, Triangle, Cross","S5 va M4 khong chuyen dong; lenh bi bo khong xep hang",BLOCKED
+PS2-15,"Select vao CLIMB_PREP khi chua du interlock","Khong chuyen trang thai; chi vao khi M1-M3 zero, S1 stow, S3 dong, S4/S2 an toan",BLOCKED
+PS2-16,"DEPLOY/LATCH: D-pad Trai/Phai dieu S5","S5 chi hoat dong trong DEPLOY/LATCH; ngoai climb bi khoa cung",BLOCKED
+PS2-17,"LIFT: giu Triangle nang, nha nut","M4 nang khi giu, dung khi nha; khoa co giu tai khong tut",BLOCKED
+PS2-18,"LIFT: nhan Cross khi chua xac nhan khoa co/support","M4 khong ha; chi ha khi du dieu kien khoa",BLOCKED
+PS2-19,"Mat PS2 khi dang chay RUN (tat tay cam/che song)","Neutral 4 TT trong <=200ms (E03); servo khong tha mu; xe dung an toan",BLOCKED
+PS2-20,"Mat PS2 khi dang treo LIFT","M4 neutral, khoa co giu tai; khong roi, khong tha servo mu",BLOCKED
+PS2-21,"Co PS2 tro lai sau mat song","Khong tu chay lai; ve BOOT_NEUTRAL/ARMED_WAIT, can Start arm lai",BLOCKED
+PS2-22,"Het 180s khi dang RUN/macro/climb","Dung moi chuyen dong ngay, vao END_HOLD, giu khoa co 5s truoc cham",BLOCKED
+PS2-23,"END_HOLD: nhan moi nut/can","Khong chuyen dong nao; chi ra bang tat nguon/reset co giam sat",BLOCKED
+PS2-24,"Mat nguon khi dang treo (fixture an toan, khong treo tren nguoi)","Khoa co thu dong giu tai sau mat dien",BLOCKED
+PS2-25,"20 tran 180s lien tuc (R01)","Khong loi an toan dieu khien; khong reset board do sut ap",BLOCKED
+PS2-26,"Preset cam/R1/R2/R3 dung xe theo diem dung rieng","Tam ngang dau mang ~96/96/165/176mm, R2/R3 dung xa hon ~69/80mm; do bench xac nhan",BLOCKED
+PS2-27,"M3 48:20 hut bong co can/ket (bench)","Bang ~0.226 (giay)m/s dat GIAY muc tieu 0.20; khong ket cung, xung dao R2 giai ket; ghi so do that",BLOCKED
+PS2-28,"Mat dien/mat PS2 khi treo tai, S5 khong giu tai","Coc khoa tang/banh96 giu tai, khong tu nha; mo coc khi treo chi khi co support",BLOCKED
+PS2-29,"Noi lai PS2 khi can dang lech (khong neutral)","Khong tu chay lai; lenh khac neutral bi bo; ve neutral roi moi chay duoc",BLOCKED
+PS2-30,"Khong Pause thi dau: R3 phanh giua macro nha bong","Dung an toan khong tha them bong/co/tai; recovery neutral+Start, khong resume macro mu",BLOCKED

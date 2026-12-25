@@ -1,0 +1,27 @@
+{
+  "tierB": 40,
+  "climb_new": 19,
+  "climb_modified": 3,
+  "total_rows": 62,
+  "route_counts": {
+    "PRINT_PETG_BODY+MAKE_INSERT": 49,
+    "MAKE_POM_MACHINED": 4,
+    "BUY_CUT_CABLE": 5,
+    "MAKE_STEEL_CUT": 4
+  },
+  "stl_print": 49,
+  "stl_make_ref": 8,
+  "cable_no_stl": 5,
+  "coupons": 7,
+  "audit_files": 64,
+  "audit_boundary": 0,
+  "audit_nonmanifold": 0,
+  "audit_degenerate": 0,
+  "audit_bbox_err_max": 0.3592548370361328,
+  "bed_items": 152,
+  "bed_plates": 9,
+  "bed_overlap": 0,
+  "bed_outside": 0,
+  "filament_g_est": 924.2,
+  "hours_est": 27.69
+}
