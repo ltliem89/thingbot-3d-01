@@ -1,0 +1,4 @@
+# Lắp ráp + kiểm định (quy trình giấy)
+Thứ tự: (1) đo kit/caster/xà → (2) in coupon, đo theo phiếu → (3) bench điện không tải→một servo→TT→tổ hợp → (4) in cụm gầm/thu-xả/cờ/leo → (5) lắp nguyên mẫu 1 theo sổ khớp, dây máng R≥30 chừa nối ≥20 → (6) cân 4 điểm 0/8 bóng, chỉnh shim caster 0/0,5/1/1,5 → (7) thu/xả bench → (8) fixture leo Đất → (9) thi thử 10 → sửa → 20 trận.
+Ngưỡng khóa: M3 mọi lượt ≥0,20 trung vị ≥0,22 (30 lượt); thu 8 trung vị ≤13 s P90 ≤18 s (20 lượt); xả ≥98/100 mỗi mức 1/4/8, lỗi = 0; cân ≤2.400 cứng/mục tiêu ≤2.380; caster tĩnh 28–30% khay 0/8, trái/phải 48–52%; chiến thuật 2 vòng + cờ + leo Đất, tổng P90 ≤165/180 s.
+STOP ngay: nứt coupon, vít/insert tuột, dây bị cắt, caster kẹt, sụt nguồn/reset, servo nóng bất thường. Ghi raw + ảnh/video + revision mọi lượt; số thiếu ghi BLOCKED, không điền 0.

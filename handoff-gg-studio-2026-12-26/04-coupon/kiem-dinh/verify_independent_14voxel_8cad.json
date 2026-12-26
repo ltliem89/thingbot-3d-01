@@ -1,0 +1,468 @@
+{
+ "P17E_voxel": {
+  "E01_caster_bridge_mount.stl": {
+   "sha256": "379933d0ae64c137ea5078c1c4fdc754c0837f4a13705f3662d305a116747ac2",
+   "bytes": 2329684,
+   "triangles": 46592,
+   "watertight": true,
+   "winding_consistent": true,
+   "components": 1,
+   "volume_cm3": 10.356,
+   "bbox_mm": [
+    38.0,
+    44.0,
+    12.0
+   ],
+   "bounds_min": [
+    -19.0,
+    -22.0,
+    0.0
+   ],
+   "overhang_area_mm2_nz_lt_-0.5_above_bed": 0.0,
+   "euler": -6
+  },
+  "E01b_keepout_ring_D56.stl": {
+   "sha256": "45ff2b8605d51fd4622aefeb1ede21578601725cdee0f27fe5941e64d546ea3e",
+   "bytes": 1580884,
+   "triangles": 31616,
+   "watertight": true,
+   "winding_consistent": true,
+   "components": 1,
+   "volume_cm3": 3.36,
+   "bbox_mm": [
+    62.0,
+    62.0,
+    6.0
+   ],
+   "bounds_min": [
+    -31.0,
+    -31.0,
+    0.0
+   ],
+   "overhang_area_mm2_nz_lt_-0.5_above_bed": 0.0,
+   "euler": 0
+  },
+  "E02_thingbot_tray_120x100.stl": {
+   "sha256": "39a43f24774b7e3041868c1f255ad9f1454eb8ee42784545ddbbcb998d5f1c8d",
+   "bytes": 2862884,
+   "triangles": 57256,
+   "watertight": true,
+   "winding_consistent": true,
+   "components": 5,
+   "volume_cm3": 32.536,
+   "bbox_mm": [
+    120.0,
+    100.0,
+    15.0
+   ],
+   "bounds_min": [
+    -60.0,
+    -50.0,
+    0.0
+   ],
+   "overhang_area_mm2_nz_lt_-0.5_above_bed": 272.0,
+   "euler": -6
+  },
+  "E03_switch_plate_rail.stl": {
+   "sha256": "3442c3927000d44e9ff9f90a6e550855867a2c0bdc252b12baef82b6e7017a68",
+   "bytes": 4572084,
+   "triangles": 91440,
+   "watertight": true,
+   "winding_consistent": true,
+   "components": 1,
+   "volume_cm3": 16.797,
+   "bbox_mm": [
+    80.0,
+    61.0,
+    9.0
+   ],
+   "bounds_min": [
+    -40.0,
+    -30.5,
+    0.0
+   ],
+   "overhang_area_mm2_nz_lt_-0.5_above_bed": 721.0,
+   "euler": -16
+  },
+  "E04_rail_bridge_L.stl": {
+   "sha256": "acefed981d333af8a7a2a6eb1a0d13988ca5de4f151ca4007b5785bfbf2ccaf9",
+   "bytes": 2231284,
+   "triangles": 44624,
+   "watertight": true,
+   "winding_consistent": true,
+   "components": 1,
+   "volume_cm3": 8.514,
+   "bbox_mm": [
+    140.0,
+    16.0,
+    13.5
+   ],
+   "bounds_min": [
+    -70.0,
+    -8.0,
+    0.0
+   ],
+   "overhang_area_mm2_nz_lt_-0.5_above_bed": 810.0,
+   "euler": -2
+  },
+  "E05_mast_foot_L.stl": {
+   "sha256": "82d486e03e01db9267a9654e60dc35a43b32804cf79b7678f21c616dfd32c1c0",
+   "bytes": 1960084,
+   "triangles": 39200,
+   "watertight": true,
+   "winding_consistent": true,
+   "components": 1,
+   "volume_cm3": 11.557,
+   "bbox_mm": [
+    40.0,
+    40.0,
+    10.0
+   ],
+   "bounds_min": [
+    -20.0,
+    -20.0,
+    0.0
+   ],
+   "overhang_area_mm2_nz_lt_-0.5_above_bed": 0.0,
+   "euler": -6
+  },
+  "E06a_duct_WIRE2_mock.stl": {
+   "sha256": "a4968ebf0f9f6e768134b70ebda17a682f6d3f38ac336495dc5f113d36795dbc",
+   "bytes": 6317084,
+   "triangles": 126340,
+   "watertight": true,
+   "winding_consistent": true,
+   "components": 1,
+   "volume_cm3": 10.874,
+   "bbox_mm": [
+    111.0,
+    91.0,
+    15.0
+   ],
+   "bounds_min": [
+    -70.0,
+    -11.0,
+    0.0
+   ],
+   "overhang_area_mm2_nz_lt_-0.5_above_bed": 0.0,
+   "euler": 2
+  },
+  "E06b_duct_WIRE4_mock.stl": {
+   "sha256": "35667c79991b835256f6d4bcfef3e2b591c423fe9e7a511eb6e3d791f3d71126",
+   "bytes": 5273084,
+   "triangles": 105460,
+   "watertight": true,
+   "winding_consistent": true,
+   "components": 1,
+   "volume_cm3": 8.984,
+   "bbox_mm": [
+    86.0,
+    86.0,
+    15.0
+   ],
+   "bounds_min": [
+    -45.0,
+    -11.0,
+    0.0
+   ],
+   "overhang_area_mm2_nz_lt_-0.5_above_bed": 0.0,
+   "euler": 2
+  },
+  "E06c_duct_WIRE6_mock.stl": {
+   "sha256": "3ed31ba7b4fe2d0c33e4f256c5b9b897f5158d2ca0782ee1690276f14f1e9d0a",
+   "bytes": 5621084,
+   "triangles": 112420,
+   "watertight": true,
+   "winding_consistent": true,
+   "components": 1,
+   "volume_cm3": 9.614,
+   "bbox_mm": [
+    101.0,
+    81.0,
+    15.0
+   ],
+   "bounds_min": [
+    -60.0,
+    -11.0,
+    0.0
+   ],
+   "overhang_area_mm2_nz_lt_-0.5_above_bed": 0.0,
+   "euler": 2
+  },
+  "E06d_duct_WIRE7_mock.stl": {
+   "sha256": "2ab5be61c7b68767019931de4bb1a89703bb9142ed8cb5f13b672df62f76cef0",
+   "bytes": 5273084,
+   "triangles": 105460,
+   "watertight": true,
+   "winding_consistent": true,
+   "components": 1,
+   "volume_cm3": 8.984,
+   "bbox_mm": [
+    96.0,
+    76.0,
+    15.0
+   ],
+   "bounds_min": [
+    -55.0,
+    -11.0,
+    0.0
+   ],
+   "overhang_area_mm2_nz_lt_-0.5_above_bed": 0.0,
+   "euler": 2
+  },
+  "E07_shim_0p5.stl": {
+   "sha256": "962904259c6b1118acb86e4f3f64c65bae2e0114f3cb8129ca9ab5f3684bb586",
+   "bytes": 850084,
+   "triangles": 17000,
+   "watertight": true,
+   "winding_consistent": true,
+   "components": 1,
+   "volume_cm3": 0.498,
+   "bbox_mm": [
+    32.0,
+    37.0,
+    0.5
+   ],
+   "bounds_min": [
+    -16.0,
+    -18.5,
+    0.0
+   ],
+   "overhang_area_mm2_nz_lt_-0.5_above_bed": 0.0,
+   "euler": -6
+  },
+  "E07_shim_1p0.stl": {
+   "sha256": "9ec6426f14f4e099c46fd70d9696b25f548fbd9b6ff199d489c93a227e3ff97b",
+   "bytes": 903284,
+   "triangles": 18064,
+   "watertight": true,
+   "winding_consistent": true,
+   "components": 1,
+   "volume_cm3": 0.996,
+   "bbox_mm": [
+    32.0,
+    37.0,
+    1.0
+   ],
+   "bounds_min": [
+    -16.0,
+    -18.5,
+    0.0
+   ],
+   "overhang_area_mm2_nz_lt_-0.5_above_bed": 0.0,
+   "euler": -6
+  },
+  "E07_shim_1p5.stl": {
+   "sha256": "17c795c94bbafa2b13a6855f12f79adf662d1dba751f1afc397d4c550250a93c",
+   "bytes": 956484,
+   "triangles": 19128,
+   "watertight": true,
+   "winding_consistent": true,
+   "components": 1,
+   "volume_cm3": 1.494,
+   "bbox_mm": [
+    32.0,
+    37.0,
+    1.5
+   ],
+   "bounds_min": [
+    -16.0,
+    -18.5,
+    0.0
+   ],
+   "overhang_area_mm2_nz_lt_-0.5_above_bed": 0.0,
+   "euler": -6
+  },
+  "E07a_caster_gauge_37x32.stl": {
+   "sha256": "f411e005f0f37e01c67739be04910c18d69464880df79250defe16d0c38783b8",
+   "bytes": 1116084,
+   "triangles": 22320,
+   "watertight": true,
+   "winding_consistent": true,
+   "components": 1,
+   "volume_cm3": 2.988,
+   "bbox_mm": [
+    32.0,
+    37.0,
+    3.0
+   ],
+   "bounds_min": [
+    -16.0,
+    -18.5,
+    0.0
+   ],
+   "overhang_area_mm2_nz_lt_-0.5_above_bed": 0.0,
+   "euler": -6
+  }
+ },
+ "CAD_nhiemvu55": {
+  "E01_caster_bridge_mount.stl": {
+   "sha256": "a1362a44a8e850606462399759ca568c94c39c45cd51801ed2c79916f75f4aed",
+   "bytes": 106284,
+   "triangles": 2124,
+   "watertight": true,
+   "winding_consistent": true,
+   "components": 1,
+   "volume_cm3": 10.275,
+   "bbox_mm": [
+    38.0,
+    44.0,
+    12.0
+   ],
+   "bounds_min": [
+    -19.0,
+    -22.0,
+    0.0
+   ],
+   "overhang_area_mm2_nz_lt_-0.5_above_bed": 0.0,
+   "euler": -6
+  },
+  "E03_switch_plate_rail.stl": {
+   "sha256": "114b75be7e28c60ef0f80014a47c6d782528a37ece4f8fa0c1f3b2c19bf85a0a",
+   "bytes": 110084,
+   "triangles": 2200,
+   "watertight": true,
+   "winding_consistent": true,
+   "components": 1,
+   "volume_cm3": 16.793,
+   "bbox_mm": [
+    80.0,
+    61.0,
+    9.0
+   ],
+   "bounds_min": [
+    -40.0,
+    -30.5,
+    0.0
+   ],
+   "overhang_area_mm2_nz_lt_-0.5_above_bed": 721.0,
+   "euler": -16
+  },
+  "E04_rail_bridge_L.stl": {
+   "sha256": "ef198c2c172e0aa11c455e5c2fa779ae6a1da622bb912d11ef90057411a3fe05",
+   "bytes": 54284,
+   "triangles": 1084,
+   "watertight": true,
+   "winding_consistent": true,
+   "components": 1,
+   "volume_cm3": 8.512,
+   "bbox_mm": [
+    140.0,
+    16.0,
+    13.5
+   ],
+   "bounds_min": [
+    -70.0,
+    -8.0,
+    0.0
+   ],
+   "overhang_area_mm2_nz_lt_-0.5_above_bed": 810.0,
+   "euler": -2
+  },
+  "E05_mast_foot_L.stl": {
+   "sha256": "a5572999724471257c94cc6b5c6d2f359faf1b8f4f0f4d74de01d4a6acd96122",
+   "bytes": 105284,
+   "triangles": 2104,
+   "watertight": true,
+   "winding_consistent": true,
+   "components": 1,
+   "volume_cm3": 11.55,
+   "bbox_mm": [
+    40.0,
+    40.0,
+    10.0
+   ],
+   "bounds_min": [
+    -20.0,
+    -20.0,
+    0.0
+   ],
+   "overhang_area_mm2_nz_lt_-0.5_above_bed": 0.0,
+   "euler": -6
+  },
+  "E07_shim_0p5.stl": {
+   "sha256": "82c8e22ab0e658742ef54409753db0153f52c2139cdf42624b7b7cef568ae1fc",
+   "bytes": 103884,
+   "triangles": 2076,
+   "watertight": true,
+   "winding_consistent": true,
+   "components": 1,
+   "volume_cm3": 0.491,
+   "bbox_mm": [
+    32.0,
+    37.0,
+    0.5
+   ],
+   "bounds_min": [
+    -16.0,
+    -18.5,
+    0.0
+   ],
+   "overhang_area_mm2_nz_lt_-0.5_above_bed": 0.0,
+   "euler": -6
+  },
+  "E07_shim_1p0.stl": {
+   "sha256": "0f1f79bf11fdde865251e8b64ffd13e25f007dcf284032d17b5ecfdaecc0cd0a",
+   "bytes": 103884,
+   "triangles": 2076,
+   "watertight": true,
+   "winding_consistent": true,
+   "components": 1,
+   "volume_cm3": 0.982,
+   "bbox_mm": [
+    32.0,
+    37.0,
+    1.0
+   ],
+   "bounds_min": [
+    -16.0,
+    -18.5,
+    0.0
+   ],
+   "overhang_area_mm2_nz_lt_-0.5_above_bed": 0.0,
+   "euler": -6
+  },
+  "E07_shim_1p5.stl": {
+   "sha256": "6f52e6456a7827a534b66486cc6f989867bdda2925b06e065f7b86e95525c5b6",
+   "bytes": 103884,
+   "triangles": 2076,
+   "watertight": true,
+   "winding_consistent": true,
+   "components": 1,
+   "volume_cm3": 1.474,
+   "bbox_mm": [
+    32.0,
+    37.0,
+    1.5
+   ],
+   "bounds_min": [
+    -16.0,
+    -18.5,
+    0.0
+   ],
+   "overhang_area_mm2_nz_lt_-0.5_above_bed": 0.0,
+   "euler": -6
+  },
+  "E07a_caster_gauge_37x32.stl": {
+   "sha256": "5ea583aaff4cacd5511ba0373fa3a1c17511631adafc5d91d6c11efdfa908aec",
+   "bytes": 103884,
+   "triangles": 2076,
+   "watertight": true,
+   "winding_consistent": true,
+   "components": 1,
+   "volume_cm3": 2.947,
+   "bbox_mm": [
+    32.0,
+    37.0,
+    3.0
+   ],
+   "bounds_min": [
+    -16.0,
+    -18.5,
+    0.0
+   ],
+   "overhang_area_mm2_nz_lt_-0.5_above_bed": 0.0,
+   "euler": -6
+  }
+ }
+}

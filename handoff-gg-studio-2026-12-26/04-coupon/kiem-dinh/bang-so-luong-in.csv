@@ -1,0 +1,15 @@
+file,source,qty,mirror_qty,plate,bbox_mm,volume_cm3,watertight,components,note
+E01_caster_bridge_mount.stl,CAD NHIEMVU55,2,0,1,38.0x44.0x12.0,10.275,True,1,"gá caster hai bên, cùng file, đánh dấu L/R sau in"
+E01b_keepout_ring_D56.stl,P17-E voxel,2,0,1,62.0x62.0x6.0,3.36,True,1,vòng dưỡng Ø56 hai caster
+E05_mast_foot_L.stl,CAD NHIEMVU55,2,1,1,40.0x40.0x10.0,11.55,True,1,"chân cột L/R, 1 bản mirror X trong slicer"
+E07a_caster_gauge_37x32.stl,CAD NHIEMVU55,2,0,1,32.0x37.0x3.0,2.947,True,1,gá caster hai bên
+E07_shim_0p5.stl,CAD NHIEMVU55,2,0,1,32.0x37.0x0.5,0.491,True,1,shim hai bên
+E07_shim_1p0.stl,CAD NHIEMVU55,2,0,1,32.0x37.0x1.0,0.982,True,1,shim hai bên
+E07_shim_1p5.stl,CAD NHIEMVU55,2,0,1,32.0x37.0x1.5,1.474,True,1,shim hai bên
+E02_thingbot_tray_120x100_CAD.stl,CAD sửa sprint 26/12,1,0,2,120.0x100.0x15.0,34.935,True,1,"khay CAD sửa 26/12, thay bản voxel 5 khối rời — KHÔNG in bản voxel E02"
+E03_switch_plate_rail.stl,CAD NHIEMVU55,1,0,2,80.0x61.0x9.0,16.793,True,1,tấm công tắc
+E04_rail_bridge_L.stl,CAD NHIEMVU55,2,1,2,140.0x16.0x13.5,8.512,True,1,1 bản không support đo bridging + 1 bản mirror có support dưới cầu
+E06a_duct_WIRE2_mock.stl,P17-E voxel,1,0,3,111.0x91.0x15.0,10.874,True,1,máng WIRE2
+E06b_duct_WIRE4_mock.stl,P17-E voxel,1,0,3,86.0x86.0x15.0,8.984,True,1,máng WIRE4
+E06c_duct_WIRE6_mock.stl,P17-E voxel,1,0,3,101.0x81.0x15.0,9.614,True,1,máng WIRE6
+E06d_duct_WIRE7_mock.stl,P17-E voxel,1,0,3,96.0x76.0x15.0,8.984,True,1,máng WIRE7

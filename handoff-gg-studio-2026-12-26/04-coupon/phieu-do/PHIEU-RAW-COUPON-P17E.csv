@@ -1,0 +1,4 @@
+run_id,date,coupon_id,revision,machine,profile,material,lot,operator,checker,measure_item,nominal_mm,tol_plus,tol_minus,meas1,meas2,meas3,unit,tool_id,mass_g,load_N,deflect_mm,residual_mm,cycles,result,photo_file,note
+,,,,P17-E-coupon-trial-r1,,,,,,E01 bao X,38,0.3,0.3,,,,mm,,,,,,,,BLOCKED,,
+,,,,P17-E-coupon-trial-r1,,,,,,caster trail,,,,,,,,mm,,,,,,,,BLOCKED,,
+,,,,P17-E-coupon-trial-r1,,,,,,caster pitch X,,,,,,,,mm,,,,,,,,BLOCKED,,

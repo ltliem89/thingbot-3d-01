@@ -1,0 +1,193 @@
+{
+ "bed_mm": [
+  256,
+  256
+ ],
+ "margin_mm": 8,
+ "gap_mm": 6,
+ "plates": {
+  "plate1": [
+   {
+    "part": "E01b_keepout_ring_D56#1",
+    "x": 8,
+    "y": 8,
+    "w": 62.0,
+    "h": 62.0,
+    "rot_deg": 0
+   },
+   {
+    "part": "E01b_keepout_ring_D56#2",
+    "x": 76.0,
+    "y": 8,
+    "w": 62.0,
+    "h": 62.0,
+    "rot_deg": 0
+   },
+   {
+    "part": "E01_caster_bridge_mount#1",
+    "x": 144.0,
+    "y": 8,
+    "w": 38.0,
+    "h": 44.0,
+    "rot_deg": 0
+   },
+   {
+    "part": "E01_caster_bridge_mount#2",
+    "x": 188.0,
+    "y": 8,
+    "w": 38.0,
+    "h": 44.0,
+    "rot_deg": 0
+   },
+   {
+    "part": "E05_mast_foot_L#1",
+    "x": 8,
+    "y": 76.0,
+    "w": 40.0,
+    "h": 40.0,
+    "rot_deg": 0
+   },
+   {
+    "part": "E05_mast_foot_L#2",
+    "x": 54.0,
+    "y": 76.0,
+    "w": 40.0,
+    "h": 40.0,
+    "rot_deg": 0
+   },
+   {
+    "part": "E07a_caster_gauge_37x32#1",
+    "x": 100.0,
+    "y": 76.0,
+    "w": 32.0,
+    "h": 37.0,
+    "rot_deg": 0
+   },
+   {
+    "part": "E07a_caster_gauge_37x32#2",
+    "x": 138.0,
+    "y": 76.0,
+    "w": 32.0,
+    "h": 37.0,
+    "rot_deg": 0
+   },
+   {
+    "part": "E07_shim_0p5#1",
+    "x": 176.0,
+    "y": 76.0,
+    "w": 32.0,
+    "h": 37.0,
+    "rot_deg": 0
+   },
+   {
+    "part": "E07_shim_0p5#2",
+    "x": 214.0,
+    "y": 76.0,
+    "w": 32.0,
+    "h": 37.0,
+    "rot_deg": 0
+   },
+   {
+    "part": "E07_shim_1p0#1",
+    "x": 8,
+    "y": 122.0,
+    "w": 32.0,
+    "h": 37.0,
+    "rot_deg": 0
+   },
+   {
+    "part": "E07_shim_1p0#2",
+    "x": 46.0,
+    "y": 122.0,
+    "w": 32.0,
+    "h": 37.0,
+    "rot_deg": 0
+   },
+   {
+    "part": "E07_shim_1p5#1",
+    "x": 84.0,
+    "y": 122.0,
+    "w": 32.0,
+    "h": 37.0,
+    "rot_deg": 0
+   },
+   {
+    "part": "E07_shim_1p5#2",
+    "x": 122.0,
+    "y": 122.0,
+    "w": 32.0,
+    "h": 37.0,
+    "rot_deg": 0
+   }
+  ],
+  "plate2": [
+   {
+    "part": "E02_thingbot_tray_120x100_CAD#1",
+    "x": 8,
+    "y": 8,
+    "w": 120.0,
+    "h": 100.0,
+    "rot_deg": 0
+   },
+   {
+    "part": "E03_switch_plate_rail#1",
+    "x": 134.0,
+    "y": 8,
+    "w": 80.0,
+    "h": 61.0,
+    "rot_deg": 0
+   },
+   {
+    "part": "E04_rail_bridge_L#1",
+    "x": 220.0,
+    "y": 8,
+    "w": 16.0,
+    "h": 140.0,
+    "rot_deg": 90
+   },
+   {
+    "part": "E04_rail_bridge_L#2",
+    "x": 8,
+    "y": 154.0,
+    "w": 140.0,
+    "h": 16.0,
+    "rot_deg": 0
+   }
+  ],
+  "plate3": [
+   {
+    "part": "E06a_duct_WIRE2_mock#1",
+    "x": 8,
+    "y": 8,
+    "w": 111.0,
+    "h": 91.0,
+    "rot_deg": 0
+   },
+   {
+    "part": "E06c_duct_WIRE6_mock#1",
+    "x": 125.0,
+    "y": 8,
+    "w": 101.0,
+    "h": 81.0,
+    "rot_deg": 0
+   },
+   {
+    "part": "E06b_duct_WIRE4_mock#1",
+    "x": 8,
+    "y": 105.0,
+    "w": 86.0,
+    "h": 86.0,
+    "rot_deg": 0
+   },
+   {
+    "part": "E06d_duct_WIRE7_mock#1",
+    "x": 100.0,
+    "y": 105.0,
+    "w": 96.0,
+    "h": 76.0,
+    "rot_deg": 0
+   }
+  ]
+ },
+ "bodies_total": 22
+}

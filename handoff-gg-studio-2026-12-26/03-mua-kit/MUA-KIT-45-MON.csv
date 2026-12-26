@@ -1,0 +1,46 @@
+stt,ten,thong_so_chot,sl_lap,sl_du_phong_ngoai_xe,sl_mua,shop_gom,link,don_gia_vnd,thanh_tien_vnd,trang_thai_xac_minh,thay_the_dung_spec
+1,Mạch ThingBot MEO (Core + Shield),"1 bộ, bao 90x90x45, khay 120x100",1,0,1,ThingEdges,https://thingedges.com/products/mach-thingbot-meo,959000,959000,GIA_XAC_MINH_26-12_TON_CHUA_RO,Không thay thế; hết hàng thì chờ BTC/ThingEdu
+2,Bộ tay cầm PS2 không dây + đầu thu,"Receiver bao 60x45x25, 6 chân, 2 pin AAA",1,1,2,Shopee,https://shopee.vn/product/1229900290/55363367700,300000,600000,GIA_TON_THEO_CRAWL_3NGAY_CAN_CHECKOUT_XAC_MINH_PINOUT,"PS2 2.4G kèm receiver robot khác, bench pinout trước khi dùng"
+3,Pin Li-ion 18650 Lishen 2000mAh 10C,"Ø18x65, 3.6V, xả liên tục 15A",2,2,4,Hshop,https://hshop.vn/pin-sac-18650-li-ion-rechargeable-battery-3-6v-2000mah-10c-lishen,46000,184000,GIA_XAC_MINH_26-12_TON_CHUA_RO,"18650 2000mAh xả cao cùng spec, đo nội trở/cân"
+4,Đế/hộp pin 18650,2 đế đơn bao 24x75x28/đế hoặc hộp 2S vừa bao,2,0,2,Shopee/Hshop,,,,CHUA_XAC_MINH_GIA_TON,"Đế đơn 18650 có dây, không hộp 89x42x22 nếu không bố trí lại"
+5,Công tắc nguồn bập bênh,"Bao 30x25x20, >=20A",1,1,2,Shopee/Hshop,,,,CHUA_XAC_MINH_GIA_TON,Rocker SPST >=20A cùng bao
+6,Dây điện silicone AWG,"Đỏ/đen, AWG theo bench, máng >=15x15",1,0,1,Shopee/Hshop,,,,CHUA_XAC_MINH_GIA_TON,Silicone AWG16-20 theo dòng đo
+7,Dây nối dài servo 3 pin Futaba/JR,10-60cm theo tuyến,5,2,7,Shopee,,,,CHUA_XAC_MINH_GIA_TON,Extension servo 3 pin cùng đầu
+8,Cáp/đầu nối motor JST PH 2.0,Chỉ mua khi đối chiếu cổng ThingBot/TT,4,0,4,CHUA_MUA_CHO_DOI_CHIEU,,,,BLOCKED_DOI_CHIEU_DAU_NOI,Hàn dây trực tiếp nếu cổng khác chuẩn
+9,Máng nhựa đi dây,Trống >=15x15 hoặc in máng U,1,0,1,In 3D/Shopee,,,,CHUA_XAC_MINH_GIA_TON,In máng U theo P17-D ưu tiên
+10,Đế dán/tai luồn dây rút,"Bịch 100, vị trí rung bắt vít",1,0,1,Shopee,,,,CHUA_XAC_MINH_GIA_TON,Tai luồn dây rút bắt vít
+11,Dây rút PA66 150-200mm,Khóa bó dây,1,0,1,Shopee/Đồ Sáng Tạo,,,,CHUA_XAC_MINH_GIA_TON,PA66 cùng dài
+12,Động cơ TT vàng 1:120,"Bao 80x40x30, KHÔNG 1:48",4,1,5,Shopee,https://shopee.vn/product/59073322/5951090390,,,GIA_RANGE_10-22K_THEO_CRAWL_CHUA_CHOT_PHAN_LOAI_1-120,"TT vàng 1:120 shop khác, ghi rõ tỉ số khi đặt"
+13,Bánh xe vàng Ø65mm,"Ø65, lốp ~27mm, trục D TT",2,1,3,Shopee (combo TT),https://shopee.vn/product/336811841/55859115563,,,COMBO_TT_BANH_GIA_CRAWL_15K_CHUA_XAC_MINH_TI_SO,Bánh Ø65 trục D cùng spec
+14,Servo MG996R 180°,"S1/S4/S5, bao 60x30x55, KHÔNG 360",3,1,4,Đồ Sáng Tạo,https://www.dosangtao.vn/servo-mg996r-180-do,89000,356000,GIA_THEO_CRAWL_1NGAY_TON_CHUA_RO,MG996R 180 shop khác; cấm MG995/360
+15,Servo SG90 180°,"S2/S3, bao 38x20x42, KHÔNG MG90S/360",2,1,3,Đồ Sáng Tạo,https://www.dosangtao.vn/motor-sg90-servo-9g-90-do,40000,120000,GIA_THEO_CRAWL_3NGAY_TON_CHUA_RO,SG90 180 cùng spec; cấm MG90S
+16,Caster xoay 360 mini Đồ Sáng Tạo,"Cao35, đế37x32, lỗ Ø4, 32g, không kèm vít",2,1,3,Đồ Sáng Tạo,https://www.dosangtao.vn/banh-xe-xoay-360-do-da-nang-mini,9000,27000,GIA_XAC_MINH_26-12_TON_CHUA_RO,Không thay caster khác khi chưa đo trail/pitch
+17,Vòng bi 625ZZ 5x16x5,"Theo sổ khớp, mua bộ",20,4,24,Shopee,,,,CHUA_XAC_MINH_GIA_TON,625ZZ cùng kích thước
+18,Trục thép Ø5 và Ø4,"Cắt theo cụm, đo dung sai",1,0,1,Shopee/cơ khí,,,,CHUA_XAC_MINH_GIA_TON,Trục thép mài Ø5/Ø4
+19,Dây đai GT2 bản 6mm,"Bước2, dài sau chốt puly, mua mét/cuộn",2,1,3,Shopee,,,,CHUA_XAC_MINH_GIA_TON,GT2 6mm cùng bước
+20,Puly GT2 đai6 lỗ5: 20T/36T/80T (+60T dự phòng tời),"Tời P17 thử 20:80, dự phòng 20:60; băng 36:36",6,2,8,Shopee,https://shopee.vn/Puly-Dây-Đai-GT2-16-răng-20-răng-40-răng-48-răng-60-răng-(Bánh-răng-Pulley-Puli-Buly-Buli-Bánh-đai)-i.350699790.18493869610?sp_atk=42fc17a1-7ae9-4373-832d-52ba590b1690&xptdk=42fc17a1-7ae9-4373-832d-52ba590b1690,,,GIA_RANGE_17.8-89K_THEO_RANG_CRAWL_5NGAY_80T_119-139K,GT2 lỗ5 đai6 răng phổ biến 16/20/25/30/36/40/48/60/80
+21,Puly căng đai GT2 trơn vòng bi,"Trục5, đai6",4,0,4,Shopee,https://shopee.vn/product/102675560/46615071046,25000,100000,GIA_TON_THEO_CRAWL_1NGAY,Idler GT2 trơn trục5
+22,Bánh răng module 0.6 20T/28T lỗ5,"Đảo chiều con lăn, đối chiếu OD/khoảng trục",2,0,2,Shopee,,,,BLOCKED_DOI_CHIEU_MODULE_OD,Chỉ thay khi cùng module/OD/lỗ
+23,Vít + đai ốc M3 nhiều dài,"+20% dự phòng, gồm vít caster M3/M4",1,0,1,Shopee/Đồ Sáng Tạo,,,,CHUA_XAC_MINH_GIA_TON,Bộ vít M3 inox/thép
+24,Insert nhiệt ren M3x5x4,Coupon lỗ/boss trước,50,0,50,Shopee,,,,CHUA_XAC_MINH_GIA_TON,Insert M3 cùng kích thước
+25,Vòng khóa trục Ø5,Kiểm OD/dày,10,2,12,Shopee,,,,CHUA_XAC_MINH_GIA_TON,Shaft collar Ø5
+26,Phe gài chữ E M5,Cần rãnh trục,20,0,20,Shopee,,,,CHUA_XAC_MINH_GIA_TON,E-clip M5
+27,Chốt clevis + chốt chẻ/R Ø4/Ø5,Theo khớp,10,0,10,Shopee,,,,CHUA_XAC_MINH_GIA_TON,Clevis pin cùng Ø/dài
+28,Spacer/trụ M3 6-40mm,Căn tấm/bracket,20,0,20,Shopee,,,,CHUA_XAC_MINH_GIA_TON,Spacer M3 nylon/kim loại theo tải
+29,Cáp inox Ø1.5-2mm,"Tời/chốt, đo Ø/mềm/giãn",1,0,1,Shopee/cơ khí,,,,CHUA_XAC_MINH_GIA_TON,Cáp inox Ø1.5
+30,Cốt nhôm khóa cáp ferrule,"Đúng Ø cáp, thử kéo",20,0,20,Shopee,,,,CHUA_XAC_MINH_GIA_TON,Ferrule nhôm cùng Ø
+31,Lò xo nén inox,"Lực theo bench, không phóng",10,0,10,Shopee,,,,CHUA_XAC_MINH_GIA_TON,Bộ lò xo nhiều cỡ chọn sau bench
+32,Ống Bowden PTFE ID2/OD4,"Cáp Ø1.5, bench ma sát",1,0,1,Shopee,,,,CHUA_XAC_MINH_GIA_TON,PTFE ID2/OD4
+33,Nhựa PETG 1.75mm 1kg,Khung/bracket/coupon,2,0,2,Shopee/shop in 3D,,,,CHUA_XAC_MINH_GIA_TON,"PETG 1.75 hãng phổ biến, profile lại"
+34,Nhựa PLA 1.75mm 1kg,Coupon/chi tiết cứng nhẹ,1,0,1,Shopee/shop in 3D,,,,CHUA_XAC_MINH_GIA_TON,PLA 1.75
+35,Tấm mica/acrylic 2-3mm A4/A3,"Cắt laser, đo dày thật",2,0,2,Shop mica Cần Thơ,,,,CHUA_XAC_MINH_GIA_TON,Acrylic 3mm
+36,Tấm nhôm 1-3mm,"Má/bracket/móc, nhận cắt",1,0,1,Shop nhôm/cắt CNC,,,,CHUA_XAC_MINH_GIA_TON,Nhôm tấm theo bản vẽ
+37,Ống nhôm OD5/6/8,"Cột cờ/thanh nhẹ, đo OD/ID",3,0,3,Shop nhôm,,,,CHUA_XAC_MINH_GIA_TON,Ống nhôm cùng OD/ID
+38,Tấm POM 2-10mm,Con lăn móc/bạc lót,1,0,1,Shopee,,,,CHUA_XAC_MINH_GIA_TON,POM tấm
+39,Tấm EVA 2/3/5mm,Đệm bóng/lược,3,0,3,Shopee,,,,CHUA_XAC_MINH_GIA_TON,EVA cùng dày/độ cứng đo
+40,Bóng bàn Ø40mm,"Tập thu/xả, đo lô, xanh thi chưa xác minh",20,5,25,Shopee/shop thể thao,,,,CHUA_XAC_MINH_GIA_TON,"Bóng Ø40 ABS, cân/đo trước dùng"
+41,Vải phi bóng cờ đỏ/vàng,"Cờ 70-100mm, rộng 2/3 dài",1,0,1,Shop vải,,,,CHUA_XAC_MINH_GIA_TON,Phi bóng đỏ/vàng
+42,Ống co nhiệt nhiều Ø,Cách điện mối nối,1,0,1,Shopee/Hshop,,,,CHUA_XAC_MINH_GIA_TON,Bộ co nhiệt
+43,Đầu nối Dupont/servo 2.54mm,Đối chiếu chân ThingBot,1,0,1,Shopee/Hshop,,,,CHUA_XAC_MINH_GIA_TON,Dupont 2.54 bộ
+44,Velcro/strap pin 15-25mm,"Giữ pin/dây, không thay đế cứng",4,1,5,Shopee,,,,CHUA_XAC_MINH_GIA_TON,Strap pin cùng rộng
+45,Con lăn foam/xốp Ø60x156 lõi D5,Gia công theo kích thước,1,1,2,Vật liệu foam/gia công,,,,GIA_CONG_CHUA_XAC_MINH,"Foam ống Ø60 cắt/gia công, đo độ cứng"
